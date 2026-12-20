@@ -69,7 +69,7 @@ dng_d04	Dungeon~Police Station	ok	238.950	10.0	2	0	4859	D00/D04S.BIN + D00/D04A.
 dng_d05	City 1 & 2 Shopping District (West Exit)	ok	248.828	10.0	2	0	2003	D00/D05S.BIN + D00/D05A.VB		flac/City 1 & 2 Shopping District (West Exit) (dng_d05).flac	psf/City 1 & 2 Shopping District (West Exit) (dng_d05).minipsf
 dng_d06	Dungeon~Nemesis Tower	ok	254.529	10.0	2	0	4968	D00/D06S.BIN + D00/D06A.VB	dng_d0d,dng_d1c	flac/Dungeon~Nemesis Tower (dng_d06).flac	psf/Dungeon~Nemesis Tower (dng_d06).minipsf
 dng_d07	Dungeon~Abandoned Factory Underground Passage	ok	225.247	10.0	2	0	2844	D00/D07S.BIN + D00/D07A.VB		flac/Dungeon~Abandoned Factory Underground Passage (dng_d07).flac	psf/Dungeon~Abandoned Factory Underground Passage (dng_d07).minipsf
-dng_d08		ok	287.173	10.0	2	0	2044	D01/D08S.BIN + D01/D08A.VB		flac/dng_d08.flac	psf/dng_d08.minipsf
+dng_d08	Dungeon~SEBEC Above Ground	ok	287.173	10.0	2	0	2044	D01/D08S.BIN + D01/D08A.VB		flac/Dungeon~SEBEC Above Ground (dng_d08).flac	psf/Dungeon~SEBEC Above Ground (dng_d08).minipsf
 dng_d09		ok	100.983	10.0	2	0	6029	D01/D09S.BIN + D01/D09A.VB		flac/dng_d09.flac	psf/dng_d09.minipsf
 dng_d0a	Dungeon~Ice	ok	254.529	10.0	2	0	1865	D01/D0AS.BIN + D01/D0AA.VB	dng_d18	flac/Dungeon~Ice (dng_d0a).flac	psf/Dungeon~Ice (dng_d0a).minipsf
 dng_d0b	Dungeon~House	ok	231.343	10.0	2	0	3867	D01/D0BS.BIN + D01/D0BA.VB	dng_d1e	flac/Dungeon~House (dng_d0b).flac	psf/Dungeon~House (dng_d0b).minipsf

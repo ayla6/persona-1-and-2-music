@@ -86,6 +86,30 @@ dng_d1b	Dungeon ~ Reverse Dream World	ok	243.417	10.0	2	0	1005	D03/D1BS.BIN + D0
 dng_d1f	Dungeon~SEBEC Underground Research Lab	ok	347.265	10.0	2	0	2012	D03/D1FS.BIN + D03/D1FA.VB		flac/Dungeon~SEBEC Underground Research Lab (dng_d1f).flac	psf/Dungeon~SEBEC Underground Research Lab (dng_d1f).minipsf
 dng_d22	Dungeon~Pandora's Den (Deepmost Area)	ok	155.289	10.0	2	0	4542	D04/D22S.BIN + D04/D22A.VB	dng_d23	flac/Dungeon~Pandora's Den (Deepmost Area) (dng_d22).flac	psf/Dungeon~Pandora's Den (Deepmost Area) (dng_d22).minipsf
 dng_d24	Dungeon~City 1 School Revisited	ok	339.174	10.0	2	0	1209	D04/D24S.BIN + D04/D24A.VB		flac/Dungeon~City 1 School Revisited (dng_d24).flac	psf/Dungeon~City 1 School Revisited (dng_d24).minipsf
+dng_d03_e1		ok	83.782	10.0	2	0	530	D00/D03S.BIN entry 1 + D00/D03A.VB		flac/dng_d03_e1.flac	psf/dng_d03_e1.minipsf
+dng_d04_e1		ok	42.714	10.0	2	0	2462	D00/D04S.BIN entry 1 + D00/D04A.VB		flac/dng_d04_e1.flac	psf/dng_d04_e1.minipsf
+dng_d06_e1		ok	79.873	10.0	2	0	6250	D00/D06S.BIN entry 1 + D00/D06A.VB	dng_d0d_e1,dng_d1c_e1	flac/dng_d06_e1.flac	psf/dng_d06_e1.minipsf
+dng_d07_e1		ok	71.499	10.0	2	0	2459	D00/D07S.BIN entry 1 + D00/D07A.VB		flac/dng_d07_e1.flac	psf/dng_d07_e1.minipsf
+dng_d08_e1		ok	39.187	10.0	2	0	1709	D01/D08S.BIN entry 1 + D01/D08A.VB		flac/dng_d08_e1.flac	psf/dng_d08_e1.minipsf
+dng_d0b_e1		ok	119.168	10.0	2	0	413	D01/D0BS.BIN entry 1 + D01/D0BA.VB	dng_d1e_e1	flac/dng_d0b_e1.flac	psf/dng_d0b_e1.minipsf
+dng_d0c_e1		ok	171.636	10.0	2	0	668	D01/D0CS.BIN entry 1 + D01/D0CA.VB		flac/dng_d0c_e1.flac	psf/dng_d0c_e1.minipsf
+dng_d0f_e1		ok	95.600	10.0	2	0	1606	D01/D0FS.BIN entry 1 + D01/D0FA.VB		flac/dng_d0f_e1.flac	psf/dng_d0f_e1.minipsf
+dng_d11_e1		ok	50.452	10.0	2	0	1778	D02/D11S.BIN entry 1 + D02/D11A.VB	dng_d15_e1,dng_d19_e1	flac/dng_d11_e1.flac	psf/dng_d11_e1.minipsf
+dng_d12_e1		ok	33.637	10.0	2	0	1000	D02/D12S.BIN entry 1 + D02/D12A.VB	dng_d1a_e1	flac/dng_d12_e1.flac	psf/dng_d12_e1.minipsf
+dng_d14_e1		ok	145.128	10.0	2	0	2271	D02/D14S.BIN entry 1 + D02/D14A.VB	dng_d21_e1	flac/dng_d14_e1.flac	psf/dng_d14_e1.minipsf
+dng_d16_e1		ok	202.577	10.0	2	0	388	D02/D16S.BIN entry 1 + D02/D16A.VB		flac/dng_d16_e1.flac	psf/dng_d16_e1.minipsf
+dng_d17_e1		ok	87.227	10.0	2	0	1294	D02/D17S.BIN entry 1 + D02/D17A.VB	dng_d1d_e1	flac/dng_d17_e1.flac	psf/dng_d17_e1.minipsf
+dng_d1b_e1		ok	71.367	10.0	2	0	1287	D03/D1BS.BIN entry 1 + D03/D1BA.VB		flac/dng_d1b_e1.flac	psf/dng_d1b_e1.minipsf
+dng_d1f_e1		ok	96.067	10.0	2	0	1839	D03/D1FS.BIN entry 1 + D03/D1FA.VB		flac/dng_d1f_e1.flac	psf/dng_d1f_e1.minipsf
+dng_d22_e1		ok	72.432	10.0	2	0	473	D04/D22S.BIN entry 1 + D04/D22A.VB	dng_d23_e1	flac/dng_d22_e1.flac	psf/dng_d22_e1.minipsf
+adv_se00_1		silent	27.719	10.0	2	0	0	ADV/BGM.BIN #0 SE1	adv_se01_1,adv_se02_1,adv_se03_1,adv_se04_1,adv_se05_1,adv_se06_1,adv_se07_1,adv_se08_1,adv_se09_1,adv_se10_1,adv_se11_1,adv_se12_1,adv_se13_1,adv_se14_1,adv_se15_1,adv_se16_1,adv_se17_1,adv_se18_1,adv_se19_1,adv_se20_1,adv_se21_1,adv_se22_1,adv_se23_1,adv_se24_1,adv_se25_1,adv_se26_1,adv_se27_1,adv_se28_1,adv_se29_1,adv_se30_1,adv_se31_1,adv_se32_1,adv_se33_1,adv_se34_1,adv_se35_1,adv_se36_1,adv_se37_1,adv_se38_1,adv_se39_1,adv_se40_1,adv_se41_1,adv_se42_1,adv_se43_1,adv_se44_1,adv_se45_1,adv_se46_1,adv_se47_1,adv_se48_1,adv_se49_1,adv_se50_1,adv_se51_1,adv_se52_1,adv_se53_1,adv_se54_1,adv_se55_1,adv_se56_1,adv_se57_1,adv_se58_1,adv_se59_1,adv_se60_1,adv_se61_1,adv_se62_1,adv_se63_1		
+adv_se00_2		silent	10.803	10.0	2	0	0	ADV/BGM.BIN #0 SE2	adv_se01_2,adv_se02_2,adv_se03_2,adv_se04_2,adv_se05_2,adv_se06_2,adv_se07_2,adv_se08_2,adv_se09_2,adv_se10_2,adv_se11_2,adv_se12_2,adv_se13_2,adv_se14_2,adv_se15_2,adv_se16_2,adv_se17_2,adv_se18_2,adv_se19_2,adv_se20_2,adv_se21_2,adv_se22_2,adv_se23_2,adv_se24_2,adv_se25_2,adv_se26_2,adv_se27_2,adv_se28_2,adv_se29_2,adv_se30_2,adv_se31_2,adv_se32_2,adv_se33_2,adv_se34_2,adv_se35_2,adv_se36_2,adv_se37_2,adv_se38_2,adv_se39_2,adv_se40_2,adv_se41_2,adv_se42_2,adv_se43_2,adv_se44_2,adv_se45_2,adv_se46_2,adv_se47_2,adv_se48_2,adv_se49_2,adv_se50_2,adv_se51_2,adv_se52_2,adv_se53_2,adv_se54_2,adv_se55_2,adv_se56_2,adv_se57_2,adv_se58_2,adv_se59_2,adv_se60_2,adv_se61_2,adv_se62_2,adv_se63_2		
+adv_se00_3		ok	25.563	10.0	2	0	957	ADV/BGM.BIN #0 SE3	adv_se01_3,adv_se02_3,adv_se03_3,adv_se04_3,adv_se05_3,adv_se06_3,adv_se07_3,adv_se08_3,adv_se09_3,adv_se10_3,adv_se11_3,adv_se12_3,adv_se13_3,adv_se14_3,adv_se15_3,adv_se16_3,adv_se17_3,adv_se18_3,adv_se19_3,adv_se20_3,adv_se21_3,adv_se22_3,adv_se23_3,adv_se24_3,adv_se25_3,adv_se26_3,adv_se27_3,adv_se28_3,adv_se29_3,adv_se30_3,adv_se31_3,adv_se32_3,adv_se33_3,adv_se34_3,adv_se35_3,adv_se36_3,adv_se37_3,adv_se38_3,adv_se39_3,adv_se40_3,adv_se41_3,adv_se42_3,adv_se43_3,adv_se44_3,adv_se45_3,adv_se46_3,adv_se47_3,adv_se48_3,adv_se49_3,adv_se50_3,adv_se51_3,adv_se52_3,adv_se53_3,adv_se54_3,adv_se55_3,adv_se56_3,adv_se57_3,adv_se58_3,adv_se59_3,adv_se60_3,adv_se61_3,adv_se62_3,adv_se63_3	flac/adv_se00_3.flac	psf/adv_se00_3.minipsf
+se_46		ok	12.008	10.0	2	0	1816	ADV/SE.BIN #46		flac/se_46.flac	psf/se_46.minipsf
+se_72		ok	17.105	10.0	2	0	4264	ADV/SE.BIN #72		flac/se_72.flac	psf/se_72.minipsf
+se_73		ok	16.303	10.0	2	0	4314	ADV/SE.BIN #73		flac/se_73.flac	psf/se_73.minipsf
+se_98		ok	20.983	10.0	2	0	1766	ADV/SE.BIN #98		flac/se_98.flac	psf/se_98.minipsf
+se_125		ok	15.786	10.0	2	0	1707	ADV/SE.BIN #125		flac/se_125.flac	psf/se_125.minipsf
 map00_1488	City 1 Tranquility	ok	110.292	10.0	2	0	1750	map00 SEQ@0x1488		flac/City 1 Tranquility (map00_1488).flac	psf/City 1 Tranquility (map00_1488).minipsf
 map00_4258		ok	58.158	10.0	2	0	229	map00 SEQ@0x4258	map00_4e64	flac/map00_4258.flac	psf/map00_4258.minipsf
 map00_5a70		silent	61.584	10.0	2	0	0	map00 SEQ@0x5a70			

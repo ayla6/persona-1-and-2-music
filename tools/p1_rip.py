@@ -128,6 +128,84 @@ def dungeon_songs(im: disc.Image, iso: dict) -> list[Song]:
     return out
 
 
+def dungeon_e1_songs(im: disc.Image, iso: dict) -> list[Song]:
+    """Entry-1 SEQs of each dungeon S.BIN (second music cue per dungeon,
+    >= 10 s written) with the dungeon's main A bank."""
+    out = []
+    for key in sorted(iso):
+        m = re.fullmatch(r"(D\d\d)/(D[0-9A-F]{2})S\.BIN", key)
+        if not m:
+            continue
+        s = im.read_iso_file(iso[key])
+        a = f"{m.group(1)}/{m.group(2)}A.VB"
+        if a not in iso:
+            continue
+        n = struct.unpack_from("<I", s, 0)[0] // 4
+        if n < 33:
+            continue
+        tab = [struct.unpack_from("<I", s, 4 * k)[0] for k in range(n)]
+        if not tab[1]:
+            continue
+        r = seq_extent(s, tab[1])
+        if not r or r[2] < 10:
+            continue
+        hs, bs = vab_sizes(s[tab[32]:])
+        out.append(Song(f"dng_{m.group(2).lower()}_e1", f"{key} entry 1 + {a}",
+                        s[tab[1]:tab[1] + r[0]], s[tab[32]:tab[32] + hs],
+                        im.read_iso_file(iso[a])[:bs]))
+    return out
+
+
+def adv_bgm_se_songs(bgm: bytes, bvb: bytes) -> list[Song]:
+    """The 3 small SE SEQs in each ADV/BGM.BIN block (offs[3..5]), played
+    with that block's VAB B header and the shared SE body (BVB block 63)."""
+    bt = sector_table(bgm, 64)
+    vt = sector_table(bvb, 64)
+    b63 = bgm[bt[63] * 2048:bt[64] * 2048]
+    n63 = (struct.unpack_from("<I", b63, 8)[0] + 8) // 4 - 2
+    offs63 = [struct.unpack_from("<I", b63, 8 + 4 * k)[0] + 8 for k in range(n63)]
+    _, bs63 = vab_sizes(b63[offs63[1]:])
+    body63 = bvb[vt[63] * 2048 + 8:vt[64] * 2048][:bs63]
+    out = []
+    for i in range(64):
+        b = bgm[bt[i] * 2048:bt[i + 1] * 2048]
+        n = (struct.unpack_from("<I", b, 8)[0] + 8) // 4 - 2
+        offs = [struct.unpack_from("<I", b, 8 + 4 * k)[0] + 8 for k in range(n)]
+        hs, bs = vab_sizes(b[offs[1]:])
+        for k in range(3, min(n, 6)):
+            r = seq_extent(b, offs[k])
+            if not r:
+                continue
+            out.append(Song(f"adv_se{i:02d}_{k - 2}", f"ADV/BGM.BIN #{i} SE{k - 2}",
+                            b[offs[k]:offs[k] + r[0]], b[offs[1]:offs[1] + hs],
+                            body63[:bs]))
+    return out
+
+
+def adv_se_songs(im: disc.Image, iso: dict) -> list[Song]:
+    """Musical SEs from ADV/SE.BIN (128 two-sector blocks: SEQ + VAB header,
+    body in the matching ADV/SVB.BIN block). One-note SFX triggers skipped."""
+    se = im.read_iso_file(iso["ADV/SE.BIN"])
+    svb = im.read_iso_file(iso["ADV/SVB.BIN"])
+    st, svt = sector_table(se, 128), sector_table(svb, 128)
+    out = []
+    for i in range(128):
+        blk = se[st[i] * 2048:st[i + 1] * 2048]
+        q, v = blk.find(b"pQES"), blk.find(b"pBAV")
+        if q < 0 or v < 0:
+            continue
+        r = seq_extent(blk, q)
+        if not r or r[1] < 10:
+            continue
+        hs, bs = vab_sizes(blk[v:])
+        body = svb[svt[i] * 2048 + 8:svt[i + 1] * 2048][:bs]
+        if len(body) < bs:
+            continue
+        out.append(Song(f"se_{i:02d}", f"ADV/SE.BIN #{i}",
+                        blk[q:q + r[0]], blk[v:v + hs], body))
+    return out
+
+
 
 def seq_extent(d: bytes, o: int) -> tuple[int, int, float] | None:
     """Walk the SEQp at d[o:]; return (length, note-on count, duration s)."""
@@ -277,9 +355,13 @@ def load_songs(im: disc.Image) -> tuple[bytes, list[Song]]:
     iso = im.iso()
     exe = im.read_iso_file(iso[im.executable()] if isinstance(im.executable(), str)
                            and im.executable() in iso else iso["SLPS_005.00"])
-    songs = adv_bgm_songs(im.read_iso_file(iso["ADV/BGM.BIN"]),
-                          im.read_iso_file(iso["ADV/BVB.BIN"]))
+    bgm = im.read_iso_file(iso["ADV/BGM.BIN"])
+    bvb = im.read_iso_file(iso["ADV/BVB.BIN"])
+    songs = adv_bgm_songs(bgm, bvb)
     songs += dungeon_songs(im, iso)
+    songs += dungeon_e1_songs(im, iso)
+    songs += adv_bgm_se_songs(bgm, bvb)
+    songs += adv_se_songs(im, iso)
     songs += other_songs(im, iso)
     return exe, dedupe(songs)
 

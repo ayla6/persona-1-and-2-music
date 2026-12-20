@@ -95,9 +95,17 @@ VAB header size = `32 + 2048 + programs*512 + 512`.
 | `D04/TUP.BIN` + `TUP.VB` | TUP scene | SEQ + external body |
 | `EXE/END.BIN` | ending | sector-aligned VAB (inline body) + SEQ pairs |
 
-Not music: `ADV/SE.BIN`/`SVB.BIN` (sound effects), `B/*.BIN` (battle
-VABs without SEQs), `OPEN.BIN` (only SE SEQs), the small SEQs in every
-container.
+Also ripped: dungeon entry-1 SEQs (`dng_xx_e1`, >= 10 s written, with the
+A bank — these are second music cues per dungeon; banks B/C are SE banks
+and render silent with them), the 3 SE SEQs per ADV/BGM block
+(`adv_seNN_K`, VAB B header + BVB block 63 body; two of the three are
+silent with every bank), and musical ADV/SE.BIN cues (`se_NN`, >= 10
+notes, body from the matching ADV/SVB.BIN block).
+
+Not ripped: `B/*.BIN` (battle VAB banks, no SEQs in them), `OPEN.BIN`
+(only SE SEQs), `Dxx/DxxM.BIN` (no audio), the small SE SEQs in every
+container (entries 2+ in dungeon S.BINs are <= 2.4 s triggers), and the
+one-note SE.BIN triggers.
 
 SEQs are found by walking the event stream (`p1_rip.seq_extent`);
 anything with fewer than 60 notes or under 20 s is treated as SE

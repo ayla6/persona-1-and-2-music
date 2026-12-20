@@ -65,6 +65,7 @@ class Song:
     l_count: int = 0   # 0 = loop forever (psxdrv stops after --loops loops)
     volume: int = 0x7F
     aliases: list = field(default_factory=list)
+    alt_banks: list = field(default_factory=list)  # further (hdr, body) pairs to try if primary renders silent
 
 
 # ---------------------------------------------------------------- VAB ----
@@ -128,31 +129,45 @@ def dungeon_songs(im: disc.Image, iso: dict) -> list[Song]:
     return out
 
 
-def dungeon_e1_songs(im: disc.Image, iso: dict) -> list[Song]:
-    """Entry-1 SEQs of each dungeon S.BIN (second music cue per dungeon,
-    >= 10 s written) with the dungeon's main A bank."""
+def dungeon_cue_songs(im: disc.Image, iso: dict) -> list[Song]:
+    """Dungeon S.BIN entries 1..31 that are music/cues (>= 1 s written or
+    >= 20 notes). Entry 1 uses the main A bank; later entries are SE cues
+    usually on the B bank, sometimes A or C — render() falls back through
+    alt_banks until one is audible."""
     out = []
     for key in sorted(iso):
         m = re.fullmatch(r"(D\d\d)/(D[0-9A-F]{2})S\.BIN", key)
         if not m:
             continue
         s = im.read_iso_file(iso[key])
-        a = f"{m.group(1)}/{m.group(2)}A.VB"
-        if a not in iso:
-            continue
         n = struct.unpack_from("<I", s, 0)[0] // 4
-        if n < 33:
+        if n < 35:
             continue
         tab = [struct.unpack_from("<I", s, 4 * k)[0] for k in range(n)]
-        if not tab[1]:
+        banks = {}
+        for ei, suf in ((32, "A"), (33, "B"), (34, "C")):
+            bk = f"{m.group(1)}/{m.group(2)}{suf}.VB"
+            if bk not in iso:
+                continue
+            hs, bs = vab_sizes(s[tab[ei]:])
+            body = im.read_iso_file(iso[bk])[:bs]
+            if len(body) == bs:
+                banks[suf] = (s[tab[ei]:tab[ei] + hs], body)
+        if not banks:
             continue
-        r = seq_extent(s, tab[1])
-        if not r or r[2] < 10:
-            continue
-        hs, bs = vab_sizes(s[tab[32]:])
-        out.append(Song(f"dng_{m.group(2).lower()}_e1", f"{key} entry 1 + {a}",
-                        s[tab[1]:tab[1] + r[0]], s[tab[32]:tab[32] + hs],
-                        im.read_iso_file(iso[a])[:bs]))
+        for ei in range(1, 32):
+            if not tab[ei] or tab[ei] >= len(s) - 16:
+                continue
+            r = seq_extent(s, tab[ei])
+            if not r or (r[2] < 1.0 and r[1] < 20):
+                continue
+            order = ["A", "B", "C"] if ei == 1 else ["B", "A", "C"]
+            avail = [x for x in order if x in banks]
+            if not avail:
+                continue
+            out.append(Song(f"dng_{m.group(2).lower()}_e{ei}", f"{key} entry {ei}",
+                            s[tab[ei]:tab[ei] + r[0]], banks[avail[0]][0], banks[avail[0]][1],
+                            alt_banks=[banks[x] for x in avail[1:]]))
     return out
 
 
@@ -195,7 +210,7 @@ def adv_se_songs(im: disc.Image, iso: dict) -> list[Song]:
         if q < 0 or v < 0:
             continue
         r = seq_extent(blk, q)
-        if not r or r[1] < 10:
+        if not r or r[1] < 5:
             continue
         hs, bs = vab_sizes(blk[v:])
         body = svb[svt[i] * 2048 + 8:svt[i + 1] * 2048][:bs]
@@ -359,7 +374,7 @@ def load_songs(im: disc.Image) -> tuple[bytes, list[Song]]:
     bvb = im.read_iso_file(iso["ADV/BVB.BIN"])
     songs = adv_bgm_songs(bgm, bvb)
     songs += dungeon_songs(im, iso)
-    songs += dungeon_e1_songs(im, iso)
+    songs += dungeon_cue_songs(im, iso)
     songs += adv_bgm_se_songs(bgm, bvb)
     songs += adv_se_songs(im, iso)
     songs += other_songs(im, iso)
@@ -532,17 +547,22 @@ def render(s: Song, out: Path, tmp: Path, lib: Path, redo: bool, extra: list[str
         mini = tmp / f"{s.name}.minipsf"
         wav = tmp / f"{s.name}.wav"
         info = tmp / f"{s.name}.tsv"
-        mini.write_bytes(mini_psf(s))
-        r = subprocess.run([str(PSXDRV), str(lib), str(mini), str(wav), "--cfg", str(CFG),
-                            "--info", str(info), *extra], capture_output=True, text=True)
-        if r.returncode != 0 or not wav.exists():
-            rec["status"] = "FAIL " + " ".join(r.stderr.strip().splitlines()[-1:])
-            return rec
-        rms = rms16(wav)
+        rms = 0.0
+        for hdr, body in [(s.vab_hdr, s.vab_body)] + list(s.alt_banks):
+            s.vab_hdr, s.vab_body = hdr, body
+            mini.write_bytes(mini_psf(s))
+            r = subprocess.run([str(PSXDRV), str(lib), str(mini), str(wav), "--cfg", str(CFG),
+                                "--info", str(info), *extra], capture_output=True, text=True)
+            if r.returncode != 0 or not wav.exists():
+                rec["status"] = "FAIL " + " ".join(r.stderr.strip().splitlines()[-1:])
+                return rec
+            rms = rms16(wav)
+            if rms >= 30:
+                break
         kv = dict(ln.split("\t") for ln in info.read_text().splitlines() if "\t" in ln)
         rec.update(length_s=kv.get("length_s", ""), fade_s=kv.get("fade_s", ""),
                    loop_jumps=kv.get("loop_jumps", ""), ended=kv.get("ended", ""), rms=f"{rms:.0f}")
-        if rms < 30:       # SE/other-bank sequence: nothing audible with this VAB
+        if rms < 30:       # SE/other-bank sequence: nothing audible with any candidate VAB
             rec["status"] = "silent"
             wav.unlink()
             return rec

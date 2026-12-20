@@ -103,9 +103,11 @@ silent with every bank), and musical ADV/SE.BIN cues (`se_NN`, >= 10
 notes, body from the matching ADV/SVB.BIN block).
 
 Not ripped: `B/*.BIN` (battle VAB banks, no SEQs in them), `OPEN.BIN`
-(only SE SEQs), `Dxx/DxxM.BIN` (no audio), the small SE SEQs in every
-container (entries 2+ in dungeon S.BINs are <= 2.4 s triggers), and the
-one-note SE.BIN triggers.
+and the ADVCMD overlays (only <= 0.7 s SE trigger SEQs), `Dxx/DxxM.BIN`
+(no audio), dungeon S.BIN entries under 1 s and 20 notes (sub-second
+SE triggers), and the <5-note SE.BIN triggers (110 of 128 SEQs are
+single-note). Dungeon entries 2+ that are >= 1 s ARE ripped
+(`dng_xx_eNN`, bank auto-fallback A/B/C per entry).
 
 SEQs are found by walking the event stream (`p1_rip.seq_extent`);
 anything with fewer than 60 notes or under 20 s is treated as SE

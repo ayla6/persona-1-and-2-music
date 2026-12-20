@@ -1,0 +1,112 @@
+name	title	status	length_s	fade_s	loop_jumps	ended	rms	source	aliases	flac	psf
+adv_bgm_00	Conversation~Generic 1	ok	79.873	10.0	2	0	1279	ADV/BGM.BIN #0	adv_bgm_06,adv_bgm_62	flac/Conversation~Generic 1 (adv_bgm_00).flac	psf/Conversation~Generic 1 (adv_bgm_00).minipsf
+adv_bgm_01	Door, Frozen Shut	ok	138.374	10.0	2	0	1597	ADV/BGM.BIN #1		flac/Door, Frozen Shut (adv_bgm_01).flac	psf/Door, Frozen Shut (adv_bgm_01).minipsf
+adv_bgm_02	Conversation~Generic 2	ok	87.811	10.0	2	0	663	ADV/BGM.BIN #2		flac/Conversation~Generic 2 (adv_bgm_02).flac	psf/Conversation~Generic 2 (adv_bgm_02).minipsf
+adv_bgm_03	Convenience Store	ok	107.301	10.0	2	0	1728	ADV/BGM.BIN #3		flac/Convenience Store (adv_bgm_03).flac	psf/Convenience Store (adv_bgm_03).minipsf
+adv_bgm_04		ok	158.683	10.0	2	0	1389	ADV/BGM.BIN #4		flac/adv_bgm_04.flac	psf/adv_bgm_04.minipsf
+adv_bgm_05	Satomi Tadashi Drugstore Song	ok	94.814	10.0	2	0	2588	ADV/BGM.BIN #5		flac/Satomi Tadashi Drugstore Song (adv_bgm_05).flac	psf/Satomi Tadashi Drugstore Song (adv_bgm_05).minipsf
+adv_bgm_07	Sennen-Mannen Hall	ok	97.339	10.0	2	0	3099	ADV/BGM.BIN #7		flac/Sennen-Mannen Hall (adv_bgm_07).flac	psf/Sennen-Mannen Hall (adv_bgm_07).minipsf
+adv_bgm_08	Boutique	ok	125.839	10.0	2	0	3942	ADV/BGM.BIN #8		flac/Boutique (adv_bgm_08).flac	psf/Boutique (adv_bgm_08).minipsf
+adv_bgm_09	Fast Food	ok	134.751	10.0	2	0	2534	ADV/BGM.BIN #9		flac/Fast Food (adv_bgm_09).flac	psf/Fast Food (adv_bgm_09).minipsf
+adv_bgm_10	Doctor	ok	106.281	10.0	2	0	2008	ADV/BGM.BIN #10		flac/Doctor (adv_bgm_10).flac	psf/Doctor (adv_bgm_10).minipsf
+adv_bgm_11	Spring of Restoration	ok	59.381	10.0	2	0	3716	ADV/BGM.BIN #11		flac/Spring of Restoration (adv_bgm_11).flac	psf/Spring of Restoration (adv_bgm_11).minipsf
+adv_bgm_12	The Cave Behind the Gym	ok	77.939	10.0	2	0	3113	ADV/BGM.BIN #12		flac/The Cave Behind the Gym (adv_bgm_12).flac	psf/The Cave Behind the Gym (adv_bgm_12).minipsf
+adv_bgm_13	Agastya's Wood	ok	149.745	10.0	2	0	2874	ADV/BGM.BIN #13		flac/Agastya's Wood (adv_bgm_13).flac	psf/Agastya's Wood (adv_bgm_13).minipsf
+adv_bgm_14	Casino	ok	146.079	10.0	2	0	2544	ADV/BGM.BIN #14		flac/Casino (adv_bgm_14).flac	psf/Casino (adv_bgm_14).minipsf
+adv_bgm_15	Bar Attacked by Harlem Queen	ok	186.395	10.0	2	0	1778	ADV/BGM.BIN #15		flac/Bar Attacked by Harlem Queen (adv_bgm_15).flac	psf/Bar Attacked by Harlem Queen (adv_bgm_15).minipsf
+adv_bgm_16	Battle~Tesso	ok	112.466	10.0	2	0	1928	ADV/BGM.BIN #16		flac/Battle~Tesso (adv_bgm_16).flac	psf/Battle~Tesso (adv_bgm_16).minipsf
+adv_bgm_17		ok	17.545	10.0	2	0	2399	ADV/BGM.BIN #17		flac/adv_bgm_17.flac	psf/adv_bgm_17.minipsf
+adv_bgm_18		ok	56.687	10.0	2	0	888	ADV/BGM.BIN #18		flac/adv_bgm_18.flac	psf/adv_bgm_18.minipsf
+adv_bgm_19	Battle~Mid-Boss (Part 2)	ok	139.597	10.0	2	0	3431	ADV/BGM.BIN #19		flac/Battle~Mid-Boss (Part 2) (adv_bgm_19).flac	psf/Battle~Mid-Boss (Part 2) (adv_bgm_19).minipsf
+adv_bgm_20		ok	15.289	10.0	2	0	2411	ADV/BGM.BIN #20		flac/adv_bgm_20.flac	psf/adv_bgm_20.minipsf
+adv_bgm_21	Battle~Mid-Boss (Part 1)	ok	139.244	10.0	2	0	1665	ADV/BGM.BIN #21		flac/Battle~Mid-Boss (Part 1) (adv_bgm_21).flac	psf/Battle~Mid-Boss (Part 1) (adv_bgm_21).minipsf
+adv_bgm_22	Pandora's Battle	ok	383.085	10.0	2	0	4284	ADV/BGM.BIN #22		flac/Pandora's Battle (adv_bgm_22).flac	psf/Pandora's Battle (adv_bgm_22).minipsf
+adv_bgm_23		ok	23.291	10.0	2	0	1775	ADV/BGM.BIN #23		flac/adv_bgm_23.flac	psf/adv_bgm_23.minipsf
+adv_bgm_24	Battle~Queen of the Night (Part 2)	ok	163.301	10.0	2	0	5431	ADV/BGM.BIN #24		flac/Battle~Queen of the Night (Part 2) (adv_bgm_24).flac	psf/Battle~Queen of the Night (Part 2) (adv_bgm_24).minipsf
+adv_bgm_25	Battle~Queen of the Night (Part 1)	ok	183.003	10.0	2	0	939	ADV/BGM.BIN #25		flac/Battle~Queen of the Night (Part 1) (adv_bgm_25).flac	psf/Battle~Queen of the Night (Part 1) (adv_bgm_25).minipsf
+adv_bgm_26	Masao's Theme	ok	165.653	10.0	2	0	1722	ADV/BGM.BIN #26		flac/Masao's Theme (adv_bgm_26).flac	psf/Masao's Theme (adv_bgm_26).minipsf
+adv_bgm_27	Nanjou's Theme	ok	120.706	10.0	2	0	3707	ADV/BGM.BIN #27		flac/Nanjou's Theme (adv_bgm_27).flac	psf/Nanjou's Theme (adv_bgm_27).minipsf
+adv_bgm_28	Yukino's Theme	ok	272.261	10.0	2	0	2532	ADV/BGM.BIN #28		flac/Yukino's Theme (adv_bgm_28).flac	psf/Yukino's Theme (adv_bgm_28).minipsf
+adv_bgm_29	Ayase's Theme	ok	112.133	10.0	2	0	2158	ADV/BGM.BIN #29		flac/Ayase's Theme (adv_bgm_29).flac	psf/Ayase's Theme (adv_bgm_29).minipsf
+adv_bgm_30	Brown's Theme	ok	171.302	10.0	2	0	4390	ADV/BGM.BIN #30		flac/Brown's Theme (adv_bgm_30).flac	psf/Brown's Theme (adv_bgm_30).minipsf
+adv_bgm_31	Elly's Theme	ok	186.516	10.0	2	0	2034	ADV/BGM.BIN #31		flac/Elly's Theme (adv_bgm_31).flac	psf/Elly's Theme (adv_bgm_31).minipsf
+adv_bgm_32	Shadow~Serious	ok	286.823	10.0	2	0	1254	ADV/BGM.BIN #32		flac/Shadow~Serious (adv_bgm_32).flac	psf/Shadow~Serious (adv_bgm_32).minipsf
+adv_bgm_33	Theme of Kandori~Silence	ok	208.576	10.0	2	0	2751	ADV/BGM.BIN #33		flac/Theme of Kandori~Silence (adv_bgm_33).flac	psf/Theme of Kandori~Silence (adv_bgm_33).minipsf
+adv_bgm_34	Kandori's Theme~Pathos	ok	261.229	10.0	2	0	2716	ADV/BGM.BIN #34		flac/Kandori's Theme~Pathos (adv_bgm_34).flac	psf/Kandori's Theme~Pathos (adv_bgm_34).minipsf
+adv_bgm_35	Theme of Kandori~Ambition	ok	184.695	10.0	2	0	2176	ADV/BGM.BIN #35		flac/Theme of Kandori~Ambition (adv_bgm_35).flac	psf/Theme of Kandori~Ambition (adv_bgm_35).minipsf
+adv_bgm_36	Mystery	ok	150.911	10.0	2	0	712	ADV/BGM.BIN #36		flac/Mystery (adv_bgm_36).flac	psf/Mystery (adv_bgm_36).minipsf
+adv_bgm_37	Reiji's Theme	ok	216.617	10.0	2	0	2227	ADV/BGM.BIN #37		flac/Reiji's Theme (adv_bgm_37).flac	psf/Reiji's Theme (adv_bgm_37).minipsf
+adv_bgm_38	Consciousness	ok	222.617	10.0	2	0	2792	ADV/BGM.BIN #38		flac/Consciousness (adv_bgm_38).flac	psf/Consciousness (adv_bgm_38).minipsf
+adv_bgm_39	Encounter with Pandora	ok	229.605	10.0	2	0	2801	ADV/BGM.BIN #39		flac/Encounter with Pandora (adv_bgm_39).flac	psf/Encounter with Pandora (adv_bgm_39).minipsf
+adv_bgm_40	Maki's Theme~Sad	ok	230.022	10.0	2	0	1627	ADV/BGM.BIN #40		flac/Maki's Theme~Sad (adv_bgm_40).flac	psf/Maki's Theme~Sad (adv_bgm_40).minipsf
+adv_bgm_41	Maki's Theme~Loneliness	ok	112.298	10.0	2	0	793	ADV/BGM.BIN #41		flac/Maki's Theme~Loneliness (adv_bgm_41).flac	psf/Maki's Theme~Loneliness (adv_bgm_41).minipsf
+adv_bgm_42	Mai's Theme	ok	168.176	10.0	2	0	2882	ADV/BGM.BIN #42		flac/Mai's Theme (adv_bgm_42).flac	psf/Mai's Theme (adv_bgm_42).minipsf
+adv_bgm_43	Aki's Theme	ok	133.275	10.0	2	0	2941	ADV/BGM.BIN #43		flac/Aki's Theme (adv_bgm_43).flac	psf/Aki's Theme (adv_bgm_43).minipsf
+adv_bgm_44	Maki's Theme~Bright	ok	109.159	10.0	2	0	1100	ADV/BGM.BIN #44		flac/Maki's Theme~Bright (adv_bgm_44).flac	psf/Maki's Theme~Bright (adv_bgm_44).minipsf
+adv_bgm_45	Saeko-Sensei's Theme	ok	260.427	10.0	2	0	2007	ADV/BGM.BIN #45		flac/Saeko-Sensei's Theme (adv_bgm_45).flac	psf/Saeko-Sensei's Theme (adv_bgm_45).minipsf
+adv_bgm_46	Shrine (Philemon's Voice)	ok	350.823	10.0	2	0	4323	ADV/BGM.BIN #46		flac/Shrine (Philemon's Voice) (adv_bgm_46).flac	psf/Shrine (Philemon's Voice) (adv_bgm_46).minipsf
+adv_bgm_47	Last Event	ok	258.722	10.0	2	0	2584	ADV/BGM.BIN #47		flac/Last Event (adv_bgm_47).flac	psf/Last Event (adv_bgm_47).minipsf
+adv_bgm_48	Snow Queen's Theme~Main	ok	178.491	10.0	2	0	3189	ADV/BGM.BIN #48		flac/Snow Queen's Theme~Main (adv_bgm_48).flac	psf/Snow Queen's Theme~Main (adv_bgm_48).minipsf
+adv_bgm_49	Snow Queen's Theme~Sad	ok	210.900	10.0	2	0	1824	ADV/BGM.BIN #49		flac/Snow Queen's Theme~Sad (adv_bgm_49).flac	psf/Snow Queen's Theme~Sad (adv_bgm_49).minipsf
+adv_bgm_50	Snow Queen's Theme~Violent	ok	226.486	10.0	2	0	3643	ADV/BGM.BIN #50		flac/Snow Queen's Theme~Violent (adv_bgm_50).flac	psf/Snow Queen's Theme~Violent (adv_bgm_50).minipsf
+adv_bgm_51	Toro Confesses to Ayase	ok	109.975	10.0	2	0	2228	ADV/BGM.BIN #51		flac/Toro Confesses to Ayase (adv_bgm_51).flac	psf/Toro Confesses to Ayase (adv_bgm_51).minipsf
+adv_bgm_52	Theme of Nemurin's Love	ok	212.271	10.0	2	0	2021	ADV/BGM.BIN #52		flac/Theme of Nemurin's Love (adv_bgm_52).flac	psf/Theme of Nemurin's Love (adv_bgm_52).minipsf
+adv_bgm_53		ok	58.042	10.0	2	0	5278	ADV/BGM.BIN #53		flac/adv_bgm_53.flac	psf/adv_bgm_53.minipsf
+adv_bgm_54		ok	137.036	10.0	2	0	856	ADV/BGM.BIN #54		flac/adv_bgm_54.flac	psf/adv_bgm_54.minipsf
+adv_bgm_55		ok	73.838	10.0	2	0	2709	ADV/BGM.BIN #55		flac/adv_bgm_55.flac	psf/adv_bgm_55.minipsf
+adv_bgm_56		ok	99.063	10.0	2	0	3606	ADV/BGM.BIN #56		flac/adv_bgm_56.flac	psf/adv_bgm_56.minipsf
+adv_bgm_57	Generic BGM-B	ok	182.886	10.0	2	0	5833	ADV/BGM.BIN #57		flac/Generic BGM-B (adv_bgm_57).flac	psf/Generic BGM-B (adv_bgm_57).minipsf
+adv_bgm_58	Velvet Room	ok	256.718	10.0	2	0	1728	ADV/BGM.BIN #58		flac/Velvet Room (adv_bgm_58).flac	psf/Velvet Room (adv_bgm_58).minipsf
+adv_bgm_59		ok	79.875	10.0	2	0	715	ADV/BGM.BIN #59		flac/adv_bgm_59.flac	psf/adv_bgm_59.minipsf
+adv_bgm_60	Battle~Awakening	ok	160.456	10.0	2	0	2599	ADV/BGM.BIN #60		flac/Battle~Awakening (adv_bgm_60).flac	psf/Battle~Awakening (adv_bgm_60).minipsf
+adv_bgm_61		ok	15.034	10.0	2	0	1121	ADV/BGM.BIN #61		flac/adv_bgm_61.flac	psf/adv_bgm_61.minipsf
+adv_bgm_63		ok	79.875	10.0	2	0	2005	ADV/BGM.BIN #63		flac/adv_bgm_63.flac	psf/adv_bgm_63.minipsf
+dng_d00	Dungeon~School (After School)	ok	171.707	10.0	2	0	1692	D00/D00S.BIN + D00/D00A.VB		flac/Dungeon~School (After School) (dng_d00).flac	psf/Dungeon~School (After School) (dng_d00).minipsf
+dng_d01	Dungeon~City 1 Shopping District (East Exit)	ok	237.060	10.0	2	0	1543	D00/D01S.BIN + D00/D01A.VB		flac/Dungeon~City 1 Shopping District (East Exit) (dng_d01).flac	psf/Dungeon~City 1 Shopping District (East Exit) (dng_d01).minipsf
+dng_d02	Battle~Hospital (Before the Disaster)	ok	247.743	10.0	2	0	1521	D00/D02S.BIN + D00/D02A.VB		flac/Battle~Hospital (Before the Disaster) (dng_d02).flac	psf/Battle~Hospital (Before the Disaster) (dng_d02).minipsf
+dng_d03	Dungeon~Hospital (After Disaster)	ok	179.694	10.0	2	0	1324	D00/D03S.BIN + D00/D03A.VB		flac/Dungeon~Hospital (After Disaster) (dng_d03).flac	psf/Dungeon~Hospital (After Disaster) (dng_d03).minipsf
+dng_d04	Dungeon~Police Station	ok	238.950	10.0	2	0	4859	D00/D04S.BIN + D00/D04A.VB		flac/Dungeon~Police Station (dng_d04).flac	psf/Dungeon~Police Station (dng_d04).minipsf
+dng_d05	City 1 & 2 Shopping District (West Exit)	ok	248.828	10.0	2	0	2003	D00/D05S.BIN + D00/D05A.VB		flac/City 1 & 2 Shopping District (West Exit) (dng_d05).flac	psf/City 1 & 2 Shopping District (West Exit) (dng_d05).minipsf
+dng_d06	Dungeon~Nemesis Tower	ok	254.529	10.0	2	0	4968	D00/D06S.BIN + D00/D06A.VB	dng_d0d,dng_d1c	flac/Dungeon~Nemesis Tower (dng_d06).flac	psf/Dungeon~Nemesis Tower (dng_d06).minipsf
+dng_d07	Dungeon~Abandoned Factory Underground Passage	ok	225.247	10.0	2	0	2844	D00/D07S.BIN + D00/D07A.VB		flac/Dungeon~Abandoned Factory Underground Passage (dng_d07).flac	psf/Dungeon~Abandoned Factory Underground Passage (dng_d07).minipsf
+dng_d08		ok	287.173	10.0	2	0	2044	D01/D08S.BIN + D01/D08A.VB		flac/dng_d08.flac	psf/dng_d08.minipsf
+dng_d09		ok	100.983	10.0	2	0	6029	D01/D09S.BIN + D01/D09A.VB		flac/dng_d09.flac	psf/dng_d09.minipsf
+dng_d0a	Dungeon~Ice	ok	254.529	10.0	2	0	1865	D01/D0AS.BIN + D01/D0AA.VB	dng_d18	flac/Dungeon~Ice (dng_d0a).flac	psf/Dungeon~Ice (dng_d0a).minipsf
+dng_d0b	Dungeon~House	ok	231.343	10.0	2	0	3867	D01/D0BS.BIN + D01/D0BA.VB	dng_d1e	flac/Dungeon~House (dng_d0b).flac	psf/Dungeon~House (dng_d0b).minipsf
+dng_d0c	Dungeon~Ruins	ok	222.252	10.0	2	0	1421	D01/D0CS.BIN + D01/D0CA.VB		flac/Dungeon~Ruins (dng_d0c).flac	psf/Dungeon~Ruins (dng_d0c).minipsf
+dng_d0e	Dungeon ~ Black Market	ok	221.466	10.0	2	0	1602	D01/D0ES.BIN + D01/D0EA.VB		flac/Dungeon ~ Black Market (dng_d0e).flac	psf/Dungeon ~ Black Market (dng_d0e).minipsf
+dng_d0f	Dungeon~Kama Palace	ok	352.077	10.0	2	0	2390	D01/D0FS.BIN + D01/D0FA.VB		flac/Dungeon~Kama Palace (dng_d0f).flac	psf/Dungeon~Kama Palace (dng_d0f).minipsf
+dng_d11	Dungeon~Devil's Mountain	ok	242.493	10.0	2	0	2687	D02/D11S.BIN + D02/D11A.VB	dng_d15,dng_d19	flac/Dungeon~Devil's Mountain (dng_d11).flac	psf/Dungeon~Devil's Mountain (dng_d11).minipsf
+dng_d12	Dungeon~Hypnos Tower	ok	388.048	10.0	2	0	1227	D02/D12S.BIN + D02/D12A.VB	dng_d1a	flac/Dungeon~Hypnos Tower (dng_d12).flac	psf/Dungeon~Hypnos Tower (dng_d12).minipsf
+dng_d13		ok	130.352	10.0	2	0	3715	D02/D13S.BIN + D02/D13A.VB		flac/dng_d13.flac	psf/dng_d13.minipsf
+dng_d14	Dungeon~Deva-Yuga	ok	203.063	10.0	2	0	3129	D02/D14S.BIN + D02/D14A.VB	dng_d21	flac/Dungeon~Deva-Yuga (dng_d14).flac	psf/Dungeon~Deva-Yuga (dng_d14).minipsf
+dng_d16	Dungeon~Former Ice Castle	ok	352.346	10.0	2	0	858	D02/D16S.BIN + D02/D16A.VB		flac/Dungeon~Former Ice Castle (dng_d16).flac	psf/Dungeon~Former Ice Castle (dng_d16).minipsf
+dng_d17	Thanatos Tower	ok	280.270	10.0	2	0	2361	D02/D17S.BIN + D02/D17A.VB	dng_d1d	flac/Thanatos Tower (dng_d17).flac	psf/Thanatos Tower (dng_d17).minipsf
+dng_d1b	Dungeon ~ Reverse Dream World	ok	243.417	10.0	2	0	1005	D03/D1BS.BIN + D03/D1BA.VB		flac/Dungeon ~ Reverse Dream World (dng_d1b).flac	psf/Dungeon ~ Reverse Dream World (dng_d1b).minipsf
+dng_d1f	Dungeon~SEBEC Underground Research Lab	ok	347.265	10.0	2	0	2012	D03/D1FS.BIN + D03/D1FA.VB		flac/Dungeon~SEBEC Underground Research Lab (dng_d1f).flac	psf/Dungeon~SEBEC Underground Research Lab (dng_d1f).minipsf
+dng_d22	Dungeon~Pandora's Den (Deepmost Area)	ok	155.289	10.0	2	0	4542	D04/D22S.BIN + D04/D22A.VB	dng_d23	flac/Dungeon~Pandora's Den (Deepmost Area) (dng_d22).flac	psf/Dungeon~Pandora's Den (Deepmost Area) (dng_d22).minipsf
+dng_d24	Dungeon~City 1 School Revisited	ok	339.174	10.0	2	0	1209	D04/D24S.BIN + D04/D24A.VB		flac/Dungeon~City 1 School Revisited (dng_d24).flac	psf/Dungeon~City 1 School Revisited (dng_d24).minipsf
+map00_1488	City 1 Tranquility	ok	110.292	10.0	2	0	1750	map00 SEQ@0x1488		flac/City 1 Tranquility (map00_1488).flac	psf/City 1 Tranquility (map00_1488).minipsf
+map00_4258		ok	58.158	10.0	2	0	229	map00 SEQ@0x4258	map00_4e64	flac/map00_4258.flac	psf/map00_4258.minipsf
+map00_5a70		silent	61.584	10.0	2	0	0	map00 SEQ@0x5a70			
+map01_1888	City 1 Post-Disaster	ok	218.625	10.0	2	0	2497	map01 SEQ@0x1888	map02_1888	flac/City 1 Post-Disaster (map01_1888).flac	psf/City 1 Post-Disaster (map01_1888).minipsf
+map01_57c0		ok	58.159	10.0	2	0	1929	map01 SEQ@0x57c0	map02_57c0	flac/map01_57c0.flac	psf/map01_57c0.minipsf
+map01_6468		silent	61.584	10.0	2	0	0	map01 SEQ@0x6468	map02_6468		
+map03_2688	City 2 Accident	ok	217.553	10.0	2	0	2889	map03 SEQ@0x2688	map05_2688,map06_2688	flac/City 2 Accident (map03_2688).flac	psf/City 2 Accident (map03_2688).minipsf
+map03_42f8		ok	88.228	10.0	2	0	1756	map03 SEQ@0x42f8	map05_42f8,map06_42f8	flac/map03_42f8.flac	psf/map03_42f8.minipsf
+map03_4c44		silent	61.584	10.0	2	0	0	map03 SEQ@0x4c44	map05_4c44,map06_4c44		
+map04_1888	City 2	ok	144.140	10.0	2	0	2131	map04 SEQ@0x1888		flac/City 2 (map04_1888).flac	psf/City 2 (map04_1888).minipsf
+map04_3ef4		ok	60.165	10.0	2	0	1823	map04 SEQ@0x3ef4		flac/map04_3ef4.flac	psf/map04_3ef4.minipsf
+map04_49dc		silent	61.584	10.0	2	0	0	map04 SEQ@0x49dc			
+casino_b_1eadc		silent	146.079	10.0	2	0	0	casino_b SEQ@0x1eadc			
+casino_c_14e30		ok	146.080	10.0	2	0	1524	casino_c SEQ@0x14e30		flac/casino_c_14e30.flac	psf/casino_c_14e30.minipsf
+casino_d_20f88		silent	146.079	10.0	2	0	0	casino_d SEQ@0x20f88			
+casino_p_200fc		silent	146.079	10.0	2	0	0	casino_p SEQ@0x200fc			
+casino_s_c0ec		ok	146.080	10.0	2	0	706	casino_s SEQ@0xc0ec		flac/casino_s_c0ec.flac	psf/casino_s_c0ec.minipsf
+name_entry_32fb0	Name Entry	ok	99.314	10.0	2	0	840	name_entry SEQ@0x32fb0		flac/Name Entry (name_entry_32fb0).flac	psf/Name Entry (name_entry_32fb0).minipsf
+tyn_2c		ok	89.986	10.0	2	0	1662	tyn SEQ@0x2c		flac/tyn_2c.flac	psf/tyn_2c.minipsf
+tup_c		ok	102.770	10.0	2	0	1295	tup SEQ@0xc		flac/tup_c.flac	psf/tup_c.minipsf
+ending_3db804	SEBEC Chapter Good Ending	ok	761.228	10.0	2	0	1026	EXE/END.BIN SEQ@0x3db804		flac/SEBEC Chapter Good Ending (ending_3db804).flac	psf/SEBEC Chapter Good Ending (ending_3db804).minipsf
+ending_419804	SEBEC Chapter Bad Ending 2	ok	392.493	10.0	2	0	2157	EXE/END.BIN SEQ@0x419804		flac/SEBEC Chapter Bad Ending 2 (ending_419804).flac	psf/SEBEC Chapter Bad Ending 2 (ending_419804).minipsf
+ending_47d804	Snow Queen Chapter Good Ending	ok	679.798	10.0	2	0	2600	EXE/END.BIN SEQ@0x47d804		flac/Snow Queen Chapter Good Ending (ending_47d804).flac	psf/Snow Queen Chapter Good Ending (ending_47d804).minipsf
+ending_4d1004	Snow Queen Chapter Bad Ending 2	ok	417.031	10.0	2	0	962	EXE/END.BIN SEQ@0x4d1004	ending_4d2004	flac/Snow Queen Chapter Bad Ending 2 (ending_4d1004).flac	psf/Snow Queen Chapter Bad Ending 2 (ending_4d1004).minipsf

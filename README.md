@@ -1,9 +1,21 @@
-# Persona 2 (PS1) soundtrack rip — Innocent Sin + Eternal Punishment
+# Persona (PS1) soundtrack rip — Persona 1, Innocent Sin + Eternal Punishment
 
-Work area for ripping the sequenced BGM of both Japanese PS1 games.
+Work area for ripping the sequenced BGM of the Japanese PS1 games
+(Persona 2 IS/EP, and Persona 1 — `p1/`).
 The translation repo at `/home/ayla/Projects/persona-2-translation` is
 read-only reference; `data/` here is a symlink to its disc images.
 Nothing is written to the repo.
+
+## Quick start
+
+    python3 tools/rip_all.py --discs /folder/with/your/dumps [--p1-ost /path/to/P1/OST]
+
+finds the disc images by their boot executable (`tools/find_discs.py`; any
+folder layout or file name works, or give `--disc p1=/path/x.bin`, set
+`PERSONA_DISC_P1`, or list paths in `discs.json`), builds `tools/psxdrv` and
+extracts the Persona 1 soundtrack (FLAC + PSF), the XA music and every
+game's movie soundtrack. The Persona 2 BGM sets are produced by the
+individual tools below.
 
 ## Layout
 
@@ -12,11 +24,21 @@ Nothing is written to the repo.
   - `samples/` — per-bank decoded sample WAVs + TSVs (108 unique banks)
   - `flac/` — 141 rendered tracks (2 loops + 10 s fade) + 3 XA music clips
     (44.1 kHz FLAC; original XA sector streams in `xa/`)
-  - Movie audio is intentionally not extracted.
+  - Movie soundtracks: the `Fxxxx.flac` files in `flac/` (index: `movies.tsv`).
   - `songlist.tsv` — sid → dungeon/event/battle hint, OST match, duration, files
   - `FORMAT.md` — container/SEQ/VAB/driver formats and addresses
 - `ep/` — Eternal Punishment (SLPS-02785, Japan), same structure
   (197 sids, 125 unique banks). See `ep/FORMAT.md` for EP deltas.
+- `p1/` — Megami Ibunroku Persona (SLPS-00500): stock Sony libsnd, so
+  `tools/p1_rip.py` builds per-song (SEQ + VAB header + sample body)
+  inputs from `ADV/BGM.BIN`+`BVB.BIN`, the dungeon `S.BIN`/`.VB` pairs,
+  the map/casino/name-entry/ending containers and renders them with
+  `psxdrv --cfg p1_drv.cfg` (libsnd mode). `flac/` (104 unique songs),
+  `psf/` (`megami_ibunroku_persona.psflib` + 104 `.minipsf`, each checked
+  by playing it through its real PSF stub), `songlist.tsv`, `names.tsv`
+  (titles from the official soundtrack; only confident matches are used
+  in file names), `FORMAT.md`; movie audio in `flac/` (index `movies.tsv`). Needs the
+  original SLPS-00500 pressing (the Rev 1 build has other addresses).
 - `sumaru-tv/` — Sumaru TV Special Preview Disc (SLPS-028.26):
   same BGM set as IS (141 sids, byte-identical seq/bank triples) +
   preview movies. Its only exclusives are 5 SE container bundles.
@@ -53,6 +75,10 @@ per disc.
     keeping IS > EP > IS Demo > Sumaru TV; non-canonical copies become
     same-stem `.txt` pointers, intra-disc aliases merge into one
     multi-name file, demo-only sequences get a `(beta variant)` marker
+  - `p1_rip.py` + `p1_drv.cfg` — Persona 1 song finder, renderer and PSF
+    builder (libsnd mode of `psxdrv`; see `p1/FORMAT.md`);
+    `identify_p1.py` (OST titles), `verify_p1_psf.py` (plays every PSF)
+  - `find_discs.py`, `rip_all.py` — disc discovery and the one-command run
   - `psxdrv.c` + `render_drv.py` — FLAC renderer: runs the game's own
     driver code headless (R3000 interpreter + SPU core) and renders
     2 loops + 10 s fade (or to natural end); per-game addresses in
@@ -61,7 +87,7 @@ per disc.
     (superseded by psxdrv; kept for reference)
   - `songlist.py`, `check_psf.py`, `find_driver.py`, `word_scan.py`,
     `disasm_range.py`, `match_funcs.py`, `xa_decode.py`, `extract_xa.py`, `jal_scan.py`,
-    `extract_movies.py`
+    `extract_movies.py` (movie soundtrack extractor)
 
 ## Song definition
 
@@ -96,8 +122,10 @@ EP dungeon indices and first event-file hints from the disc data).
   (raw sector stream, `.xa`) is kept in `<game>/xa/` alongside the
   44.1 kHz FLAC renders in `<game>/flac/` (`tools/extract_xa.py is|ep`;
   its `--inspect` mode decodes every channel of a stream for checking).
-  Movie audio (IS F0142-F0160, EP F0866-F0880, etc.) is intentionally
-  not extracted.
+  Movie audio of every game is extracted to `<game>/flac/` by
+  `tools/extract_movies.py <disc.bin> <game>/flac` (FLAC per movie plus
+  `<game>/movies.tsv`; Persona 1 reads the `.STR` files, the Persona 2 discs
+  every streamed FILEPOS file except the XA voice/music banks).
 - Proof against the real games: boot a disc in DuckStation to the
   title screen (BGM playing) and capture media — that recording can
   be correlated (onset alignment, spectrum) against the matching

@@ -1,0 +1,5 @@
+name	source	audio_channels	duration_s	silent_s	mean_rms
+F0091	FILEPOS #91	1	25.8	0/25	3232
+F0107	FILEPOS #107	1	14.1	2/14	3281
+F0108	FILEPOS #108	1	42.9	0/42	5360
+F0889	FILEPOS #889	8	SKIP (voice/music bank, use extract_xa.py)

@@ -1,49 +1,50 @@
 0x1000	Seven Sisters High School A
-0x1020	蝸牛山
+0x1020	Mt. Katatsumuri
+0x1040	Morimoto Hospital
 0x1060	Bomb Shelter
 0x1080	Mu Continent
-0x10a0	クラブ・ゾディアック
-0x10c1	青葉公園
+0x10a0	Club Zodiac
+0x10c1	Aoba Park
 0x10e0	Time Count
 0x1100	Concert Hall
-0x1101	理学研究所
+0x1101	Science Laboratory
 0x1120	Smile Hirasaka
-0x1140	裏珠閒瑠TV
-0x1160	スマイル平坂
-0x1180	廃工場
-0x11a0	日輪丸
+0x1140	Other Side Sumaru TV
+0x1160	Smile Hirasaka
+0x1180	Abandoned Factory
+0x11a0	Nichirinmaru
 0x11c0	Mt. Katatsumuri
-0x11c1	海底遺跡
+0x11c1	Undersea Ruins
 0x11e0	Caracol
 0x1200	Leo Shrine
-0x1201	地下鉄工事現場
-0x1220	相性占い;モナドマンダラ
+0x1201	Subway Construction Site
+0x1220	Affinity Readings;Monado Mandala
 0x1240	Hiiragi Psychotherapy;Taurus Shrine
-0x1241	サトミタダシ平坂店;ベルベットナナシアレンジ;珠閒瑠城
-0x1280	春日山高校
+0x1241	Satomi Tadashi Hirasaka Shop;Velvet Room (Nameless) Arrange;Sumaru Castle
+0x1280	Kasugayama High School
 0x12a0	Xibalba
-0x12c0	ギガ・マッチョ
+0x12c0	Giga Macho
 0x1300	Time Count
-0x15a0	七姉妹学園
-0x2000	戦闘
-0x2002	ボス戦闘
+0x15a0	Seven Sisters High School
+0x2000	Battle
+0x2002	Boss Battle
 0x3005	Velvet Room
-0x3007	回想(懐かしい)
-0x3008	舞耶(テーマ2)
-0x3009	管制室
+0x3007	Reminiscence (Beloved)
+0x3008	Maya (Theme 2)
+0x3009	Control Room
 0x300a	BGM III
 0x300c	BGM II
-0x300d	謎
+0x300d	Enigma
 0x300e	Parabellum II
-0x300f	巨悪
-0x3010	回想(悲しい)
-0x3011	幻想
-0x3013	ペントハウス
-0x3014	日常
+0x300f	A Great Evil
+0x3010	Reminiscence (Sad)
+0x3011	Illusions
+0x3013	Penthouse
+0x3014	Everyday
 0x3015	Maya's Death
 0x3016	Tension
 0x3017	Evil Moves
-0x301e	EX最終戦闘
+0x301e	EX Final Battle
 0x3023	Lunar Palace Kounan
 0x3024	Ginko's Theme
 0x3025	Premonition
@@ -73,28 +74,29 @@
 0x3042	Silverman Residence
 0x3043	BGM I
 0x3044	Event Scene B
-0x3045	時間城
+0x3045	Time Castle
 0x3046	kaori
 0x3047	Gatten Sushi
 0x3048	Satomi Tadashi ~ Rengedai Shop
-0x3049	赤提灯しらいし
-0x304a	東亜ディフェンス(特殊武器店)
+0x3049	Akachochin Shiraishi
+0x304a	Toa Defense (Special Weapon Store)
 0x304b	Toa Defense
-0x304c	富永カイロプラクティック
-0x304f	TONY’S SHOP(不思議アイテム店)
+0x304c	Tominaga Chiropractic
+0x304f	TONY'S SHOP (Wonder Item Store)
 0x3050	TONY'S SHOP
 0x3051	Peace Diner
-0x3053	サトミタダシ夢崎店
-0x3054	ムー大陸
+0x3052	BIKINI LINE
+0x3053	Satomi Tadashi Yumesaki Shop
+0x3054	Mu Continent
 0x3056	Parabellum
 0x3058	etheria
 0x3059	W.SLASH
 0x305a	Satomi Tadashi ~ Aoba Shop
-0x305b	珠閒瑠ジニー
+0x305b	Sumaru Genie
 0x305c	Jolly Roger
-0x305d	柊サイコセラピー
+0x305d	Hiiragi Psychotherapy
 0x305e	Satomi Tadashi ~ Konan Shop
-0x305f	Le Cleir de lune(特殊武器店)
+0x305f	Le Cleir de lune (Special Weapon Store)
 0x3060	Le Cleir-de-lune
 0x3061	Padparacha
 0x3062	Ebony

@@ -24,7 +24,7 @@ def load_psf(path: Path):
     rest = d[16 + r + n:]
     tags = {}
     if rest.startswith(b"[TAG]"):
-        for part in rest[5:].split(b"\0"):
+        for part in rest[5:].replace(b"\n", b"\0").split(b"\0"):
             if b"=" in part:
                 k, v = part.split(b"=", 1)
                 tags[k.decode()] = v.decode()
@@ -40,7 +40,8 @@ def main() -> None:
         exe, info = load_psf(Path(fn))
         assert info["tags"].get("_lib") == lib_path.name, f"{fn}: _lib mismatch"
         # superimpose range must start at/after stub params area and not cover stub entry code (< +0x200)
-        assert info["taddr"] >= lib_info["pc0"] + 0x200 or info["taddr"] == lib_info["pc0"], fn
+        assert (info["taddr"] >= lib_info["pc0"] + 0x200 or info["taddr"] == lib_info["pc0"]
+                or info["taddr"] + info["tsize"] <= lib_info["pc0"]), fn  # P2: params after stub; P1: below it
         ok += 1
     print(f"{ok} minipsf OK")
 

@@ -41,13 +41,19 @@ chain containers (F0051/F0052/F0799/events).
 
 EP voices are mostly F0865 (XA stream, 207 clips per repo docs) and SPU
 voice banks (F0850 `plyse1xx`, F0833, F0864 contact talk, F0051/F0851
-SEs). BGM is chain-container only, except for two XA music streams: F0865
-(8 stereo 37.8 kHz channels, 3016-3822 sectors each) channels 5
-(185.3 s) and 7 (203.8 s) are continuous music with no silences;
-channels 0-4 and 6 are voice (many silence-separated clips). Delivered
-as `ep/flac/xa_ch5_channel.flac`, `xa_ch7_channel.flac` (44.1 kHz) with
-raw sector streams in `ep/xa/`. (An earlier note here, based on the
-translation repo's doc, wrongly called the whole stream voice.)
+SEs). BGM is chain-container only, except for XA music in F0865
+(8 stereo 37.8 kHz channels, 3016-3822 sectors each): channels 5
+(185.3 s, Persona Mambo) and 7 (203.8 s) are continuous music with no
+silences; channels 0-4 are voice (many silence-separated clips).
+Delivered as `ep/flac/xa_ch5_channel.flac`, `xa_ch7_channel.flac`
+(44.1 kHz) with raw sector streams in `ep/xa/`. Channel 6 is mostly
+voice/speech, but its tail is Persona Rock: waveform-aligned to the
+OST track, the song starts at 130.555 s in the channel; the delivered
+extract `ep/flac/xa_ch6_persona_rock.flac` is trimmed to 131.255 s
+(past the intro moan) through the channel end (43.4 s), with raw
+sectors in `ep/xa/xa_ch6_persona_rock.xa`. (An earlier note here,
+based on the translation repo's doc, wrongly called the whole stream
+voice.)
 
 ## Driver entry points (EP, matched to IS by masked pattern matching)
 
@@ -94,9 +100,10 @@ was re-verified as described in `../is/FORMAT.md`.
 ## Movie audio (vocal songs)
 
 EP streamed files F0866-F0880 are movies (MDEC video + XA stereo audio
-on channel 1, submode 0x64 audio sectors). Movie audio is intentionally
-not extracted in this rip.
-F0865 (voice stream, 207 clips per repo docs) was checked per channel:
-dense dialogue with phrase pauses throughout, longest candidate segment
-(ch0 sectors 2457-3274, 35.7 s) is continuous speech-like audio with
-pause gaps — no hidden song.
+on channel 1, submode 0x64 audio sectors). Their audio is extracted to
+`ep/flac/F0866.flac` … `F0880.flac` by `tools/extract_movies.py`
+(index: `ep/movies.tsv`), like the other games.
+F0865 (207 clips per repo docs) was checked per channel: channels 0-4
+are dense dialogue with phrase pauses throughout. Channel 6 is voice
+until 130.555 s, where Persona Rock starts (see above) — waveform
+alignment holds to 0.5 ms over the first 30 s against the OST track.

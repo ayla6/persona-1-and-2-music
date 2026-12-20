@@ -554,9 +554,11 @@ static Event events[64];
 
 static u32 run_func(u32 entry, u32 a0, u32 a1, u32 a2, u32 a3, u32 sp, int is_exc);
 
+static u32 pc_ring[16]; static int pc_ri = 0;
 static void bios_call(u32 table, u32 fn) {
     u32 a0 = R[4], a1 = R[5], a2 = R[6], a3 = R[7];
     if (verbose) fprintf(stderr, "[bios] %02x:%02x a0=%x a1=%x a2=%x a3=%x ra=%x\n", table, fn, a0, a1, a2, a3, R[31]);
+    if (verbose && table == 0xa0 && fn == 0) { fprintf(stderr, "  pcs:"); for (int i = 1; i <= 10; i++) fprintf(stderr, " %08x", pc_ring[(pc_ri - 1 - i) & 15]); fprintf(stderr, "\n"); }
     R[2] = 0;
     if (table == 0xb0) {
         switch (fn) {
@@ -580,6 +582,11 @@ static void bios_call(u32 table, u32 fn) {
         }
     } else if (table == 0xa0) {
         /* heap init, flush cache, GPU cw, bu_init, 96_remove: no-ops */
+        if (fn == 0x13) { /* SetJmp(buf): ra, sp, fp, s0-s7, gp; returns 0 */
+            wr(a0 + 0, R[31], 4); wr(a0 + 4, R[29], 4); wr(a0 + 8, R[30], 4);
+            for (int i = 0; i < 8; i++) wr(a0 + 0xc + 4 * i, R[16 + i], 4);
+            wr(a0 + 0x2c, R[28], 4);
+        }
     } else if (table == 0xc0) {
         /* SysEnqIntRP / SysDeqIntRP / ChangeClearRCnt: no-ops */
     }
@@ -594,6 +601,7 @@ static void do_syscall(void) {
 
 static void cpu_step(void) {
     u32 p = PC & 0x1fffffff;
+    pc_ring[pc_ri++ & 15] = PC;
     if (p == 0xa0 || p == 0xb0 || p == 0xc0) {
         bios_call(p, R[9]);
         PC = R[31]; NPC = PC + 4; ld_reg = 0; cyc += 20; return;
@@ -796,6 +804,23 @@ typedef struct {
 /* Innocent Sin (SLPS-02100 Rev 1) */
 static Cfg cfg = {0x80024ef0u, 0x8003b894u, 0x8003c064u, 0x8003c3d4u, 0x800255a8u, 0x80025004u,
                   0x8006D6D8u, 0x80080970u, 0x80080980u, 0x80080be0u, 0x80036184u, 14u};
+/* Plain-libsnd games (Persona 1): the song is started by calling the Sony
+ * libsnd API in the game exe directly, in the order the game itself uses. */
+typedef struct {
+    int on;
+    u32 pre[4]; int npre;      /* optional calls before SsInit (no args) */
+    u32 init;                  /* SsInit */
+    u32 mvol;                  /* SsSetMVol(l, r) */
+    u32 settable, table_addr;  /* SsSetTableSize(table, s_max, t_max) */
+    u32 tickmode;              /* SsSetTickMode(mode) */
+    u32 flag_on;               /* tiny setter the game calls before SsStart */
+    u32 start;                 /* SsStart */
+    u32 rev_type, rev_depth, rev_on;
+    u32 vab_open, vab_trans, vab_wait;
+    u32 seq_open, seq_vol, seq_play, seq_tbl;
+    u32 smax, tmax, tick_mode_val, rtype_val, rdepth_val;
+} SsCfg;
+static SsCfg ss = {0};
 static void load_cfg(const char *path) {
     FILE *f = fopen(path, "r"); if (!f) { perror(path); exit(1); }
     char line[256]; char k[64]; unsigned long v;
@@ -807,11 +832,27 @@ static void load_cfg(const char *path) {
         else if (!strcmp(k, "slot_tbl")) cfg.slot_tbl = v; else if (!strcmp(k, "slot_state")) cfg.slot_state = v;
         else if (!strcmp(k, "group_tbl")) cfg.group_tbl = v; else if (!strcmp(k, "seq_tbl")) cfg.seq_tbl = v;
         else if (!strcmp(k, "seq_setvol")) cfg.seq_setvol = v; else if (!strcmp(k, "nslots")) cfg.nslots = v;
+        else if (!strcmp(k, "libsnd")) ss.on = (int)v;
+        else if (!strcmp(k, "ss_pre")) { if (ss.npre < 4) ss.pre[ss.npre++] = v; }
+        else if (!strcmp(k, "ss_init")) ss.init = v; else if (!strcmp(k, "ss_mvol")) ss.mvol = v;
+        else if (!strcmp(k, "ss_settable")) ss.settable = v; else if (!strcmp(k, "ss_table_addr")) ss.table_addr = v;
+        else if (!strcmp(k, "ss_tickmode")) ss.tickmode = v; else if (!strcmp(k, "ss_flag_on")) ss.flag_on = v;
+        else if (!strcmp(k, "ss_start")) ss.start = v;
+        else if (!strcmp(k, "ss_rev_type")) ss.rev_type = v; else if (!strcmp(k, "ss_rev_depth")) ss.rev_depth = v;
+        else if (!strcmp(k, "ss_rev_on")) ss.rev_on = v;
+        else if (!strcmp(k, "ss_vab_open")) ss.vab_open = v; else if (!strcmp(k, "ss_vab_trans")) ss.vab_trans = v;
+        else if (!strcmp(k, "ss_vab_wait")) ss.vab_wait = v;
+        else if (!strcmp(k, "ss_seq_open")) ss.seq_open = v; else if (!strcmp(k, "ss_seq_vol")) ss.seq_vol = v;
+        else if (!strcmp(k, "ss_seq_play")) ss.seq_play = v; else if (!strcmp(k, "ss_seq_tbl")) ss.seq_tbl = v;
+        else if (!strcmp(k, "ss_smax")) ss.smax = v; else if (!strcmp(k, "ss_tmax")) ss.tmax = v;
+        else if (!strcmp(k, "ss_tick_mode")) ss.tick_mode_val = v;
+        else if (!strcmp(k, "ss_rev_type_val")) ss.rtype_val = v; else if (!strcmp(k, "ss_rev_depth_val")) ss.rdepth_val = v;
         else fprintf(stderr, "cfg: unknown key %s\n", k);
     }
     fclose(f);
 }
 static u32 cget(u32 a) { return rd(a, 4); }
+
 
 static u32 g_sid = 0; static int g_sid_set = 0;
 static u64 g_song_start_sample = 0;
@@ -910,6 +951,80 @@ static int play_song(u32 gp, double vbl_hz, int seq_vol_override) {
     return 0;
 }
 
+/* ---- libsnd mode ------------------------------------------------------
+ * Parameter block at SS_BASE+0x200 (written by the minipsf):
+ *   +0x00 VAB header address   +0x04 VAB body address
+ *   +0x08 SEQ address          +0x0c SsSeqPlay play_mode
+ *   +0x10 SsSeqPlay l_count    +0x14 SsSeqSetVol volume (l=r)
+ */
+#define SS_BASE 0x80100000u
+static int play_song_ss(u32 gp, double vbl_hz) {
+    u32 sp = 0x801ffe00u;
+    u32 base = SS_BASE + 0x200;
+    u32 vab_hdr = cget(base + 0x00), vab_body = cget(base + 0x04), seq_addr = cget(base + 0x08);
+    u32 play_mode = cget(base + 0x0c), l_count = cget(base + 0x10), seq_volume = cget(base + 0x14);
+    R[28] = gp;
+    for (int i = 0; i < ss.npre; i++) run_func(ss.pre[i], 0, 0, 0, 0, sp, 0);
+    run_func(ss.init, 0, 0, 0, 0, sp, 0);
+    run_func(ss.settable, ss.table_addr, ss.smax, ss.tmax, 0, sp, 0);
+    run_func(ss.tickmode, ss.tick_mode_val, 0, 0, 0, sp, 0);
+    if (ss.flag_on) run_func(ss.flag_on, 0, 0, 0, 0, sp, 0);
+    run_func(ss.start, 0, 0, 0, 0, sp, 0);
+    if (ss.mvol) run_func(ss.mvol, 0x7f, 0x7f, 0, 0, sp, 0);
+    if (ss.rev_type) run_func(ss.rev_type, ss.rtype_val, 0, 0, 0, sp, 0);
+    if (ss.rev_depth) run_func(ss.rev_depth, ss.rdepth_val, ss.rdepth_val, 0, 0, sp, 0);
+    if (ss.rev_on) run_func(ss.rev_on, 0, 0, 0, 0, sp, 0);
+    if (verbose) fprintf(stderr, "ss init done: hook=%x I_MASK=%x cyc=%llu\n", hook_jmpbuf, I_MASK, (unsigned long long)cyc);
+    s32 vid = (s32)(s16)run_func(ss.vab_open, vab_hdr, (u32)-1, 0, 0, sp, 0);
+    run_func(ss.vab_trans, vab_body, (u32)vid, 0, 0, sp, 0);
+    run_func(ss.vab_wait, 1, 0, 0, 0, sp, 0);
+    s32 sid = (s32)(s16)run_func(ss.seq_open, seq_addr, (u32)vid, 0, 0, sp, 0);
+    if (verbose) fprintf(stderr, "vab id %d seq id %d\n", vid, sid);
+    if (vid < 0 || sid < 0) { fprintf(stderr, "libsnd: vab/seq open failed (%d,%d)\n", vid, sid); return 4; }
+    run_func(ss.seq_vol, (u32)sid, seq_volume, seq_volume, 0, sp, 0);
+    run_func(ss.seq_play, (u32)sid, play_mode, l_count, 0, sp, 0);
+    double cyc_per_frame = 33868800.0 / vbl_hz;
+    u64 start = cyc; u64 k = 0;
+    g_song_start_sample = start / 768;
+    u64 max_cyc = start + (u64)(opt_max * 33868800.0);
+    u64 end_cyc = opt_fixed > 0 ? start + (u64)(opt_fixed * 33868800.0) + 768 * 2 : 0;
+    u32 prev_ptr = 0; int armed = 0; u64 quiet_since = 0; int ended = 0;
+    while (cyc < (end_cyc ? end_cyc : max_cyc)) {
+        k++;
+        u64 t = start + (u64)((double)k * cyc_per_frame);
+        if (t > cyc) cyc = t;
+        raise_irq(0);
+        deliver_irqs();
+        if (end_cyc) continue;
+        u32 sq = rd(ss.seq_tbl + 4 * (u32)sid, 4);
+        u32 ptr = rd(sq + 4, 4), fl = rd(sq + 0x90, 4);
+        if (verbose && k % 60 == 0) fprintf(stderr, "t=%.1f seq=%d sq=%x ptr=%x fl=%x armed=%d\n",
+            (double)(cyc - start) / 33868800.0, sid, sq, ptr, fl, armed);
+        double now = (double)(cyc - start) / 33868800.0;
+        if (fl & 1) armed = 1;
+        if (armed && !ended && !(fl & 1)) { ended = 1; res_ended = 1; res_len = now; quiet_since = 0; }
+        if (!ended && armed && prev_ptr && ptr < prev_ptr && (fl & 1)) {
+            if (res_njump < 16) res_jump[res_njump++] = now;
+            if (verbose) fprintf(stderr, "loop jump %d at %.3fs\n", res_njump, now);
+            if (res_njump >= opt_loops) { res_len = now; res_fade = opt_tail; end_cyc = cyc + (u64)(opt_tail * 33868800.0) + 768 * 2; }
+        }
+        prev_ptr = ptr;
+        if (ended) {
+            u64 si = cyc / 768; double peak = 0;
+            for (u64 q = si > 4410 ? si - 4410 : 0; q + 1 < spu_samples_done && q < si; q++) {
+                double a = fabs((double)wav[q * 2]); if (a > peak) peak = a;
+            }
+            if (peak < 16) { if (!quiet_since) quiet_since = cyc; if (cyc - quiet_since > 33868800ull / 2) { end_cyc = cyc; break; } }
+            else quiet_since = 0;
+            if (now > res_len + 12.0) { end_cyc = cyc; break; }
+        }
+    }
+    if (!end_cyc) end_cyc = cyc;
+    res_len = (double)(end_cyc - start) / 33868800.0;
+    if (opt_fixed > 0 || res_ended) res_fade = 0;
+    return 0;
+}
+
 int main(int argc, char **argv) {
     if (argc < 4) { fprintf(stderr, "usage: psxdrv lib.psf mini.psf out.wav [options]\n"); return 1; }
     double vbl_hz = 53693175.0 / (3412.5 * 263.0);
@@ -960,7 +1075,7 @@ int main(int argc, char **argv) {
                 (double)spu_samples_done / 44100.0, (unsigned long long)instr_count);
         return 0;
     }
-    int rc = play_song(gp0, vbl_hz, seq_vol_override);
+    int rc = ss.on ? play_song_ss(gp0, vbl_hz) : play_song(gp0, vbl_hz, seq_vol_override);
     if (rc) return rc;
     u64 n = (u64)(res_len * 44100.0);
     cyc = (g_song_start_sample + n + 2) * 768; spu_sync();

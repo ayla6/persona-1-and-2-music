@@ -43,6 +43,9 @@ import disc  # noqa: E402
 
 PSXDRV = HERE / "psxdrv"
 CFG = HERE / "p1_drv.cfg"
+CFG_REV1 = HERE / "p1_rev1_drv.cfg"
+GP_REV1 = 0x80055BD0
+REV1_EXE_SHA1 = "fd0af59ae98d"   # Rev 1 build: different libsnd addresses + gp
 
 TEXT_ADDR = 0x80010000
 PARAM_ADDR = 0x80100200
@@ -355,7 +358,7 @@ def stub_asm(c: dict[str, int]) -> str:
 
 def build_stub() -> bytes:
     import asm_stub
-    return asm_stub.assemble(stub_asm(read_cfg()), STUB_ADDR)
+    return asm_stub.assemble(stub_asm(read_cfg(CFG)), STUB_ADDR)
 
 
 def tag_bytes(tags: dict[str, str]) -> bytes:
@@ -492,6 +495,9 @@ def main() -> None:
     import find_discs
     im = disc.Image(str(find_discs.resolve("p1", a.disc, a.discs)))
     exe, songs = load_songs(im)
+    if hashlib.sha1(exe).hexdigest().startswith(REV1_EXE_SHA1):
+        globals()["CFG"], globals()["GAME_GP"] = CFG_REV1, GP_REV1
+        print("Rev 1 build: using p1_rev1_drv.cfg", file=sys.stderr)
     if a.only:
         songs = [s for s in songs if s.name in a.only]
     if a.cmd == "list":

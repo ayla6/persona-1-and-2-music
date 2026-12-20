@@ -22,8 +22,9 @@ Only raw 2352-byte `.bin` dumps are used (the tools read XA sectors);
 tools/ecm_decode.py). When several dumps of one game are found the first
 in sorted path order wins; pass an explicit path to pick another.
 
-P1: the original SLPS-00500 pressing is required (its exe hash is checked);
-the Rev 1 dump is a different build with other function addresses.
+P1: both the original SLPS-00500 pressing and the Rev 1 build are
+supported (exe hash checked; p1_rip.py picks the matching driver config
+and gp per build — Rev 1 renders bit-identical audio to the original).
 
 CLI: find_discs.py [--discs DIR ...]   prints every disc found.
 """
@@ -55,10 +56,10 @@ GAME_NAMES = {
     "sumaru-tv": "Sumaru TV Special Preview Disc",
 }
 MIN_SIZE = 100 * 1024 * 1024
-# Builds the driver addresses were verified on (sha1 prefix of the boot exe).
-# Other dumps boot the same exe name but are different builds (e.g. P1 Rev 1)
-# and would need their own address config; they are reported but not used.
-KNOWN_EXE = {"p1": "cafb3ce55e"}
+# Builds the driver addresses were verified on (sha1 prefixes of the boot exe).
+# Other dumps boot the same exe name but are different builds; they are
+# reported but not used. P1: cafb3ce55e = original pressing, fd0af59ae98d = Rev 1.
+KNOWN_EXE = {"p1": ("cafb3ce55e", "fd0af59ae98d")}
 
 
 def identify(path: Path) -> str | None:
@@ -71,8 +72,8 @@ def identify(path: Path) -> str | None:
         if game in KNOWN_EXE:
             exe = hashlib.sha1(im.read_iso_file(im.iso()[im.executable()])).hexdigest()
             if not exe.startswith(KNOWN_EXE[game]):
-                print(f"note: {path.name}: different {GAME_NAMES[game]} build "
-                      f"({exe[:10]}); only the original release (SLPS-00500 first pressing) is supported", file=sys.stderr)
+                print(f"note: {path.name}: unsupported {GAME_NAMES[game]} build "
+                      f"({exe[:10]}); supported builds: {', '.join(KNOWN_EXE[game])}", file=sys.stderr)
                 return None
         return game
     except Exception:

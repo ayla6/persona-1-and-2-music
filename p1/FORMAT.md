@@ -6,12 +6,14 @@ libsnd* (SEQp sequences + VAB banks) with no Atlus wrapper layer, and a
 plain ISO 9660 file system (no FILEPOS.DAT).
 
 Tool: `tools/p1_rip.py render p1` (disc found automatically, see
-`tools/find_discs.py`; the original SLPS-00500 pressing is required, the
-Rev 1 exe is a different build). It builds a `(lib, mini)` PSF pair per
+`tools/find_discs.py`; both pressings supported). It builds a `(lib, mini)` PSF pair per
 song and renders it with `tools/psxdrv` in its libsnd mode
-(`tools/p1_drv.cfg`), i.e. the game's own libsnd code runs on an emulated
+(`tools/p1_drv.cfg`, or `p1_rev1_drv.cfg` for Rev 1), i.e. the game's own libsnd code runs on an emulated
 R3000 + SPU. Output: `flac/`, `psf/`, `songlist.tsv` (name, title, status,
 length, fade, loop jumps, source, aliases, flac, psf) and `names.tsv`.
+Both pressings work: the Rev 1 build uses `tools/p1_rev1_drv.cfg`
+(derived by call-site matching; gp `0x80055bd0`) — its renders are
+bit-identical to the original pressing's (verified on test songs).
 
 ## PSF layout
 

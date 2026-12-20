@@ -37,8 +37,8 @@ individual tools below.
   `psf/` (`megami_ibunroku_persona.psflib` + 104 `.minipsf`, each checked
   by playing it through its real PSF stub), `songlist.tsv`, `names.tsv`
   (titles from the official soundtrack; only confident matches are used
-  in file names), `FORMAT.md`; movie audio in `flac/` (index `movies.tsv`). Needs the
-  original SLPS-00500 pressing (the Rev 1 build has other addresses).
+  in file names), `FORMAT.md`; movie audio in `flac/` (index `movies.tsv`).
+  Both pressings supported (Rev 1 uses `tools/p1_rev1_drv.cfg`).
 - `sumaru-tv/` — Sumaru TV Special Preview Disc (SLPS-028.26):
   same BGM set as IS (141 sids, byte-identical seq/bank triples) +
   preview movies. Its only exclusives are 5 SE container bundles.

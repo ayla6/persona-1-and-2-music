@@ -39,10 +39,15 @@ SEs (slot offsets table recorded in F0846/F0848 per repo docs).
 sequence is 7.9 s with 1 note. No BGM lives there — all EP BGM is in
 chain containers (F0051/F0052/F0799/events).
 
-EP voices are F0865 (XA stream, 207 clips per repo docs) and SPU voice
-banks (F0850 `plyse1xx`, F0833, F0864 contact talk, F0051/F0851 SEs).
-None are BGM. (The IS XA long-clip music check has no EP equivalent
-in F0865: EP doc classifies the stream as voice.)
+EP voices are mostly F0865 (XA stream, 207 clips per repo docs) and SPU
+voice banks (F0850 `plyse1xx`, F0833, F0864 contact talk, F0051/F0851
+SEs). BGM is chain-container only, except for two XA music streams: F0865
+(8 stereo 37.8 kHz channels, 3016-3822 sectors each) channels 5
+(185.3 s) and 7 (203.8 s) are continuous music with no silences;
+channels 0-4 and 6 are voice (many silence-separated clips). Delivered
+as `ep/flac/xa_ch5_channel.flac`, `xa_ch7_channel.flac` (44.1 kHz) with
+raw sector streams in `ep/xa/`. (An earlier note here, based on the
+translation repo's doc, wrongly called the whole stream voice.)
 
 ## Driver entry points (EP, matched to IS by masked pattern matching)
 

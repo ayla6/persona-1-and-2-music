@@ -60,7 +60,7 @@ per disc.
   - `render_flac.py` + `spu_render.c` — earlier Python-resolver renderer
     (superseded by psxdrv; kept for reference)
   - `songlist.py`, `check_psf.py`, `find_driver.py`, `word_scan.py`,
-    `disasm_range.py`, `match_funcs.py`, `xa_decode.py`, `jal_scan.py`,
+    `disasm_range.py`, `match_funcs.py`, `xa_decode.py`, `extract_xa.py`, `jal_scan.py`,
     `extract_movies.py`
 
 ## Song definition
@@ -90,10 +90,12 @@ EP dungeon indices and first event-file hints from the disc data).
   the game sound init does not fire in the stub environment). PSF
   length/fade tags are measured from the driver render
   (`<game>/drv_info.tsv`).
-- XA music clips are Innocent Sin only (F0000 channels 5/6/7 long
-  clips); EP's XA stream (F0865) was checked and is voice only.
-  Original XA audio (raw sector stream, `.xa`) is kept in `is/xa/`
-  alongside the 44.1 kHz FLAC renders in `is/flac/`.
+- XA music clips: Innocent Sin (F0000 channels 5/6/7 long clips) and
+  Eternal Punishment (F0865 channels 5 and 7, each one continuous
+  stereo stream; the other six channels are voice). Original XA audio
+  (raw sector stream, `.xa`) is kept in `<game>/xa/` alongside the
+  44.1 kHz FLAC renders in `<game>/flac/` (`tools/extract_xa.py is|ep`;
+  its `--inspect` mode decodes every channel of a stream for checking).
   Movie audio (IS F0142-F0160, EP F0866-F0880, etc.) is intentionally
   not extracted.
 - Proof against the real games: boot a disc in DuckStation to the

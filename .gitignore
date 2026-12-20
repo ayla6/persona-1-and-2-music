@@ -1,0 +1,31 @@
+# Generated deliverables (regenerate with the scripts in tools/)
+is/flac/
+ep/flac/
+is/samples/
+ep/samples/
+is/psf/
+ep/psf/
+is/xa/
+ep/xa/
+sumaru-tv/flac/
+sumaru-tv/samples/
+sumaru-tv/psf/
+is-demo/flac/
+is-demo/flac-unique/
+is-demo/samples/
+is-demo/psf/
+
+# Scratch / intermediate work
+work_extract/
+
+# Disc images are read-only reference via symlink (see README)
+data
+
+# Build artifacts
+tools/spu_render
+tools/psxdrv
+__pycache__/
+*.pyc
+*.bin
+*.log
+*.wav

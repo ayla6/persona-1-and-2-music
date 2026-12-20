@@ -1,0 +1,142 @@
+sid_hex	container	hint	duration_s	notes	psf	flac	samples_bank	copies
+0x1000	d00_snd	Seven Sisters High dungeon (d00_snd)	102.53	539	sumaru-tv/psf/Seven Sisters High School A (1000_d00_snd).minipsf	sumaru-tv/flac/Seven Sisters High School A (1000_d00_snd).txt	sumaru-tv/samples/F0097_d00_snd_bank0	F0097#3:d00_snd;F0148#0:1000
+0x1020	d01_snd	Zodiac dungeon (d01_snd)	110.33	1193	sumaru-tv/psf/Zodiac (1020_d01_snd).minipsf	sumaru-tv/flac/Zodiac (1020_d01_snd).txt	sumaru-tv/samples/F0098_d01_snd_bank0	F0098#3:d01_snd;F0148#1:1020
+0x1040	d02_snd	Kasugayama High dungeon (d02_snd)	96.00	1620	sumaru-tv/psf/1040_d02_snd.minipsf	sumaru-tv/flac/1040_d02_snd.txt	sumaru-tv/samples/F0099_d02_snd_bank0	F0099#3:d02_snd;F0148#2:1040
+0x1060	d03_snd	Air Raid Shelter dungeon (d03_snd)	84.54	385	sumaru-tv/psf/Bomb Shelter (1060_d03_snd).minipsf	sumaru-tv/flac/Bomb Shelter (1060_d03_snd).txt	sumaru-tv/samples/F0100_d03_snd_bank0	F0100#3:d03_snd;F0148#3:1060
+0x1080	d04_snd	Mu dungeon (d04_snd)	90.00	302	sumaru-tv/psf/Mu Continent (1080_d04_snd).minipsf	sumaru-tv/flac/Mu Continent (1080_d04_snd).txt	sumaru-tv/samples/F0101_d04_snd_bank0	F0101#3:d04_snd;F0148#4:1080
+0x10a0	d05_snd	Giga Macho dungeon (d05_snd)	140.26	1633	sumaru-tv/psf/10a0_d05_snd.minipsf	sumaru-tv/flac/10a0_d05_snd.txt	sumaru-tv/samples/F0102_d05_snd_bank0	F0102#3:d05_snd;F0148#5:10a0
+0x10c0	d06_snd	Giga Macho dungeon (d06_snd)	140.26	1633	sumaru-tv/psf/10c0_d06_snd.minipsf	sumaru-tv/flac/10c0_d06_snd.txt	sumaru-tv/samples/F0103_d06_snd_bank0	F0103#3:d06_snd;F0148#6:10c0
+0x10e0	d07_snd	Aoba Park dungeon (d07_snd)	190.40	485	sumaru-tv/psf/Aoba Park (10e0_d07_snd).minipsf	sumaru-tv/flac/Aoba Park (10e0_d07_snd).txt	sumaru-tv/samples/F0104_d07_snd_bank0	F0104#3:d07_snd;F0148#7:10e0
+0x1100	d08_snd	Outdoor Concert Hall dungeon (d08_snd)	95.20	1735	sumaru-tv/psf/Concert Hall (1100_d08_snd).minipsf	sumaru-tv/flac/Concert Hall (1100_d08_snd).txt	sumaru-tv/samples/F0105_d08_snd_bank0	F0105#3:d08_snd;F0148#8:1100
+0x1120	d09_snd	Smile Hirasaka dungeon (d09_snd)	109.74	1371	sumaru-tv/psf/Smile Hirasaka (1120_d09_snd).minipsf	sumaru-tv/flac/Smile Hirasaka (1120_d09_snd).txt	sumaru-tv/samples/F0106_d09_snd_bank0	F0106#3:d09_snd;F0148#9:1120
+0x1140	d0a_snd	Smile Hirasaka dungeon (d0a_snd)	109.74	1371	sumaru-tv/psf/1140_d0a_snd.minipsf	sumaru-tv/flac/1140_d0a_snd.txt	sumaru-tv/samples/F0107_d0a_snd_bank0	F0107#3:d0a_snd;F0148#10:1140
+0x1160	d0b_snd	GOLD dungeon (d0b_snd)	160.00	2735	sumaru-tv/psf/Gold (1160_d0b_snd).minipsf	sumaru-tv/flac/Gold (1160_d0b_snd).txt	sumaru-tv/samples/F0108_d0b_snd_bank0	F0108#3:d0b_snd;F0148#11:1160
+0x1180	d0c_snd	Aerospace Museum dungeon (d0c_snd)	60.00	2400	sumaru-tv/psf/1180_d0c_snd.minipsf	sumaru-tv/flac/1180_d0c_snd.txt	sumaru-tv/samples/F0109_d0c_snd_bank0	F0109#3:d0c_snd;F0148#12:1180
+0x11a0	d0d_snd	Mt. Iwato dungeon (d0d_snd)	132.37	378	sumaru-tv/psf/Mt. Iwato (11a0_d0d_snd).minipsf	sumaru-tv/flac/Mt. Iwato (11a0_d0d_snd).txt	sumaru-tv/samples/F0110_d0d_snd_bank0	F0110#3:d0d_snd;F0148#13:11a0
+0x11c0	d0e_snd	Mt. Katatsumuri dungeon (d0e_snd)	79.43	757	sumaru-tv/psf/Mt. Katatsumuri (11c0_d0e_snd).minipsf	sumaru-tv/flac/Mt. Katatsumuri (11c0_d0e_snd).txt	sumaru-tv/samples/F0111_d0e_snd_bank0	F0111#3:d0e_snd;F0148#14:11c0
+0x11e0	d0f_snd	Caracol dungeon (d0f_snd)	160.03	608	sumaru-tv/psf/Caracol (11e0_d0f_snd).minipsf	sumaru-tv/flac/Caracol (11e0_d0f_snd).txt	sumaru-tv/samples/F0112_d0f_snd_bank0	F0112#3:d0f_snd;F0148#15:11e0
+0x1200	d10_snd	Leo Temple dungeon (d10_snd)	103.92	778	sumaru-tv/psf/Leo Shrine (1200_d10_snd).minipsf	sumaru-tv/flac/Leo Shrine (1200_d10_snd).txt	sumaru-tv/samples/F0113_d10_snd_bank0	F0113#3:d10_snd;F0148#16:1200
+0x1220	d11_snd	Scorpio Temple dungeon (d11_snd)	88.96	1048	sumaru-tv/psf/1220_d11_snd.minipsf	sumaru-tv/flac/1220_d11_snd.txt	sumaru-tv/samples/F0114_d11_snd_bank0	F0114#3:d11_snd;F0148#17:1220
+0x1240	d12_snd	Taurus Temple dungeon (d12_snd)	154.02	902	sumaru-tv/psf/Hiiragi Psychotherapy;Taurus Shrine (1240_d12_snd).minipsf	sumaru-tv/flac/Hiiragi Psychotherapy;Taurus Shrine (1240_d12_snd).txt	sumaru-tv/samples/F0115_d12_snd_bank0	F0115#3:d12_snd;F0148#18:1240
+0x1260	d13_snd	Aquarius Temple dungeon (d13_snd)	76.92	1012	sumaru-tv/psf/1260_d13_snd.minipsf	sumaru-tv/flac/1260_d13_snd.txt	sumaru-tv/samples/F0116_d13_snd_bank0	F0116#3:d13_snd;F0148#19:1260
+0x1280	d14_snd	Silver River dungeon (d14_snd)	99.86	1030	sumaru-tv/psf/Milky Way (1280_d14_snd).minipsf	sumaru-tv/flac/Milky Way (1280_d14_snd).txt	sumaru-tv/samples/F0117_d14_snd_bank0	F0117#3:d14_snd;F0148#20:1280
+0x12a0	d15_snd	Inside Xibalba dungeon (d15_snd)	118.50	15	sumaru-tv/psf/Xibalba (12a0_d15_snd).minipsf	sumaru-tv/flac/Xibalba (12a0_d15_snd).txt	sumaru-tv/samples/F0118_d15_snd_bank0	F0118#3:d15_snd;F0148#21:12a0
+0x12c0	d16_snd	Abandoned Factory dungeon (d16_snd)	89.55	1828	sumaru-tv/psf/Hero's Entrance (12c0_d16_snd).minipsf	sumaru-tv/flac/Hero's Entrance (12c0_d16_snd).txt	sumaru-tv/samples/F0119_d16_snd_bank0	F0119#3:d16_snd;F0148#22:12c0
+0x12e0	d17_snd	Inside Xibalba dungeon (d17_snd)	118.50	15	sumaru-tv/psf/12e0_d17_snd.minipsf	sumaru-tv/flac/12e0_d17_snd.txt	sumaru-tv/samples/F0120_d17_snd_bank0	F0120#3:d17_snd;F0148#23:12e0
+0x1300	d18_snd	Outdoor Concert Hall dungeon (d18_snd)	60.00	2371	sumaru-tv/psf/Time Count (1300_d18_snd).minipsf	sumaru-tv/flac/Time Count (1300_d18_snd).txt	sumaru-tv/samples/F0121_d18_snd_bank0	F0121#3:d18_snd;F0148#24:1300
+0x1320	d19_snd	Mt. Katatsumuri dungeon (d19_snd)	79.43	757	sumaru-tv/psf/1320_d19_snd.minipsf	sumaru-tv/flac/1320_d19_snd.txt	sumaru-tv/samples/F0122_d19_snd_bank0	F0122#3:d19_snd;F0148#25:1320
+0x1340	d1a_snd	Mt. Katatsumuri dungeon (d1a_snd)	79.43	757	sumaru-tv/psf/1340_d1a_snd.minipsf	sumaru-tv/flac/1340_d1a_snd.txt	sumaru-tv/samples/F0123_d1a_snd_bank0	F0123#3:d1a_snd;F0148#26:1340
+0x1360	d1b_snd	Inside Xibalba dungeon (d1b_snd)	118.50	15	sumaru-tv/psf/1360_d1b_snd.minipsf	sumaru-tv/flac/1360_d1b_snd.txt	sumaru-tv/samples/F0124_d1b_snd_bank0	F0124#3:d1b_snd;F0148#27:1360
+0x1380	d1c_snd	Inside Xibalba dungeon (d1c_snd)	118.50	15	sumaru-tv/psf/1380_d1c_snd.minipsf	sumaru-tv/flac/1380_d1c_snd.txt	sumaru-tv/samples/F0125_d1c_snd_bank0	F0125#3:d1c_snd;F0148#28:1380
+0x13a0	d1d_snd	Kasugayama High dungeon (d1d_snd)	96.00	1620	sumaru-tv/psf/13a0_d1d_snd.minipsf	sumaru-tv/flac/13a0_d1d_snd.txt	sumaru-tv/samples/F0126_d1d_snd_bank0	F0126#3:d1d_snd;F0148#29:13a0
+0x13c0	d1e_snd	Caracol dungeon (d1e_snd)	160.03	608	sumaru-tv/psf/13c0_d1e_snd.minipsf	sumaru-tv/flac/13c0_d1e_snd.txt	sumaru-tv/samples/F0127_d1e_snd_bank0	F0127#3:d1e_snd;F0148#30:13c0
+0x13e0	d1f_snd	Silver River dungeon (d1f_snd)	99.86	1030	sumaru-tv/psf/13e0_d1f_snd.minipsf	sumaru-tv/flac/13e0_d1f_snd.txt	sumaru-tv/samples/F0128_d1f_snd_bank0	F0128#3:d1f_snd;F0148#31:13e0
+0x1400	d20_snd	Leo Temple dungeon (d20_snd)	103.92	778	sumaru-tv/psf/1400_d20_snd.minipsf	sumaru-tv/flac/1400_d20_snd.txt	sumaru-tv/samples/F0129_d20_snd_bank0	F0129#3:d20_snd;F0148#32:1400
+0x1420	d21_snd	Scorpio Temple dungeon (d21_snd)	88.96	1048	sumaru-tv/psf/1420_d21_snd.minipsf	sumaru-tv/flac/1420_d21_snd.txt	sumaru-tv/samples/F0130_d21_snd_bank0	F0130#3:d21_snd;F0148#33:1420
+0x1440	d22_snd	Taurus Temple dungeon (d22_snd)	154.02	902	sumaru-tv/psf/1440_d22_snd.minipsf	sumaru-tv/flac/1440_d22_snd.txt	sumaru-tv/samples/F0131_d22_snd_bank0	F0131#3:d22_snd;F0148#34:1440
+0x1460	d23_snd	Aquarius Temple dungeon (d23_snd)	76.92	1012	sumaru-tv/psf/1460_d23_snd.minipsf	sumaru-tv/flac/1460_d23_snd.txt	sumaru-tv/samples/F0132_d23_snd_bank0	F0132#3:d23_snd;F0148#35:1460
+0x1480	d24_snd	Caracol dungeon (d24_snd)	160.03	608	sumaru-tv/psf/1480_d24_snd.minipsf	sumaru-tv/flac/1480_d24_snd.txt	sumaru-tv/samples/F0133_d24_snd_bank0	F0133#3:d24_snd;F0148#36:1480
+0x14a0	d25_snd	Caracol dungeon (d25_snd)	160.03	608	sumaru-tv/psf/14a0_d25_snd.minipsf	sumaru-tv/flac/14a0_d25_snd.txt	sumaru-tv/samples/F0134_d25_snd_bank0	F0134#3:d25_snd;F0148#37:14a0
+0x14c0	d26_snd	Mt. Katatsumuri dungeon (d26_snd)	79.43	757	sumaru-tv/psf/14c0_d26_snd.minipsf	sumaru-tv/flac/14c0_d26_snd.txt	sumaru-tv/samples/F0135_d26_snd_bank0	F0135#3:d26_snd;F0148#38:14c0
+0x14e0	dff_snd	[01a5][0198][01a7] dungeon (dff_snd)	102.53	539	sumaru-tv/psf/14e0_dff_snd.minipsf	sumaru-tv/flac/14e0_dff_snd.txt	sumaru-tv/samples/F0136_dff_snd_bank0	F0136#3:dff_snd;F0148#39:14e0
+0x1800	d00_snd2	Seven Sisters High dungeon (d00_snd2)	100.55	901	sumaru-tv/psf/Seven Sisters High School B (1800_d00_snd2).minipsf	sumaru-tv/flac/Seven Sisters High School B (1800_d00_snd2).txt	sumaru-tv/samples/F0097_d00_snd2_bank0	F0097#5:d00_snd2;F0148#40:1800
+0x1801	d04_snd2	Mu dungeon (d04_snd2)	89.55	1828	sumaru-tv/psf/1801_d04_snd2.minipsf	sumaru-tv/flac/1801_d04_snd2.txt	sumaru-tv/samples/F0101_d04_snd2_bank0	F0101#5:d04_snd2;F0148#41:1801
+0x1802	d05_snd2	Giga Macho dungeon (d05_snd2)	83.64	2581	sumaru-tv/psf/1802_d05_snd2.minipsf	sumaru-tv/flac/1802_d05_snd2.flac	sumaru-tv/samples/F0102_d05_snd2_bank0	F0102#5:d05_snd2;F0148#42:1802
+0x2000	bgm00	Battle BGM (bgm00)	87.95	2823	sumaru-tv/psf/2000_bgm00.minipsf	sumaru-tv/flac/2000_bgm00.txt	sumaru-tv/samples/F0010_bgm00_bank0	F0010#0:bgm00;F0010#2:bgm00
+0x2001	bgm00	Battle BGM (bgm00)	1.23	72	sumaru-tv/psf/2001_bgm00.minipsf	sumaru-tv/flac/2001_bgm00.txt	sumaru-tv/samples/F0010_bgm00_bank0	F0010#0:bgm00;F0010#2:bgm00
+0x2002	bgm01	Battle BGM (bgm01)	67.86	2851	sumaru-tv/psf/Battle (2002_bgm01).minipsf	sumaru-tv/flac/Battle (2002_bgm01).txt	sumaru-tv/samples/F0010_bgm01_bank0	F0010#1:bgm01;F0010#3:bgm01
+0x2003	bgm01	Battle BGM (bgm01)	1.23	72	sumaru-tv/psf/2003_bgm01.minipsf	sumaru-tv/flac/2003_bgm01.txt	sumaru-tv/samples/F0010_bgm01_bank0	F0010#1:bgm01;F0010#3:bgm01
+0x2004	bgm02	Battle BGM (bgm02)	67.18	3193	sumaru-tv/psf/Boss Battle (2004_bgm02).minipsf	sumaru-tv/flac/Boss Battle (2004_bgm02).txt	sumaru-tv/samples/F0010_bgm02_bank0	F0010#4:bgm02
+0x2005	bgm02	Battle BGM (bgm02)	1.23	72	sumaru-tv/psf/2005_bgm02.minipsf	sumaru-tv/flac/2005_bgm02.txt	sumaru-tv/samples/F0010_bgm02_bank0	F0010#4:bgm02
+0x3001	3001	Main bank (field/event BGM)	102.09	427	sumaru-tv/psf/3001_3001.minipsf	sumaru-tv/flac/3001_3001.txt	sumaru-tv/samples/F0147_3001_bank0	F0147#1:3001
+0x3002	3002	Main bank (field/event BGM)	33.75	342	sumaru-tv/psf/3002_3002.minipsf	sumaru-tv/flac/3002_3002.txt	sumaru-tv/samples/F0147_3002_bank0	F0147#2:3002
+0x3003	3003	Main bank (field/event BGM)	60.90	932	sumaru-tv/psf/3003_3003.minipsf	sumaru-tv/flac/3003_3003.txt	sumaru-tv/samples/F0147_3003_bank0	F0147#3:3003
+0x3004	3004	Main bank (field/event BGM)	54.15	27	sumaru-tv/psf/3004_3004.minipsf	sumaru-tv/flac/3004_3004.txt	sumaru-tv/samples/F0147_3004_bank0	F0147#4:3004
+0x3005	3005	Main bank (field/event BGM)	199.05	1188	sumaru-tv/psf/Velvet Room (3005_3005).minipsf	sumaru-tv/flac/Velvet Room (3005_3005).txt	sumaru-tv/samples/F0147_3005_bank0	F0147#5:3005
+0x3006	3006	Main bank (field/event BGM)	125.31	754	sumaru-tv/psf/3006_3006.minipsf	sumaru-tv/flac/3006_3006.txt	sumaru-tv/samples/F0147_3006_bank0	F0147#6:3006
+0x3007	3007	Main bank (field/event BGM)	103.19	227	sumaru-tv/psf/3007_3007.minipsf	sumaru-tv/flac/3007_3007.txt	sumaru-tv/samples/F0147_3007_bank0	F0147#7:3007
+0x3008	3008	Main bank (field/event BGM)	6.97	2	sumaru-tv/psf/3008_3008.minipsf	sumaru-tv/flac/3008_3008.txt	sumaru-tv/samples/F0147_3008_bank0	F0147#8:3008
+0x300c	300c	Main bank (field/event BGM)	39.50	434	sumaru-tv/psf/Satomi Tadashi ~ Yumezaki Shop (300c_300c).minipsf	sumaru-tv/flac/Satomi Tadashi ~ Yumezaki Shop (300c_300c).txt	sumaru-tv/samples/F0147_300c_bank0	F0147#12:300c
+0x300d	300d	Main bank (field/event BGM)	110.32	823	sumaru-tv/psf/Satomi Tadashi ~ Aoba Shop (300d_300d).minipsf	sumaru-tv/flac/Satomi Tadashi ~ Aoba Shop (300d_300d).txt	sumaru-tv/samples/F0147_300d_bank0	F0147#13:300d
+0x3024	3024	Main bank (field/event BGM)	76.67	416	sumaru-tv/psf/Satomi Tadashi ~ Konan Shop (3024_3024).minipsf	sumaru-tv/flac/Satomi Tadashi ~ Konan Shop (3024_3024).txt	sumaru-tv/samples/F0147_3024_bank0	F0147#36:3024
+0x3025	3025	Main bank (field/event BGM)	112.44	502	sumaru-tv/psf/3025_3025.minipsf	sumaru-tv/flac/3025_3025.txt	sumaru-tv/samples/F0147_3025_bank0	F0147#37:3025
+0x3026	3026	Main bank (field/event BGM)	141.00	591	sumaru-tv/psf/Maya's Death (3026_3026).minipsf	sumaru-tv/flac/Maya's Death (3026_3026).txt	sumaru-tv/samples/F0147_3026_bank0	F0147#38:3026
+0x3029	3029	Main bank (field/event BGM)	67.86	2851	sumaru-tv/psf/3029_3029.minipsf	sumaru-tv/flac/3029_3029.txt	sumaru-tv/samples/F0147_3029_bank0	F0147#41:3029
+0x302a	302a	Main bank (field/event BGM)	73.75	3036	sumaru-tv/psf/302a_302a.minipsf	sumaru-tv/flac/302a_302a.txt	sumaru-tv/samples/F0147_302a_bank0	F0147#42:302a
+0x302b	302b	Main bank (field/event BGM)	67.18	3193	sumaru-tv/psf/302b_302b.minipsf	sumaru-tv/flac/302b_302b.txt	sumaru-tv/samples/F0147_302b_bank0	F0147#43:302b
+0x302c	302c	Main bank (field/event BGM)	78.59	2027	sumaru-tv/psf/302c_302c.minipsf	sumaru-tv/flac/302c_302c.txt	sumaru-tv/samples/F0147_302c_bank0	F0147#44:302c
+0x302d	302d	Main bank (field/event BGM)	69.00	1878	sumaru-tv/psf/Lunar Palace Kounan (302d_302d).minipsf	sumaru-tv/flac/Lunar Palace Kounan (302d_302d).txt	sumaru-tv/samples/F0147_302d_bank0	F0147#45:302d
+0x302e	302e	Main bank (field/event BGM)	42.58	1444	sumaru-tv/psf/Ginko's Theme (302e_302e).minipsf	sumaru-tv/flac/Ginko's Theme (302e_302e).txt	sumaru-tv/samples/F0147_302e_bank0	F0147#46:302e
+0x302f	302f	Main bank (field/event BGM)	41.38	65	sumaru-tv/psf/Premonition (302f_302f).minipsf	sumaru-tv/flac/Premonition (302f_302f).txt	sumaru-tv/samples/F0147_302f_bank0	F0147#47:302f
+0x3030	3030	Main bank (field/event BGM)	80.00	1651	sumaru-tv/psf/Comical Route (3030_3030).minipsf	sumaru-tv/flac/Comical Route (3030_3030).txt	sumaru-tv/samples/F0147_3030_bank0	F0147#48:3030
+0x3031	3031	Main bank (field/event BGM)	135.32	2152	sumaru-tv/psf/Reminiscence (Beloved) (3031_3031).minipsf	sumaru-tv/flac/Reminiscence (Beloved) (3031_3031).txt	sumaru-tv/samples/F0147_3031_bank0	F0147#49:3031
+0x3032	3032	Main bank (field/event BGM)	54.64	97	sumaru-tv/psf/Reminiscence (Painful) (3032_3032).minipsf	sumaru-tv/flac/Reminiscence (Painful) (3032_3032).txt	sumaru-tv/samples/F0147_3032_bank0	F0147#50:3032
+0x3033	3033	Main bank (field/event BGM)	137.91	2069	sumaru-tv/psf/The Four Masquerade Executives (3033_3033).minipsf	sumaru-tv/flac/The Four Masquerade Executives (3033_3033).txt	sumaru-tv/samples/F0147_3033_bank0	F0147#51:3033
+0x3034	3034	Main bank (field/event BGM)	97.63	1397	sumaru-tv/psf/In Lak'ech (3034_3034).minipsf	sumaru-tv/flac/In Lak'ech (3034_3034).txt	sumaru-tv/samples/F0147_3034_bank0	F0147#52:3034
+0x3035	3035	Main bank (field/event BGM)	94.88	1008	sumaru-tv/psf/Ginko's Theme (Sad) (3035_3035).minipsf	sumaru-tv/flac/Ginko's Theme (Sad) (3035_3035).txt	sumaru-tv/samples/F0147_3035_bank0	F0147#53:3035
+0x3036	3036	Main bank (field/event BGM)	63.33	759	sumaru-tv/psf/3036_3036.minipsf	sumaru-tv/flac/3036_3036.txt	sumaru-tv/samples/F0147_3036_bank0	F0147#54:3036
+0x3037	3037	Main bank (field/event BGM)	80.00	1734	sumaru-tv/psf/3037_3037.minipsf	sumaru-tv/flac/3037_3037.txt	sumaru-tv/samples/F0147_3037_bank0	F0147#55:3037
+0x3038	3038	Main bank (field/event BGM)	94.12	1808	sumaru-tv/psf/Kuzunoha Detective Office;Crazy Party;Shadow;Persona (3038_3038).minipsf	sumaru-tv/flac/Kuzunoha Detective Office;Crazy Party;Shadow;Persona (3038_3038).txt	sumaru-tv/samples/F0147_3038_bank0	F0147#56:3038
+0x3039	3039	Main bank (field/event BGM)	76.47	1500	sumaru-tv/psf/Yukino's Theme (3039_3039).minipsf	sumaru-tv/flac/Yukino's Theme (3039_3039).txt	sumaru-tv/samples/F0147_3039_bank0	F0147#57:3039
+0x303a	303a	Main bank (field/event BGM)	78.39	2721	sumaru-tv/psf/Maya's Theme (303a_303a).minipsf	sumaru-tv/flac/Maya's Theme (303a_303a).txt	sumaru-tv/samples/F0147_303a_bank0	F0147#58:303a
+0x303b	303b	Main bank (field/event BGM)	96.00	1122	sumaru-tv/psf/303b_303b.minipsf	sumaru-tv/flac/303b_303b.txt	sumaru-tv/samples/F0147_303b_bank0	F0147#59:303b
+0x303c	303c	Main bank (field/event BGM)	51.43	487	sumaru-tv/psf/303c_303c.minipsf	sumaru-tv/flac/303c_303c.txt	sumaru-tv/samples/F0147_303c_bank0	F0147#60:303c
+0x303d	303d	Main bank (field/event BGM)	76.59	2645	sumaru-tv/psf/Main Theme A (303d_303d).minipsf	sumaru-tv/flac/Main Theme A (303d_303d).txt	sumaru-tv/samples/F0147_303d_bank0	F0147#61:303d
+0x303e	303e	Main bank (field/event BGM)	31.93	1103	sumaru-tv/psf/Vehicle Handling (303e_303e).minipsf	sumaru-tv/flac/Vehicle Handling (303e_303e).txt	sumaru-tv/samples/F0147_303e_bank0	F0147#62:303e
+0x303f	303f	Main bank (field/event BGM)	80.00	982	sumaru-tv/psf/Main Theme B (303f_303f).minipsf	sumaru-tv/flac/Main Theme B (303f_303f).txt	sumaru-tv/samples/F0147_303f_bank0	F0147#63:303f
+0x3040	3040	Main bank (field/event BGM)	104.16	1069	sumaru-tv/psf/Festival Accompaniment;Kashihara (3040_3040).minipsf	sumaru-tv/flac/Festival Accompaniment;Kashihara (3040_3040).txt	sumaru-tv/samples/F0147_3040_bank0	F0147#64:3040
+0x3041	3041	Main bank (field/event BGM)	120.00	800	sumaru-tv/psf/3041_3041.minipsf	sumaru-tv/flac/3041_3041.txt	sumaru-tv/samples/F0147_3041_bank0	F0147#65:3041
+0x3042	3042	Main bank (field/event BGM)	100.00	532	sumaru-tv/psf/Silverman Residence (3042_3042).minipsf	sumaru-tv/flac/Silverman Residence (3042_3042).txt	sumaru-tv/samples/F0147_3042_bank0	F0147#66:3042
+0x3043	3043	Main bank (field/event BGM)	42.41	877	sumaru-tv/psf/Honmaru Park;Public Facility;Danger (3043_3043).minipsf	sumaru-tv/flac/Honmaru Park;Public Facility;Danger (3043_3043).txt	sumaru-tv/samples/F0147_3043_bank0	F0147#67:3043
+0x3044	3044	Main bank (field/event BGM)	18.00	72	sumaru-tv/psf/3044_3044.minipsf	sumaru-tv/flac/3044_3044.txt	sumaru-tv/samples/F0147_3044_bank0	F0147#68:3044
+0x3045	3045	Main bank (field/event BGM)	66.25	793	sumaru-tv/psf/Satomi Tadashi ~ Hirasaka Shop (3045_3045).minipsf	sumaru-tv/flac/Satomi Tadashi ~ Hirasaka Shop (3045_3045).txt	sumaru-tv/samples/F0147_3045_bank0	F0147#69:3045
+0x3046	3046	Main bank (field/event BGM)	46.97	870	sumaru-tv/psf/Satomi Tadashi ~ Rengedai Shop (3046_3046).minipsf	sumaru-tv/flac/Satomi Tadashi ~ Rengedai Shop (3046_3046).txt	sumaru-tv/samples/F0147_3046_bank0	F0147#70:3046
+0x3059	3059	Main bank (field/event BGM)	43.37	184	sumaru-tv/psf/Tension (3059_3059).minipsf	sumaru-tv/flac/Tension (3059_3059).txt	sumaru-tv/samples/F0147_3059_bank0	F0147#89:3059
+0x305d	305d	Main bank (field/event BGM)	29.19	339	sumaru-tv/psf/Evil Moves (305d_305d).minipsf	sumaru-tv/flac/Evil Moves (305d_305d).txt	sumaru-tv/samples/F0147_305d_bank0	F0147#93:305d
+0x305e	305e	Main bank (field/event BGM)	33.45	293	sumaru-tv/psf/305e_305e.minipsf	sumaru-tv/flac/305e_305e.txt	sumaru-tv/samples/F0147_305e_bank0	F0147#94:305e
+0x305f	305f	Main bank (field/event BGM)	27.50	24	sumaru-tv/psf/305f_305f.minipsf	sumaru-tv/flac/305f_305f.txt	sumaru-tv/samples/F0147_305f_bank0	F0147#95:305f
+0x3060	3060	Main bank (field/event BGM)	45.00	15	sumaru-tv/psf/3060_3060.minipsf	sumaru-tv/flac/3060_3060.txt	sumaru-tv/samples/F0147_3060_bank0	F0147#96:3060
+0x3061	3061	Main bank (field/event BGM)	24.08	531	sumaru-tv/psf/3061_3061.minipsf	sumaru-tv/flac/3061_3061.txt	sumaru-tv/samples/F0147_3061_bank0	F0147#97:3061
+0x3062	3062	Main bank (field/event BGM)	78.25	1397	sumaru-tv/psf/Time Castle (3062_3062).minipsf	sumaru-tv/flac/Time Castle (3062_3062).txt	sumaru-tv/samples/F0147_3062_bank0	F0147#98:3062
+0x3063	3063	Main bank (field/event BGM)	102.69	1896	sumaru-tv/psf/ROSA-CANDIDA ~ Rengedai Shop (3063_3063).minipsf	sumaru-tv/flac/ROSA-CANDIDA ~ Rengedai Shop (3063_3063).txt	sumaru-tv/samples/F0147_3063_bank0	F0147#99:3063
+0x3064	3064	Main bank (field/event BGM)	75.00	973	sumaru-tv/psf/kaori (3064_3064).minipsf	sumaru-tv/flac/kaori (3064_3064).txt	sumaru-tv/samples/F0147_3064_bank0	F0147#100:3064
+0x3065	3065	Main bank (field/event BGM)	74.00	1818	sumaru-tv/psf/3065_3065.minipsf	sumaru-tv/flac/3065_3065.txt	sumaru-tv/samples/F0147_3065_bank0	F0147#101:3065
+0x3066	3066	Main bank (field/event BGM)	45.50	798	sumaru-tv/psf/Ramen Shiraishi (3066_3066).minipsf	sumaru-tv/flac/Ramen Shiraishi (3066_3066).txt	sumaru-tv/samples/F0147_3066_bank0	F0147#102:3066
+0x3067	3067	Main bank (field/event BGM)	105.00	2861	sumaru-tv/psf/Toa Defense (3067_3067).minipsf	sumaru-tv/flac/Toa Defense (3067_3067).txt	sumaru-tv/samples/F0147_3067_bank0	F0147#103:3067
+0x3068	3068	Main bank (field/event BGM)	97.28	3581	sumaru-tv/psf/Tominaga Chiropractic (3068_3068).minipsf	sumaru-tv/flac/Tominaga Chiropractic (3068_3068).txt	sumaru-tv/samples/F0147_3068_bank0	F0147#104:3068
+0x3069	3069	Main bank (field/event BGM)	83.33	2358	sumaru-tv/psf/Gatten Sushi (3069_3069).minipsf	sumaru-tv/flac/Gatten Sushi (3069_3069).txt	sumaru-tv/samples/F0147_3069_bank0	F0147#105:3069
+0x306a	306a	Main bank (field/event BGM)	77.29	1976	sumaru-tv/psf/TONY'S SHOP (306a_306a).minipsf	sumaru-tv/flac/TONY'S SHOP (306a_306a).txt	sumaru-tv/samples/F0147_306a_bank0	F0147#106:306a
+0x306b	306b	Main bank (field/event BGM)	82.36	1885	sumaru-tv/psf/anima mundi (306b_306b).minipsf	sumaru-tv/flac/anima mundi (306b_306b).txt	sumaru-tv/samples/F0147_306b_bank0	F0147#107:306b
+0x306c	306c	Main bank (field/event BGM)	78.54	1581	sumaru-tv/psf/BIKINI LINE (306c_306c).minipsf	sumaru-tv/flac/BIKINI LINE (306c_306c).txt	sumaru-tv/samples/F0147_306c_bank0	F0147#108:306c
+0x306d	306d	Main bank (field/event BGM)	74.68	2046	sumaru-tv/psf/306d_306d.minipsf	sumaru-tv/flac/306d_306d.txt	sumaru-tv/samples/F0147_306d_bank0	F0147#109:306d
+0x306e	306e	Main bank (field/event BGM)	97.10	779	sumaru-tv/psf/Le Cleir-de-lune (306e_306e).minipsf	sumaru-tv/flac/Le Cleir-de-lune (306e_306e).txt	sumaru-tv/samples/F0147_306e_bank0	F0147#110:306e
+0x306f	306f	Main bank (field/event BGM)	106.80	2588	sumaru-tv/psf/ROSA-CANDIDA ~ Aoba Shop (306f_306f).minipsf	sumaru-tv/flac/ROSA-CANDIDA ~ Aoba Shop (306f_306f).txt	sumaru-tv/samples/F0147_306f_bank0	F0147#111:306f
+0x3070	3070	Main bank (field/event BGM)	124.80	3511	sumaru-tv/psf/etheria (3070_3070).minipsf	sumaru-tv/flac/etheria (3070_3070).txt	sumaru-tv/samples/F0147_3070_bank0	F0147#112:3070
+0x3071	3071	Main bank (field/event BGM)	96.01	1745	sumaru-tv/psf/W.SLASH (3071_3071).minipsf	sumaru-tv/flac/W.SLASH (3071_3071).txt	sumaru-tv/samples/F0147_3071_bank0	F0147#113:3071
+0x3072	3072	Main bank (field/event BGM)	78.62	1328	sumaru-tv/psf/Jolly Roger (3072_3072).minipsf	sumaru-tv/flac/Jolly Roger (3072_3072).txt	sumaru-tv/samples/F0147_3072_bank0	F0147#114:3072
+0x3073	3073	Main bank (field/event BGM)	70.00	1047	sumaru-tv/psf/London House (3073_3073).minipsf	sumaru-tv/flac/London House (3073_3073).txt	sumaru-tv/samples/F0147_3073_bank0	F0147#115:3073
+0x3074	3074	Main bank (field/event BGM)	113.14	875	sumaru-tv/psf/3074_3074.minipsf	sumaru-tv/flac/3074_3074.txt	sumaru-tv/samples/F0147_3074_bank0	F0147#116:3074
+0x3075	3075	Main bank (field/event BGM)	89.36	1498	sumaru-tv/psf/Sumaru Gypsy (3075_3075).minipsf	sumaru-tv/flac/Sumaru Gypsy (3075_3075).txt	sumaru-tv/samples/F0147_3075_bank0	F0147#117:3075
+0x3076	3076	Main bank (field/event BGM)	90.72	1426	sumaru-tv/psf/3076_3076.minipsf	sumaru-tv/flac/3076_3076.txt	sumaru-tv/samples/F0147_3076_bank0	F0147#118:3076
+0x3077	3077	Main bank (field/event BGM)	83.64	2590	sumaru-tv/psf/CD Shop ~ Giga Macho Records (3077_3077).minipsf	sumaru-tv/flac/CD Shop ~ Giga Macho Records (3077_3077).txt	sumaru-tv/samples/F0147_3077_bank0	F0147#119:3077
+0x3078	3078	Main bank (field/event BGM)	147.97	3041	sumaru-tv/psf/Casino ~ Mu Continent (3078_3078).minipsf	sumaru-tv/flac/Casino ~ Mu Continent (3078_3078).txt	sumaru-tv/samples/F0147_3078_bank0	F0147#120:3078
+0x3079	3079	Main bank (field/event BGM)	86.00	1574	sumaru-tv/psf/foolish Boss (3079_3079).minipsf	sumaru-tv/flac/foolish Boss (3079_3079).txt	sumaru-tv/samples/F0147_3079_bank0	F0147#121:3079
+0x307a	307a	Main bank (field/event BGM)	86.00	1574	sumaru-tv/psf/307a_307a.minipsf	sumaru-tv/flac/307a_307a.txt	sumaru-tv/samples/F0147_307a_bank0	F0147#122:307a
+0x307b	307b	Main bank (field/event BGM)	138.75	1626	sumaru-tv/psf/Maya's Theme (Sad) (307b_307b).minipsf	sumaru-tv/flac/Maya's Theme (Sad) (307b_307b).txt	sumaru-tv/samples/F0147_307b_bank0	F0147#123:307b
+0x307c	307c	Main bank (field/event BGM)	144.00	1848	sumaru-tv/psf/Kurosu's Theme (307c_307c).minipsf	sumaru-tv/flac/Kurosu's Theme (307c_307c).txt	sumaru-tv/samples/F0147_307c_bank0	F0147#124:307c
+0x307d	307d	Main bank (field/event BGM)	110.45	2787	sumaru-tv/psf/307d_307d.minipsf	sumaru-tv/flac/307d_307d.txt	sumaru-tv/samples/F0147_307d_bank0	F0147#125:307d
+0x307e	307e	Main bank (field/event BGM)	60.00	2371	sumaru-tv/psf/307e_307e.minipsf	sumaru-tv/flac/307e_307e.txt	sumaru-tv/samples/F0147_307e_bank0	F0147#126:307e
+0x307f	307f	Main bank (field/event BGM)	32.54	628	sumaru-tv/psf/307f_307f.minipsf	sumaru-tv/flac/307f_307f.txt	sumaru-tv/samples/F0147_307f_bank0	F0147#127:307f
+0x3080	3080	Main bank (field/event BGM)	55.61	2257	sumaru-tv/psf/Hero's Theme (3080_3080).minipsf	sumaru-tv/flac/Hero's Theme (3080_3080).txt	sumaru-tv/samples/F0147_3080_bank0	F0147#128:3080
+0x3081	3081	Main bank (field/event BGM)	114.77	1333	sumaru-tv/psf/Eikichi's Theme (Sad) (3081_3081).minipsf	sumaru-tv/flac/Eikichi's Theme (Sad) (3081_3081).txt	sumaru-tv/samples/F0147_3081_bank0	F0147#129:3081
+0x3082	3082	Main bank (field/event BGM)	45.50	798	sumaru-tv/psf/3082_3082.minipsf	sumaru-tv/flac/3082_3082.txt	sumaru-tv/samples/F0147_3082_bank0	F0147#130:3082
+0x3083	3083	Main bank (field/event BGM)	66.00	2111	sumaru-tv/psf/Ryusei Yarou's SOUND MAX (3083_3083).minipsf	sumaru-tv/flac/Ryusei Yarou's SOUND MAX (3083_3083).txt	sumaru-tv/samples/F0147_3083_bank0	F0147#131:3083
+0x3084	3084	Main bank (field/event BGM)	130.55	1485	sumaru-tv/psf/3084_3084.minipsf	sumaru-tv/flac/3084_3084.txt	sumaru-tv/samples/F0147_3084_bank0	F0147#132:3084
+0x3085	3085	Main bank (field/event BGM)	92.00	2115	sumaru-tv/psf/3085_3085.minipsf	sumaru-tv/flac/3085_3085.txt	sumaru-tv/samples/F0147_3085_bank0	F0147#133:3085
+0x3086	3086	Main bank (field/event BGM)	66.10	1031	sumaru-tv/psf/Event Scene B (3086_3086).minipsf	sumaru-tv/flac/Event Scene B (3086_3086).txt	sumaru-tv/samples/F0147_3086_bank0	F0147#134:3086
+0x4000	snd0_2d	Main bank (special)	87.78	1442	sumaru-tv/psf/4000_snd0_2d.minipsf	sumaru-tv/flac/4000_snd0_2d.txt	sumaru-tv/samples/F1098_snd0_2d_bank0	F1098#0:snd0_2d
+0x4001	snd1_2d	Main bank (special)	117.63	1367	sumaru-tv/psf/MAP Sumaru City ~ Xibalba (4001_snd1_2d).minipsf	sumaru-tv/flac/MAP Sumaru City ~ Xibalba (4001_snd1_2d).txt	sumaru-tv/samples/F1098_snd1_2d_bank0	F1098#1:snd1_2d
+0x4800	snd_load	Main bank (special)	283.20	184	sumaru-tv/psf/4800_snd_load.minipsf	sumaru-tv/flac/4800_snd_load.txt	sumaru-tv/samples/F1057_snd_load_bank0	F1057#29:snd_load
+0x5fff	snd_view	Main bank (special)	102.53	539	sumaru-tv/psf/5fff_snd_view.minipsf	sumaru-tv/flac/5fff_snd_view.txt	sumaru-tv/samples/F1115_snd_view_bank0	F1115#8:snd_view
+0x9000	bgm90	Battle BGM (bgm90)	67.86	2851	sumaru-tv/psf/9000_bgm90.minipsf	sumaru-tv/flac/9000_bgm90.txt	sumaru-tv/samples/F0010_bgm90_bank0	F0010#5:bgm90
+0x9001	bgm90	Battle BGM (bgm90)	1.23	72	sumaru-tv/psf/9001_bgm90.minipsf	sumaru-tv/flac/9001_bgm90.txt	sumaru-tv/samples/F0010_bgm90_bank0	F0010#5:bgm90

@@ -1,0 +1,113 @@
+# Persona 2 (PS1) soundtrack rip — Innocent Sin + Eternal Punishment
+
+Work area for ripping the sequenced BGM of both Japanese PS1 games.
+The translation repo at `/home/ayla/Projects/persona-2-translation` is
+read-only reference; `data/` here is a symlink to its disc images.
+Nothing is written to the repo.
+
+## Layout
+
+- `is/` — Innocent Sin (SLPS-02100, Japan Rev 1)
+  - `psf/` — `innocent_sin.psflib` + 141 `.minipsf` (one per BGM sid)
+  - `samples/` — per-bank decoded sample WAVs + TSVs (108 unique banks)
+  - `flac/` — 141 rendered tracks (2 loops + 10 s fade) + 3 XA music clips
+    (44.1 kHz FLAC; original XA sector streams in `xa/`)
+  - Movie audio is intentionally not extracted.
+  - `songlist.tsv` — sid → dungeon/event/battle hint, OST match, duration, files
+  - `FORMAT.md` — container/SEQ/VAB/driver formats and addresses
+- `ep/` — Eternal Punishment (SLPS-02785, Japan), same structure
+  (197 sids, 125 unique banks). See `ep/FORMAT.md` for EP deltas.
+- `sumaru-tv/` — Sumaru TV Special Preview Disc (SLPS-028.26):
+  same BGM set as IS (141 sids, byte-identical seq/bank triples) +
+  preview movies. Its only exclusives are 5 SE container bundles.
+  See its FORMAT.md.
+- `is-demo/` — Innocent Sin Demo (SLPS-019.23; two dumps, same disc):
+  125 sids, mostly IS content but with 19 demo-only sequence
+  revisions and a placeholder sid range. See its FORMAT.md.
+
+FLACs are deduplicated across discs by identical SEQ+bank
+(priority IS > EP > IS Demo > Sumaru TV): each distinct song exists
+as audio exactly once, in the highest-priority disc's `flac/`; every
+other disc's copy is a same-stem `.txt` pointer to it (so the tree
+transfers at the deduplicated size). Alias sids within the canonical
+disc are merged into one multi-name file, e.g. `Seven Sisters High
+School A (1000_1000 14e0_14e0 5fff_snd_view).flac`; demo-only-sequence
+songs in `is-demo/flac/` carry a `(beta variant)` marker
+(`tools/dedup_flac.py`). PSF sets and sample banks are kept complete
+per disc.
+- `duplicates.tsv` — cross-disc duplicate index (file/container/seq/bank
+  hashes across IS, EP, Sumaru, both demos; exclusive flags per disc).
+  `EXCLUSIVES.md` — readable summary of the same data at BGM level
+  (demo-only sequence revisions, placeholder aliases, per-disc counts).
+- `tools/` — extractor/builder/renderer scripts (paths as arguments):
+  - `disc.py` — MODE2/2352 + FILEPOS reader (vendored, standalone)
+  - `inventory.py`, `probe_sound.py` — disc/file inventory
+  - `parse_container.py`, `parse_seq.py`, `parse_vab.py`, `adpcm.py` — formats
+  - `list_bgm.py` — BGM sid list (field_a==0 rule)
+  - `build_psf.py` + `stub_*.asm` (assemble with `asm_stub.py`) — PSF sets
+  - `extract_samples.py` — sample WAVs + TSVs
+  - `rename_ost.py` — renames song files to `<OST name> (<sid>_<name>)`
+    (OST names propagated across discs by SEQ hash; writes
+    `<game>/names.tsv` used for PSF title tags/filenames)
+  - `dedup_flac.py` — removes duplicate FLACs (identical SEQ+bank),
+    keeping IS > EP > IS Demo > Sumaru TV; non-canonical copies become
+    same-stem `.txt` pointers, intra-disc aliases merge into one
+    multi-name file, demo-only sequences get a `(beta variant)` marker
+  - `psxdrv.c` + `render_drv.py` — FLAC renderer: runs the game's own
+    driver code headless (R3000 interpreter + SPU core) and renders
+    2 loops + 10 s fade (or to natural end); per-game addresses in
+    `*_drv.cfg`, measured lengths in `<game>/drv_info.tsv`
+  - `render_flac.py` + `spu_render.c` — earlier Python-resolver renderer
+    (superseded by psxdrv; kept for reference)
+  - `songlist.py`, `check_psf.py`, `find_driver.py`, `word_scan.py`,
+    `disasm_range.py`, `match_funcs.py`, `xa_decode.py`, `jal_scan.py`,
+    `extract_movies.py`
+
+## Song definition
+
+BGM = container entries whose driver group slot (`field_a`) is 0,
+excluding `effe_snd` (sid 0x3f00), deduplicated by sid.
+IS: 141 sids. EP: 197 sids. See `songlist.tsv` per game for hints
+(dungeon names for IS from the translation repo's PSP place tables;
+EP dungeon indices and first event-file hints from the disc data).
+
+## Notes / limitations
+
+- FLACs are rendered by `tools/psxdrv.c`, which executes the game's own
+  libsnd/libseq driver code on an R3000 interpreter with a register-level
+  SPU (algorithms after DuckStation's GPL-3.0 SPU, commit aa955b8a), so
+  voice allocation, volume/pan law, pitch bend and tempo arithmetic are
+  whatever the game computes. The driver tick is the game's VBlank
+  interrupt at NTSC 59.826 Hz (the games run ~0.3% slower than nominal
+  tempo). Validated against a real-game capture of IS 0x3045: waveform
+  correlation 0.87 over 60 s (0.95–0.999 in most 1 s windows), level
+  within 0.2 dB; residual is sub-ms note-onset timing inside a tick
+  (CPU-cost constants `--cpi 7 --io-cost 24` fitted to that capture).
+- PSF stub registers the container in the game's slot table, starts the
+  song through the game play-by-sid wrapper (sequence volume from the
+  entry's `field_b`, as in the game), then ticks libseq manually once
+  per GPU VBlank plus the per-frame group callback (the timer IRQ from
+  the game sound init does not fire in the stub environment). PSF
+  length/fade tags are measured from the driver render
+  (`<game>/drv_info.tsv`).
+- XA music clips are Innocent Sin only (F0000 channels 5/6/7 long
+  clips); EP's XA stream (F0865) was checked and is voice only.
+  Original XA audio (raw sector stream, `.xa`) is kept in `is/xa/`
+  alongside the 44.1 kHz FLAC renders in `is/flac/`.
+  Movie audio (IS F0142-F0160, EP F0866-F0880, etc.) is intentionally
+  not extracted.
+- Proof against the real games: boot a disc in DuckStation to the
+  title screen (BGM playing) and capture media — that recording can
+  be correlated (onset alignment, spectrum) against the matching
+  FLAC/PSF render. (Capture fails on bare EXE tests with no video
+  output, which is why earlier verification used SPU voice-state
+  reads instead.)
+
+## License
+
+Code in `tools/` is licensed under the GNU General Public License
+v3.0 or later (see `LICENSE`). The SPU renderer (`tools/spu_render.c`,
+`tools/gauss_table.h`) follows DuckStation's GPL-3.0 SPU algorithms
+(commit aa955b8a, dual-licensed) and psxspx hardware documentation.
+Generated data (PSF sets, samples, FLACs) is not covered by the GPL,
+but is copyrighted game data — distribute only where lawful.

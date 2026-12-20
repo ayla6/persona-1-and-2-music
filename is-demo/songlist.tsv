@@ -1,0 +1,126 @@
+sid_hex	container	hint	duration_s	notes	psf	flac	samples_bank	copies
+0x1000	d00_snd	Dungeon d00_snd (F0051 entry 3)	102.53	539	is-demo/psf/Seven Sisters High School A (1000_d00_snd).minipsf	is-demo/flac/Seven Sisters High School A (1000_d00_snd).txt	is-demo/samples/F0051_d00_snd_bank0	F0051#3:d00_snd;F0069#3:d00_snd;F0070#3:d00_snd;F0071#3:d00_snd;F0072#3:d00_snd;F0073#3:d00_snd
+0x100e	d0e_snd	Dungeon d0e_snd (F0065 entry 3)	102.53	539	is-demo/psf/100e_d0e_snd.minipsf	is-demo/flac/100e_d0e_snd.txt	is-demo/samples/F0065_d0e_snd_bank0	F0065#3:d0e_snd
+0x100f	d0f_snd	Dungeon d0f_snd (F0066 entry 3)	102.53	539	is-demo/psf/100f_d0f_snd.minipsf	is-demo/flac/100f_d0f_snd.txt	is-demo/samples/F0066_d0f_snd_bank0	F0066#3:d0f_snd
+0x1010	d10_snd	Dungeon d10_snd (F0067 entry 3)	102.53	539	is-demo/psf/1010_d10_snd.minipsf	is-demo/flac/1010_d10_snd.txt	is-demo/samples/F0067_d10_snd_bank0	F0067#3:d10_snd
+0x1011	d11_snd	Dungeon d11_snd (F0068 entry 3)	102.53	539	is-demo/psf/1011_d11_snd.minipsf	is-demo/flac/1011_d11_snd.txt	is-demo/samples/F0068_d11_snd_bank0	F0068#3:d11_snd
+0x1020	d01_snd	Dungeon d01_snd (F0052 entry 3)	110.33	1193	is-demo/psf/Zodiac (1020_d01_snd).minipsf	is-demo/flac/Zodiac (1020_d01_snd).txt	is-demo/samples/F0052_d01_snd_bank0	F0052#3:d01_snd;F0118#1:1020
+0x1040	d02_snd	Dungeon d02_snd (F0053 entry 3)	96.00	1620	is-demo/psf/1040_d02_snd.minipsf	is-demo/flac/1040_d02_snd (beta variant).flac	is-demo/samples/F0053_d02_snd_bank0	F0053#3:d02_snd;F0118#2:1040
+0x1060	d03_snd	Dungeon d03_snd (F0054 entry 3)	84.54	385	is-demo/psf/Bomb Shelter (1060_d03_snd).minipsf	is-demo/flac/Bomb Shelter (1060_d03_snd).txt	is-demo/samples/F0054_d03_snd_bank0	F0054#3:d03_snd;F0118#3:1060
+0x1080	d04_snd	Dungeon d04_snd (F0055 entry 3)	90.00	302	is-demo/psf/Mu Continent (1080_d04_snd).minipsf	is-demo/flac/Mu Continent (1080_d04_snd).flac	is-demo/samples/F0055_d04_snd_bank0	F0055#3:d04_snd;F0118#4:1080
+0x10a0	d05_snd	Dungeon d05_snd (F0056 entry 3)	140.26	1633	is-demo/psf/10a0_d05_snd.minipsf	is-demo/flac/10a0_d05_snd.txt	is-demo/samples/F0056_d05_snd_bank0	F0056#3:d05_snd;F0118#5:10a0
+0x10c0	d06_snd	Dungeon d06_snd (F0057 entry 3)	140.26	1633	is-demo/psf/10c0_d06_snd.minipsf	is-demo/flac/10c0_d06_snd.txt	is-demo/samples/F0057_d06_snd_bank0	F0057#3:d06_snd;F0118#6:10c0
+0x10e0	d07_snd	Dungeon d07_snd (F0058 entry 3)	99.86	1012	is-demo/psf/Aoba Park (10e0_d07_snd).minipsf	is-demo/flac/Aoba Park (beta variant) (10e0_d07_snd).flac	is-demo/samples/F0058_d07_snd_bank0	F0058#3:d07_snd;F0118#7:10e0
+0x1100	d08_snd	Dungeon d08_snd (F0059 entry 3)	160.00	2735	is-demo/psf/Gold (1100_d08_snd).minipsf	is-demo/flac/Gold (1100_d08_snd).txt	is-demo/samples/F0059_d08_snd_bank0	F0059#3:d08_snd;F0118#8:1100
+0x1120	d09_snd	Dungeon d09_snd (F0060 entry 3)	112.95	1307	is-demo/psf/Smile Hirasaka (1120_d09_snd).minipsf	is-demo/flac/Smile Hirasaka (beta variant) (1120_d09_snd 1140_d0a_snd).flac	is-demo/samples/F0060_d09_snd_bank0	F0060#3:d09_snd;F0118#9:1120
+0x1140	d0a_snd	Dungeon d0a_snd (F0061 entry 3)	112.95	1307	is-demo/psf/1140_d0a_snd.minipsf	is-demo/flac/Smile Hirasaka (beta variant) (1120_d09_snd 1140_d0a_snd).flac	is-demo/samples/F0061_d0a_snd_bank0	F0061#3:d0a_snd;F0118#10:1140
+0x1160	d0b_snd	Dungeon d0b_snd (F0062 entry 3)	95.20	1735	is-demo/psf/Concert Hall (1160_d0b_snd).minipsf	is-demo/flac/Concert Hall (1160_d0b_snd).txt	is-demo/samples/F0062_d0b_snd_bank0	F0062#3:d0b_snd;F0118#11:1160
+0x1180	d0c_snd	Dungeon d0c_snd (F0063 entry 3)	103.92	778	is-demo/psf/1180_d0c_snd.minipsf	is-demo/flac/1180_d0c_snd.txt	is-demo/samples/F0063_d0c_snd_bank0	F0063#3:d0c_snd;F0118#12:1180
+0x11a0	d0d_snd	Dungeon d0d_snd (F0064 entry 3)	102.53	539	is-demo/psf/Mt. Iwato (11a0_d0d_snd).minipsf	is-demo/flac/Mt. Iwato (11a0_d0d_snd).txt	is-demo/samples/F0064_d0d_snd_bank0	F0064#3:d0d_snd;F0118#13:11a0
+0x11c0	11c0	Dungeon/main bank	102.53	539	is-demo/psf/Mt. Katatsumuri (11c0_11c0).minipsf	is-demo/flac/Mt. Katatsumuri (11c0_11c0).txt	is-demo/samples/F0118_11c0_bank0	F0118#14:11c0
+0x11e0	11e0	Dungeon/main bank	102.53	539	is-demo/psf/Caracol (11e0_11e0).minipsf	is-demo/flac/Caracol (11e0_11e0).txt	is-demo/samples/F0118_11e0_bank0	F0118#15:11e0
+0x1200	1200	Dungeon/main bank	102.53	539	is-demo/psf/Leo Shrine (1200_1200).minipsf	is-demo/flac/Leo Shrine (1200_1200).txt	is-demo/samples/F0118_1200_bank0	F0118#16:1200
+0x1220	1220	Dungeon/main bank	102.53	539	is-demo/psf/1220_1220.minipsf	is-demo/flac/1220_1220.txt	is-demo/samples/F0118_1220_bank0	F0118#17:1220
+0x1240	1240	Dungeon/main bank	102.53	539	is-demo/psf/Hiiragi Psychotherapy;Taurus Shrine (1240_1240).minipsf	is-demo/flac/Hiiragi Psychotherapy;Taurus Shrine (1240_1240).txt	is-demo/samples/F0118_1240_bank0	F0118#18:1240
+0x1260	1260	Dungeon/main bank	102.53	539	is-demo/psf/1260_1260.minipsf	is-demo/flac/1260_1260.txt	is-demo/samples/F0118_1260_bank0	F0118#19:1260
+0x1280	1280	Dungeon/main bank	102.53	539	is-demo/psf/Milky Way (1280_1280).minipsf	is-demo/flac/Milky Way (1280_1280).txt	is-demo/samples/F0118_1280_bank0	F0118#20:1280
+0x12a0	12a0	Dungeon/main bank	102.53	539	is-demo/psf/Xibalba (12a0_12a0).minipsf	is-demo/flac/Xibalba (12a0_12a0).txt	is-demo/samples/F0118_12a0_bank0	F0118#21:12a0
+0x12c0	12c0	Dungeon/main bank	102.53	539	is-demo/psf/Hero's Entrance (12c0_12c0).minipsf	is-demo/flac/Hero's Entrance (12c0_12c0).txt	is-demo/samples/F0118_12c0_bank0	F0118#22:12c0
+0x12e0	12e0	Dungeon/main bank	102.53	539	is-demo/psf/12e0_12e0.minipsf	is-demo/flac/12e0_12e0.txt	is-demo/samples/F0118_12e0_bank0	F0118#23:12e0
+0x1300	1300	Dungeon/main bank	102.53	539	is-demo/psf/Time Count (1300_1300).minipsf	is-demo/flac/Time Count (1300_1300).txt	is-demo/samples/F0118_1300_bank0	F0118#24:1300
+0x1320	1320	Dungeon/main bank	102.53	539	is-demo/psf/1320_1320.minipsf	is-demo/flac/1320_1320.txt	is-demo/samples/F0118_1320_bank0	F0118#25:1320
+0x1340	1340	Dungeon/main bank	102.53	539	is-demo/psf/1340_1340.minipsf	is-demo/flac/1340_1340.txt	is-demo/samples/F0118_1340_bank0	F0118#26:1340
+0x1360	1360	Dungeon/main bank	102.53	539	is-demo/psf/1360_1360.minipsf	is-demo/flac/1360_1360.txt	is-demo/samples/F0118_1360_bank0	F0118#27:1360
+0x1380	1380	Dungeon/main bank	102.53	539	is-demo/psf/1380_1380.minipsf	is-demo/flac/1380_1380.txt	is-demo/samples/F0118_1380_bank0	F0118#28:1380
+0x13a0	d1d_snd	Dungeon d1d_snd (F0080 entry 3)	102.53	539	is-demo/psf/13a0_d1d_snd.minipsf	is-demo/flac/13a0_d1d_snd.txt	is-demo/samples/F0080_d1d_snd_bank0	F0080#3:d1d_snd;F0118#29:13a0
+0x13c0	13c0	Dungeon/main bank	102.53	539	is-demo/psf/13c0_13c0.minipsf	is-demo/flac/13c0_13c0.txt	is-demo/samples/F0118_13c0_bank0	F0118#30:13c0
+0x13e0	13e0	Dungeon/main bank	102.53	539	is-demo/psf/13e0_13e0.minipsf	is-demo/flac/13e0_13e0.txt	is-demo/samples/F0118_13e0_bank0	F0118#31:13e0
+0x1400	dff_snd	Dungeon dff_snd (F0083 entry 3)	102.53	539	is-demo/psf/1400_dff_snd.minipsf	is-demo/flac/1400_dff_snd.txt	is-demo/samples/F0083_dff_snd_bank0	F0083#3:dff_snd;F0118#32:1400
+0x1800	d00_snd2	Dungeon d00_snd2 (F0051 entry 5)	95.20	1735	is-demo/psf/Concert Hall (1800_d00_snd2).minipsf	is-demo/flac/Concert Hall (1800_d00_snd2).txt	is-demo/samples/F0051_d00_snd2_bank0	F0051#5:d00_snd2;F0118#33:1800
+0x1801	d04_snd2	Dungeon d04_snd2 (F0055 entry 5)	124.55	1819	is-demo/psf/1801_d04_snd2.minipsf	is-demo/flac/1801_d04_snd2 1802_d05_snd2 (beta variant).flac	is-demo/samples/F0055_d04_snd2_bank0	F0055#5:d04_snd2;F0118#34:1801
+0x1802	d05_snd2	Dungeon d05_snd2 (F0056 entry 5)	124.55	1819	is-demo/psf/1802_d05_snd2.minipsf	is-demo/flac/1801_d04_snd2 1802_d05_snd2 (beta variant).flac	is-demo/samples/F0056_d05_snd2_bank0	F0056#5:d05_snd2;F0118#35:1802
+0x2000	bgm00	Battle BGM (bgm00)	87.95	2823	is-demo/psf/2000_bgm00.minipsf	is-demo/flac/2000_bgm00.txt	is-demo/samples/F0006_bgm00_bank0	F0006#1:bgm00
+0x2001	bgm00	Battle BGM (bgm00)	1.23	72	is-demo/psf/2001_bgm00.minipsf	is-demo/flac/2001_bgm00.txt	is-demo/samples/F0006_bgm00_bank0	F0006#1:bgm00
+0x2002	bgm01	Battle BGM (bgm01)	67.86	2851	is-demo/psf/Battle (2002_bgm01).minipsf	is-demo/flac/Battle (2002_bgm01).txt	is-demo/samples/F0006_bgm01_bank0	F0006#0:bgm01
+0x2003	bgm01	Battle BGM (bgm01)	1.23	72	is-demo/psf/2003_bgm01.minipsf	is-demo/flac/2003_bgm01.txt	is-demo/samples/F0006_bgm01_bank0	F0006#0:bgm01
+0x2004	bgm02	Battle BGM (bgm02)	73.75	3036	is-demo/psf/Boss Battle (2004_bgm02).minipsf	is-demo/flac/Boss Battle (2004_bgm02).txt	is-demo/samples/F0006_bgm02_bank0	F0006#2:bgm02
+0x2005	bgm02	Battle BGM (bgm02)	1.23	72	is-demo/psf/2005_bgm02.minipsf	is-demo/flac/2005_bgm02.flac	is-demo/samples/F0006_bgm02_bank0	F0006#2:bgm02
+0x3001	3001	Main bank (field/event BGM)	102.09	427	is-demo/psf/3001_3001.minipsf	is-demo/flac/3001_3001.txt	is-demo/samples/F0117_3001_bank0	F0117#1:3001
+0x3002	3002	Main bank (field/event BGM)	33.75	342	is-demo/psf/3002_3002.minipsf	is-demo/flac/3002_3002.txt	is-demo/samples/F0117_3002_bank0	F0117#2:3002
+0x3003	3003	Main bank (field/event BGM)	63.75	932	is-demo/psf/3003_3003.minipsf	is-demo/flac/3003_3003 (beta variant).flac	is-demo/samples/F0117_3003_bank0	F0117#3:3003
+0x3004	3004	Main bank (field/event BGM)	54.15	27	is-demo/psf/3004_3004.minipsf	is-demo/flac/3004_3004.txt	is-demo/samples/F0117_3004_bank0	F0117#4:3004
+0x3005	3005	Main bank (field/event BGM)	67.10	434	is-demo/psf/Velvet Room (3005_3005).minipsf	is-demo/flac/Velvet Room (beta variant) (3005_3005).flac	is-demo/samples/F0117_3005_bank0	F0117#5:3005
+0x3006	3006	Main bank (field/event BGM)	125.31	754	is-demo/psf/3006_3006.minipsf	is-demo/flac/3006_3006.txt	is-demo/samples/F0117_3006_bank0	F0117#6:3006
+0x3007	3007	Main bank (field/event BGM)	103.19	227	is-demo/psf/3007_3007.minipsf	is-demo/flac/3007_3007.txt	is-demo/samples/F0117_3007_bank0	F0117#7:3007
+0x3008	3008	Main bank (field/event BGM)	15.34	25	is-demo/psf/3008_3008.minipsf	is-demo/flac/3008_3008 (beta variant).flac	is-demo/samples/F0117_3008_bank0	F0117#8:3008
+0x300c	300c	Main bank (field/event BGM)	39.50	434	is-demo/psf/Satomi Tadashi ~ Yumezaki Shop (300c_300c).minipsf	is-demo/flac/Satomi Tadashi ~ Yumezaki Shop (300c_300c).txt	is-demo/samples/F0117_300c_bank0	F0117#12:300c
+0x300d	300d	Main bank (field/event BGM)	110.32	823	is-demo/psf/Satomi Tadashi ~ Aoba Shop (300d_300d).minipsf	is-demo/flac/Satomi Tadashi ~ Aoba Shop (300d_300d).txt	is-demo/samples/F0117_300d_bank0	F0117#13:300d
+0x3024	3024	Main bank (field/event BGM)	67.86	2851	is-demo/psf/Satomi Tadashi ~ Konan Shop (3024_3024).minipsf	is-demo/flac/Satomi Tadashi ~ Konan Shop (3024_3024).txt	is-demo/samples/F0117_3024_bank0	F0117#36:3024
+0x3025	3025	Main bank (field/event BGM)	73.75	3036	is-demo/psf/3025_3025.minipsf	is-demo/flac/3025_3025.txt	is-demo/samples/F0117_3025_bank0	F0117#37:3025
+0x3026	3026	Main bank (field/event BGM)	67.18	3193	is-demo/psf/Maya's Death (3026_3026).minipsf	is-demo/flac/Maya's Death (3026_3026).txt	is-demo/samples/F0117_3026_bank0	F0117#38:3026
+0x3027	3027	Main bank (field/event BGM)	78.59	2027	is-demo/psf/3027_3027.minipsf	is-demo/flac/3027_3027.txt	is-demo/samples/F0117_3027_bank0	F0117#39:3027
+0x3028	3028	Main bank (field/event BGM)	69.00	1878	is-demo/psf/Lunar Palace Kounan (3028_3028).minipsf	is-demo/flac/Lunar Palace Kounan (3028_3028).txt	is-demo/samples/F0117_3028_bank0	F0117#40:3028
+0x3029	3029	Main bank (field/event BGM)	42.58	1444	is-demo/psf/Ginko's Theme (3029_3029).minipsf	is-demo/flac/Ginko's Theme (3029_3029).txt	is-demo/samples/F0117_3029_bank0	F0117#41:3029
+0x302a	302a	Main bank (field/event BGM)	41.38	65	is-demo/psf/Premonition (302a_302a).minipsf	is-demo/flac/Premonition (302a_302a).flac	is-demo/samples/F0117_302a_bank0	F0117#42:302a
+0x302b	302b	Main bank (field/event BGM)	80.00	1651	is-demo/psf/Comical Route (302b_302b).minipsf	is-demo/flac/Comical Route (302b_302b).txt	is-demo/samples/F0117_302b_bank0	F0117#43:302b
+0x302c	302c	Main bank (field/event BGM)	135.32	2151	is-demo/psf/302c_302c.minipsf	is-demo/flac/302c_302c (beta variant).flac	is-demo/samples/F0117_302c_bank0	F0117#44:302c
+0x302d	302d	Main bank (field/event BGM)	54.64	97	is-demo/psf/Reminiscence (Painful) (302d_302d).minipsf	is-demo/flac/Reminiscence (Painful) (302d_302d).txt	is-demo/samples/F0117_302d_bank0	F0117#45:302d
+0x302e	302e	Main bank (field/event BGM)	137.91	2069	is-demo/psf/The Four Masquerade Executives (302e_302e).minipsf	is-demo/flac/The Four Masquerade Executives (302e_302e).txt	is-demo/samples/F0117_302e_bank0	F0117#46:302e
+0x302f	302f	Main bank (field/event BGM)	97.63	1397	is-demo/psf/In Lak'ech (302f_302f).minipsf	is-demo/flac/In Lak'ech (302f_302f).txt	is-demo/samples/F0117_302f_bank0	F0117#47:302f
+0x3030	3030	Main bank (field/event BGM)	94.88	1008	is-demo/psf/Ginko's Theme (Sad) (3030_3030).minipsf	is-demo/flac/Ginko's Theme (Sad) (3030_3030).txt	is-demo/samples/F0117_3030_bank0	F0117#48:3030
+0x3031	3031	Main bank (field/event BGM)	63.33	759	is-demo/psf/Reminiscence (Beloved) (3031_3031).minipsf	is-demo/flac/Reminiscence (Beloved) (3031_3031).txt	is-demo/samples/F0117_3031_bank0	F0117#49:3031
+0x3032	3032	Main bank (field/event BGM)	80.00	1734	is-demo/psf/Reminiscence (Painful) (3032_3032).minipsf	is-demo/flac/Reminiscence (Painful) (3032_3032).txt	is-demo/samples/F0117_3032_bank0	F0117#50:3032
+0x3033	3033	Main bank (field/event BGM)	94.12	1808	is-demo/psf/Kuzunoha Detective Office;Crazy Party;Shadow;Persona (3033_3033).minipsf	is-demo/flac/Kuzunoha Detective Office;Crazy Party;Shadow;Persona (3033_3033).txt	is-demo/samples/F0117_3033_bank0	F0117#51:3033
+0x3034	3034	Main bank (field/event BGM)	76.47	1500	is-demo/psf/Yukino's Theme (3034_3034).minipsf	is-demo/flac/Yukino's Theme (3034_3034).txt	is-demo/samples/F0117_3034_bank0	F0117#52:3034
+0x3035	3035	Main bank (field/event BGM)	78.39	2721	is-demo/psf/Maya's Theme (3035_3035).minipsf	is-demo/flac/Maya's Theme (3035_3035).txt	is-demo/samples/F0117_3035_bank0	F0117#53:3035
+0x3036	3036	Main bank (field/event BGM)	96.00	1122	is-demo/psf/3036_3036.minipsf	is-demo/flac/3036_3036.txt	is-demo/samples/F0117_3036_bank0	F0117#54:3036
+0x3037	3037	Main bank (field/event BGM)	51.43	487	is-demo/psf/3037_3037.minipsf	is-demo/flac/3037_3037.txt	is-demo/samples/F0117_3037_bank0	F0117#55:3037
+0x3038	3038	Main bank (field/event BGM)	76.59	2645	is-demo/psf/Main Theme A (3038_3038).minipsf	is-demo/flac/Main Theme A (3038_3038).txt	is-demo/samples/F0117_3038_bank0	F0117#56:3038
+0x3039	3039	Main bank (field/event BGM)	31.93	1103	is-demo/psf/Vehicle Handling (3039_3039).minipsf	is-demo/flac/Vehicle Handling (3039_3039).txt	is-demo/samples/F0117_3039_bank0	F0117#57:3039
+0x303a	303a	Main bank (field/event BGM)	80.00	982	is-demo/psf/Main Theme B (303a_303a).minipsf	is-demo/flac/Main Theme B (303a_303a).txt	is-demo/samples/F0117_303a_bank0	F0117#58:303a
+0x303b	303b	Main bank (field/event BGM)	104.16	1069	is-demo/psf/Festival Accompaniment;Kashihara (303b_303b).minipsf	is-demo/flac/Festival Accompaniment;Kashihara (303b_303b).flac	is-demo/samples/F0117_303b_bank0	F0117#59:303b
+0x303c	303c	Main bank (field/event BGM)	120.00	800	is-demo/psf/303c_303c.minipsf	is-demo/flac/303c_303c.txt	is-demo/samples/F0117_303c_bank0	F0117#60:303c
+0x303d	303d	Main bank (field/event BGM)	100.00	532	is-demo/psf/Silverman Residence (303d_303d).minipsf	is-demo/flac/Silverman Residence (303d_303d).txt	is-demo/samples/F0117_303d_bank0	F0117#61:303d
+0x303e	303e	Main bank (field/event BGM)	25.71	459	is-demo/psf/Vehicle Handling (303e_303e).minipsf	is-demo/flac/Vehicle Handling (beta variant) (303e_303e).flac	is-demo/samples/F0117_303e_bank0	F0117#62:303e
+0x303f	303f	Main bank (field/event BGM)	66.25	827	is-demo/psf/Main Theme B (303f_303f).minipsf	is-demo/flac/Main Theme B (beta variant) (303f_303f).flac	is-demo/samples/F0117_303f_bank0	F0117#63:303f
+0x3040	3040	Main bank (field/event BGM)	46.97	870	is-demo/psf/Satomi Tadashi ~ Rengedai Shop (3040_3040).minipsf	is-demo/flac/Satomi Tadashi ~ Rengedai Shop (3040_3040).txt	is-demo/samples/F0117_3040_bank0	F0117#64:3040
+0x3053	3053	Main bank (field/event BGM)	43.37	184	is-demo/psf/Tension (3053_3053).minipsf	is-demo/flac/Tension (3053_3053).txt	is-demo/samples/F0117_3053_bank0	F0117#83:3053
+0x3057	3057	Main bank (field/event BGM)	29.19	339	is-demo/psf/Evil Moves (3057_3057).minipsf	is-demo/flac/Evil Moves (3057_3057).txt	is-demo/samples/F0117_3057_bank0	F0117#87:3057
+0x3058	3058	Main bank (field/event BGM)	33.45	293	is-demo/psf/3058_3058.minipsf	is-demo/flac/3058_3058.txt	is-demo/samples/F0117_3058_bank0	F0117#88:3058
+0x3059	3059	Main bank (field/event BGM)	27.50	24	is-demo/psf/Tension (3059_3059).minipsf	is-demo/flac/Tension (3059_3059).flac	is-demo/samples/F0117_3059_bank0	F0117#89:3059
+0x305a	305a	Main bank (field/event BGM)	45.00	15	is-demo/psf/305a_305a.minipsf	is-demo/flac/305a_305a.txt	is-demo/samples/F0117_305a_bank0	F0117#90:305a
+0x305b	305b	Main bank (field/event BGM)	24.08	531	is-demo/psf/305b_305b.minipsf	is-demo/flac/305b_305b.txt	is-demo/samples/F0117_305b_bank0	F0117#91:305b
+0x305c	305c	Main bank (field/event BGM)	78.25	1397	is-demo/psf/Time Castle (305c_305c).minipsf	is-demo/flac/Time Castle (305c_305c).txt	is-demo/samples/F0117_305c_bank0	F0117#92:305c
+0x305d	305d	Main bank (field/event BGM)	102.69	1896	is-demo/psf/ROSA-CANDIDA ~ Rengedai Shop (305d_305d).minipsf	is-demo/flac/ROSA-CANDIDA ~ Rengedai Shop (305d_305d).txt	is-demo/samples/F0117_305d_bank0	F0117#93:305d
+0x305e	305e	Main bank (field/event BGM)	75.00	973	is-demo/psf/kaori (305e_305e).minipsf	is-demo/flac/kaori (305e_305e).txt	is-demo/samples/F0117_305e_bank0	F0117#94:305e
+0x305f	305f	Main bank (field/event BGM)	74.00	1818	is-demo/psf/305f_305f.minipsf	is-demo/flac/305f_305f.txt	is-demo/samples/F0117_305f_bank0	F0117#95:305f
+0x3060	3060	Main bank (field/event BGM)	64.37	170	is-demo/psf/3060_3060.minipsf	is-demo/flac/3060_3060 (beta variant).flac	is-demo/samples/F0117_3060_bank0	F0117#96:3060
+0x3061	3061	Main bank (field/event BGM)	105.00	2861	is-demo/psf/3061_3061.minipsf	is-demo/flac/3061_3061 (beta variant).flac	is-demo/samples/F0117_3061_bank0	F0117#97:3061
+0x3062	3062	Main bank (field/event BGM)	97.24	3581	is-demo/psf/Time Castle (3062_3062).minipsf	is-demo/flac/Time Castle (beta variant) (3062_3062).flac	is-demo/samples/F0117_3062_bank0	F0117#98:3062
+0x3063	3063	Main bank (field/event BGM)	83.33	2358	is-demo/psf/Gatten Sushi (3063_3063).minipsf	is-demo/flac/Gatten Sushi (3063_3063).txt	is-demo/samples/F0117_3063_bank0	F0117#99:3063
+0x3064	3064	Main bank (field/event BGM)	77.29	1976	is-demo/psf/TONY'S SHOP (3064_3064).minipsf	is-demo/flac/TONY'S SHOP (3064_3064).txt	is-demo/samples/F0117_3064_bank0	F0117#100:3064
+0x3065	3065	Main bank (field/event BGM)	82.36	1885	is-demo/psf/anima mundi (3065_3065).minipsf	is-demo/flac/anima mundi (3065_3065).txt	is-demo/samples/F0117_3065_bank0	F0117#101:3065
+0x3066	3066	Main bank (field/event BGM)	78.54	1581	is-demo/psf/BIKINI LINE (3066_3066).minipsf	is-demo/flac/BIKINI LINE (3066_3066).txt	is-demo/samples/F0117_3066_bank0	F0117#102:3066
+0x3067	3067	Main bank (field/event BGM)	74.68	2046	is-demo/psf/Toa Defense (3067_3067).minipsf	is-demo/flac/Toa Defense (3067_3067).txt	is-demo/samples/F0117_3067_bank0	F0117#103:3067
+0x3068	3068	Main bank (field/event BGM)	97.10	779	is-demo/psf/Le Cleir-de-lune (3068_3068).minipsf	is-demo/flac/Le Cleir-de-lune (3068_3068).txt	is-demo/samples/F0117_3068_bank0	F0117#104:3068
+0x3069	3069	Main bank (field/event BGM)	106.80	2588	is-demo/psf/ROSA-CANDIDA ~ Aoba Shop (3069_3069).minipsf	is-demo/flac/ROSA-CANDIDA ~ Aoba Shop (3069_3069).txt	is-demo/samples/F0117_3069_bank0	F0117#105:3069
+0x306a	306a	Main bank (field/event BGM)	124.80	3511	is-demo/psf/TONY'S SHOP (306a_306a).minipsf	is-demo/flac/TONY'S SHOP (beta variant) (306a_306a).flac	is-demo/samples/F0117_306a_bank0	F0117#106:306a
+0x306b	306b	Main bank (field/event BGM)	96.01	1745	is-demo/psf/W.SLASH (306b_306b).minipsf	is-demo/flac/W.SLASH (306b_306b).txt	is-demo/samples/F0117_306b_bank0	F0117#107:306b
+0x306c	306c	Main bank (field/event BGM)	78.62	1328	is-demo/psf/Jolly Roger (306c_306c).minipsf	is-demo/flac/Jolly Roger (306c_306c).txt	is-demo/samples/F0117_306c_bank0	F0117#108:306c
+0x306d	306d	Main bank (field/event BGM)	70.00	1047	is-demo/psf/London House (306d_306d).minipsf	is-demo/flac/London House (306d_306d).txt	is-demo/samples/F0117_306d_bank0	F0117#109:306d
+0x306e	306e	Main bank (field/event BGM)	113.14	875	is-demo/psf/Le Cleir-de-lune (306e_306e).minipsf	is-demo/flac/Le Cleir-de-lune (306e_306e).txt	is-demo/samples/F0117_306e_bank0	F0117#110:306e
+0x306f	306f	Main bank (field/event BGM)	89.36	1498	is-demo/psf/ROSA-CANDIDA ~ Aoba Shop (306f_306f).minipsf	is-demo/flac/ROSA-CANDIDA ~ Aoba Shop (beta variant) (306f_306f).flac	is-demo/samples/F0117_306f_bank0	F0117#111:306f
+0x3070	3070	Main bank (field/event BGM)	90.72	1426	is-demo/psf/etheria (3070_3070).minipsf	is-demo/flac/etheria (3070_3070).txt	is-demo/samples/F0117_3070_bank0	F0117#112:3070
+0x3071	3071	Main bank (field/event BGM)	86.00	1574	is-demo/psf/W.SLASH (3071_3071).minipsf	is-demo/flac/W.SLASH (3071_3071).txt	is-demo/samples/F0117_3071_bank0	F0117#113:3071
+0x3072	3072	Main bank (field/event BGM)	101.82	3290	is-demo/psf/Jolly Roger (3072_3072).minipsf	is-demo/flac/Jolly Roger (beta variant) (3072_3072).flac	is-demo/samples/F0117_3072_bank0	F0117#114:3072
+0x3073	3073	Main bank (field/event BGM)	138.75	1626	is-demo/psf/Maya's Theme (Sad) (3073_3073).minipsf	is-demo/flac/Maya's Theme (Sad) (3073_3073).txt	is-demo/samples/F0117_3073_bank0	F0117#115:3073
+0x3074	3074	Main bank (field/event BGM)	144.00	1848	is-demo/psf/Kurosu's Theme (3074_3074).minipsf	is-demo/flac/Kurosu's Theme (3074_3074).txt	is-demo/samples/F0117_3074_bank0	F0117#116:3074
+0x3075	3075	Main bank (field/event BGM)	110.45	2785	is-demo/psf/Sumaru Gypsy (3075_3075).minipsf	is-demo/flac/Sumaru Gypsy (beta variant) (3075_3075).flac	is-demo/samples/F0117_3075_bank0	F0117#117:3075
+0x3076	3076	Main bank (field/event BGM)	60.00	2371	is-demo/psf/3076_3076.minipsf	is-demo/flac/3076_3076.txt	is-demo/samples/F0117_3076_bank0	F0117#118:3076
+0x3077	3077	Main bank (field/event BGM)	32.54	628	is-demo/psf/CD Shop ~ Giga Macho Records (3077_3077).minipsf	is-demo/flac/CD Shop ~ Giga Macho Records (3077_3077).txt	is-demo/samples/F0117_3077_bank0	F0117#119:3077
+0x3078	3078	Main bank (field/event BGM)	55.61	2257	is-demo/psf/Hero's Theme (3078_3078).minipsf	is-demo/flac/Hero's Theme (3078_3078).txt	is-demo/samples/F0117_3078_bank0	F0117#120:3078
+0x3079	3079	Main bank (field/event BGM)	114.77	1333	is-demo/psf/Eikichi's Theme (Sad) (3079_3079).minipsf	is-demo/flac/Eikichi's Theme (Sad) (3079_3079).txt	is-demo/samples/F0117_3079_bank0	F0117#121:3079
+0x307a	307a	Main bank (field/event BGM)	94.37	5102	is-demo/psf/307a_307a.minipsf	is-demo/flac/307a_307a (beta variant).flac	is-demo/samples/F0117_307a_bank0	F0117#122:307a
+0x307b	307b	Main bank (field/event BGM)	45.50	798	is-demo/psf/Maya's Theme (Sad) (307b_307b).minipsf	is-demo/flac/Maya's Theme (Sad) (307b_307b).txt	is-demo/samples/F0117_307b_bank0	F0117#123:307b
+0x4000	snd_2d	Main bank (special)	102.53	539	is-demo/psf/4000_snd_2d.minipsf	is-demo/flac/4000_snd_2d.txt	is-demo/samples/F0934_snd_2d_bank0	F0934#0:snd_2d
+0x5fff	snd_view	Main bank (special)	102.53	539	is-demo/psf/5fff_snd_view.minipsf	is-demo/flac/5fff_snd_view.txt	is-demo/samples/F0949_snd_view_bank0	F0949#8:snd_view

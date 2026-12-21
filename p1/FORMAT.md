@@ -102,7 +102,7 @@ and render silent with them), the 3 SE SEQs per ADV/BGM block
 silent with every bank), and musical ADV/SE.BIN cues (`se_NN`, >= 10
 notes, body from the matching ADV/SVB.BIN block).
 
-Not ripped: `B/*.BIN` (battle VAB banks, no SEQs in them), `OPEN.BIN`
+Not ripped: `OPEN.BIN`
 and the ADVCMD overlays (only <= 0.7 s SE trigger SEQs), `Dxx/DxxM.BIN`
 (no audio), dungeon S.BIN entries under 1 s and 20 notes (sub-second
 SE triggers), and the <5-note SE.BIN triggers (110 of 128 SEQs are
@@ -114,6 +114,20 @@ anything with fewer than 60 notes or under 20 s is treated as SE
 (60/20 notes for `TUP`, 20/10 s for the ending). A render whose RMS is
 below 30 (a SEQ that has no matching tones in its bank, such as the map
 "581-byte" ambience SEQs) is dropped.
+
+## Battle and negotiation music (SEP)
+
+`B/BF.BIN` (battle, `battle_NN_S`) and `B/PS.BIN` (negotiation, `talk_NN_S`)
+use SEP, not SEQ: magic `pPES`, one 6-byte header, then per part
+`u16 id, u16 resolution, u24 tempo, u16 rhythm, u32 size, events`
+(big-endian). Each sector-aligned entry starts with four RAM pointers
+(sample body, VAB header, SEP, end; base `0x80140000` for BF,
+`0x80152400` for PS). Parts >= 1 s or >= 20 notes are ripped; identical
+banks are taken once. `battle_00_0` is Common Battle (checked against an
+in-game recording: spectral 0.98, envelope 0.87). The other B files (`DD`, `DS`, `MS`, `PD`, `SS`) use the same entry
+header (pointers or relative offsets); their parts of 3 s or more are
+ripped as `ds_NNN_S` / `ms_NNN_S` (the rest have none that long). The
+3 s part inside `BTLP.BIN` is not ripped.
 
 ## Duplicates
 

@@ -351,6 +351,55 @@ def other_songs(im: disc.Image, iso: dict) -> list[Song]:
     return out
 
 
+def sep_split(d: bytes, o: int) -> list[bytes]:
+    """Split the SEP (multi-sequence, "pPES") at d[o:] into standalone SEQp files."""
+    subs: list[bytes] = []
+    p = o + 6
+    while p + 13 <= len(d):
+        sid = struct.unpack_from(">H", d, p)[0]
+        size = int.from_bytes(d[p + 9:p + 13], "big")
+        if sid != len(subs) or not 0 < size <= len(d) - p - 13:
+            break
+        subs.append(b"pQES\0\0\0\1" + d[p + 2:p + 9] + d[p + 13:p + 13 + size])
+        p += 13 + size
+    return subs
+
+
+def battle_songs(im: disc.Image, iso: dict) -> list[Song]:
+    """SEP music in the battle files: battle (BF), negotiation (PS) and the
+    pieces of 3 s or more in the other banks. Each sector-aligned entry opens with
+    pointers (RAM or relative) to its sample body, VAB header, SEP and, in some, end."""
+    out: list[Song] = []
+    for path, prefix, min_s in (("B/BF.BIN", "battle", 1), ("B/PS.BIN", "talk", 1),
+                                ("B/DD.BIN", "dd", 3), ("B/DS.BIN", "ds", 3), ("B/MS.BIN", "ms", 3),
+                                ("B/PD.BIN", "pd", 3), ("B/SS.BIN", "ss", 3)):
+        r = iso[path]
+        data = b"".join(im.user(r.lba + i) for i in range(r.size // 2048))
+        banks: list[bytes] = []
+        for o in range(0, len(data) - 16, 2048):
+            words = struct.unpack_from("<4I", data, o)
+            base = 0 if words[0] < 0x40 else words[0] & ~0xFF
+            vb, vh, seq, end = (w - base for w in words)
+            if not (0 < vb < vh < seq < len(data) - o - 16):
+                continue
+            if data[o + vh:o + vh + 4] != b"pBAV" or data[o + seq:o + seq + 4] != b"pPES":
+                continue
+            if not seq < end <= len(data) - o:   # three-pointer entry: runs to the SEP's last part
+                end = min(seq + 0x20000, len(data) - o)
+            bank = data[o + vb:o + seq] + b"".join(sep_split(data[o:o + end], seq))
+            if bank in banks:
+                continue
+            banks.append(bank)
+            hs, bs = vab_sizes(data[o + vh:o + seq])
+            for i, sub in enumerate(sep_split(data[o:o + end], seq)):
+                ext = seq_extent(sub, 0)
+                if ext is None or (ext[2] < min_s and (min_s > 1 or ext[1] < 20)):
+                    continue
+                out.append(Song(f"{prefix}_{len(banks) - 1:02d}_{i}", f"{path} +{o:#x} seq {i}",
+                                sub, data[o + vh:o + vh + hs], data[o + vb:o + vb + bs]))
+    return out
+
+
 def dedupe(songs: list[Song]) -> list[Song]:
     """Merge songs with byte-identical SEQ + VAB header + body (the game stores
     the same music in several places); aliases keep the other names."""
@@ -378,6 +427,7 @@ def load_songs(im: disc.Image) -> tuple[bytes, list[Song]]:
     songs += adv_bgm_se_songs(bgm, bvb)
     songs += adv_se_songs(im, iso)
     songs += other_songs(im, iso)
+    songs += battle_songs(im, iso)
     return exe, dedupe(songs)
 
 
@@ -540,7 +590,8 @@ def render(s: Song, out: Path, tmp: Path, lib: Path, redo: bool, extra: list[str
             old.rename(flac)
     if (out / "flac" / f"{s.name}.flac").exists() and not flac.exists():
         (out / "flac" / f"{s.name}.flac").rename(flac)
-    if flac.exists() and not redo and s.name in prev:
+    # songs with fallback banks are always re-rendered: that is what picks the bank the PSF must carry
+    if flac.exists() and not redo and s.name in prev and not s.alt_banks:
         rec.update({k: prev[s.name].get(k, "") for k in ("length_s", "fade_s", "loop_jumps", "ended", "rms")})
         rec["status"] = "ok"
     else:

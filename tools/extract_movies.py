@@ -92,7 +92,8 @@ def do_one(args: tuple[str, str, str, int, int, str]) -> list[str]:
             w.setframerate(rate)
             w.writeframes(pcm.tobytes())
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-ar", "44100",
-                        str(Path(outdir) / f"{label}.flac")], check=True)
+                        str(next(Path(outdir).glob(f"*({label}).flac"),   # keep a title given to the file
+                                 Path(outdir) / f"{label}.flac"))], check=True)
         wav.unlink()
         rows.append(f"{label}\t{source}\t{len(chans)}\t{dur:.1f}\t{silent}/{total}\t{mean:.0f}")
     return rows

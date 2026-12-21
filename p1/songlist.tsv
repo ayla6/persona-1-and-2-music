@@ -3,7 +3,7 @@ adv_bgm_00	Conversation~Generic 1	ok	79.873	10.0	2	0	1279	ADV/BGM.BIN #0	adv_bgm
 adv_bgm_01	Door, Frozen Shut	ok	138.374	10.0	2	0	1597	ADV/BGM.BIN #1		flac/Door, Frozen Shut (adv_bgm_01).flac	psf/Door, Frozen Shut (adv_bgm_01).minipsf
 adv_bgm_02	Conversation~Generic 2	ok	87.811	10.0	2	0	663	ADV/BGM.BIN #2		flac/Conversation~Generic 2 (adv_bgm_02).flac	psf/Conversation~Generic 2 (adv_bgm_02).minipsf
 adv_bgm_03	Convenience Store	ok	107.301	10.0	2	0	1728	ADV/BGM.BIN #3		flac/Convenience Store (adv_bgm_03).flac	psf/Convenience Store (adv_bgm_03).minipsf
-adv_bgm_04		ok	158.683	10.0	2	0	1389	ADV/BGM.BIN #4		flac/adv_bgm_04.flac	psf/adv_bgm_04.minipsf
+adv_bgm_04	Nurse's Office (Old Dungeon~Saeko-Sensei)	ok	158.683	10.0	2	0	1389	ADV/BGM.BIN #4		flac/Nurse's Office (Old Dungeon~Saeko-Sensei) (adv_bgm_04).flac	psf/Nurse's Office (Old Dungeon~Saeko-Sensei) (adv_bgm_04).minipsf
 adv_bgm_05	Satomi Tadashi Drugstore Song	ok	94.814	10.0	2	0	2588	ADV/BGM.BIN #5		flac/Satomi Tadashi Drugstore Song (adv_bgm_05).flac	psf/Satomi Tadashi Drugstore Song (adv_bgm_05).minipsf
 adv_bgm_07	Sennen-Mannen Hall	ok	97.339	10.0	2	0	3099	ADV/BGM.BIN #7		flac/Sennen-Mannen Hall (adv_bgm_07).flac	psf/Sennen-Mannen Hall (adv_bgm_07).minipsf
 adv_bgm_08	Boutique	ok	125.839	10.0	2	0	3942	ADV/BGM.BIN #8		flac/Boutique (adv_bgm_08).flac	psf/Boutique (adv_bgm_08).minipsf
@@ -235,3 +235,196 @@ ending_3db804	SEBEC Chapter Good Ending	ok	761.228	10.0	2	0	1026	EXE/END.BIN SEQ
 ending_419804	SEBEC Chapter Bad Ending 2	ok	392.493	10.0	2	0	2157	EXE/END.BIN SEQ@0x419804		flac/SEBEC Chapter Bad Ending 2 (ending_419804).flac	psf/SEBEC Chapter Bad Ending 2 (ending_419804).minipsf
 ending_47d804	Snow Queen Chapter Good Ending	ok	679.798	10.0	2	0	2600	EXE/END.BIN SEQ@0x47d804		flac/Snow Queen Chapter Good Ending (ending_47d804).flac	psf/Snow Queen Chapter Good Ending (ending_47d804).minipsf
 ending_4d1004	Snow Queen Chapter Bad Ending 2	ok	417.031	10.0	2	0	962	EXE/END.BIN SEQ@0x4d1004	ending_4d2004	flac/Snow Queen Chapter Bad Ending 2 (ending_4d1004).flac	psf/Snow Queen Chapter Bad Ending 2 (ending_4d1004).minipsf
+battle_00_0	Common Battle	ok	170.467	10.0	2	0	2166	B/BF.BIN +0x800 seq 0		flac/Common Battle (battle_00_0).flac	psf/Common Battle (battle_00_0).minipsf
+battle_00_1		ok	14.181	10.0	2	0	1949	B/BF.BIN +0x800 seq 1		flac/battle_00_1.flac	psf/battle_00_1.minipsf
+battle_01_0	Battle~Awakening	ok	160.456	10.0	2	0	2599	B/BF.BIN +0x1286800 seq 0		flac/Battle~Awakening (battle_01_0).flac	psf/Battle~Awakening (battle_01_0).minipsf
+battle_01_1		ok	15.034	10.0	2	0	1121	B/BF.BIN +0x1286800 seq 1		flac/battle_01_1.flac	psf/battle_01_1.minipsf
+battle_02_0		ok	139.597	10.0	2	0	2626	B/BF.BIN +0x14dd000 seq 0		flac/battle_02_0.flac	psf/battle_02_0.minipsf
+battle_02_1		ok	15.289	10.0	2	0	1853	B/BF.BIN +0x14dd000 seq 1		flac/battle_02_1.flac	psf/battle_02_1.minipsf
+battle_02_2		ok	139.244	10.0	2	0	1250	B/BF.BIN +0x14dd000 seq 2		flac/battle_02_2.flac	psf/battle_02_2.minipsf
+battle_03_0	Battle~Tesso	ok	112.466	10.0	2	0	1928	B/BF.BIN +0x15ce000 seq 0		flac/Battle~Tesso (battle_03_0).flac	psf/Battle~Tesso (battle_03_0).minipsf
+battle_03_1		ok	17.545	10.0	2	0	2399	B/BF.BIN +0x15ce000 seq 1		flac/battle_03_1.flac	psf/battle_03_1.minipsf
+battle_03_2		ok	56.687	10.0	2	0	888	B/BF.BIN +0x15ce000 seq 2		flac/battle_03_2.flac	psf/battle_03_2.minipsf
+battle_04_0	Pandora's Battle	ok	383.085	10.0	2	0	4284	B/BF.BIN +0x1922000 seq 0		flac/Pandora's Battle (battle_04_0).flac	psf/Pandora's Battle (battle_04_0).minipsf
+battle_05_0		ok	163.301	10.0	2	0	3872	B/BF.BIN +0x1b84800 seq 0		flac/battle_05_0.flac	psf/battle_05_0.minipsf
+battle_05_1		ok	16.688	10.0	2	0	952	B/BF.BIN +0x1b84800 seq 1		flac/battle_05_1.flac	psf/battle_05_1.minipsf
+battle_05_2		ok	183.003	10.0	2	0	652	B/BF.BIN +0x1b84800 seq 2		flac/battle_05_2.flac	psf/battle_05_2.minipsf
+talk_00_0		ok	12.642	10.0	2	0	2846	B/PS.BIN +0x800 seq 0	talk_00_6	flac/talk_00_0.flac	psf/talk_00_0.minipsf
+talk_00_1		ok	12.642	10.0	2	0	3347	B/PS.BIN +0x800 seq 1		flac/talk_00_1.flac	psf/talk_00_1.minipsf
+talk_00_2		ok	13.043	10.0	2	0	2374	B/PS.BIN +0x800 seq 2		flac/talk_00_2.flac	psf/talk_00_2.minipsf
+talk_01_0		ok	12.642	10.0	2	0	2096	B/PS.BIN +0x28800 seq 0	talk_01_6	flac/talk_01_0.flac	psf/talk_01_0.minipsf
+talk_01_1		ok	12.909	10.0	2	0	2169	B/PS.BIN +0x28800 seq 1		flac/talk_01_1.flac	psf/talk_01_1.minipsf
+talk_01_2		ok	12.959	10.0	2	0	1769	B/PS.BIN +0x28800 seq 2		flac/talk_01_2.flac	psf/talk_01_2.minipsf
+talk_02_2		ok	12.191	10.0	2	0	2669	B/PS.BIN +0x3a800 seq 2		flac/talk_02_2.flac	psf/talk_02_2.minipsf
+talk_03_0		ok	13.211	10.0	2	0	1971	B/PS.BIN +0x4e000 seq 0		flac/talk_03_0.flac	psf/talk_03_0.minipsf
+talk_03_1		ok	13.010	10.0	2	0	2071	B/PS.BIN +0x4e000 seq 1		flac/talk_03_1.flac	psf/talk_03_1.minipsf
+talk_03_6		ok	12.341	10.0	2	0	927	B/PS.BIN +0x4e000 seq 6		flac/talk_03_6.flac	psf/talk_03_6.minipsf
+talk_04_0		ok	12.308	10.0	2	0	3256	B/PS.BIN +0x5f800 seq 0	talk_04_6	flac/talk_04_0.flac	psf/talk_04_0.minipsf
+talk_04_1		ok	12.341	10.0	2	0	2928	B/PS.BIN +0x5f800 seq 1		flac/talk_04_1.flac	psf/talk_04_1.minipsf
+talk_04_2		ok	12.759	10.0	2	0	3065	B/PS.BIN +0x5f800 seq 2		flac/talk_04_2.flac	psf/talk_04_2.minipsf
+talk_05_0		ok	12.559	10.0	2	0	2000	B/PS.BIN +0x74000 seq 0	talk_05_6	flac/talk_05_0.flac	psf/talk_05_0.minipsf
+talk_05_1		ok	12.308	10.0	2	0	2615	B/PS.BIN +0x74000 seq 1		flac/talk_05_1.flac	psf/talk_05_1.minipsf
+talk_05_2		ok	12.943	10.0	2	0	2072	B/PS.BIN +0x74000 seq 2		flac/talk_05_2.flac	psf/talk_05_2.minipsf
+talk_06_0		ok	12.241	10.0	2	0	1960	B/PS.BIN +0x85800 seq 0	talk_06_6	flac/talk_06_0.flac	psf/talk_06_0.minipsf
+talk_06_4		ok	12.241	10.0	2	0	1936	B/PS.BIN +0x85800 seq 4		flac/talk_06_4.flac	psf/talk_06_4.minipsf
+talk_07_0		ok	12.876	10.0	2	0	1751	B/PS.BIN +0x9a000 seq 0		flac/talk_07_0.flac	psf/talk_07_0.minipsf
+talk_07_1		ok	12.909	10.0	2	0	1368	B/PS.BIN +0x9a000 seq 1		flac/talk_07_1.flac	psf/talk_07_1.minipsf
+talk_07_2		ok	12.040	10.0	2	0	2884	B/PS.BIN +0x9a000 seq 2		flac/talk_07_2.flac	psf/talk_07_2.minipsf
+talk_07_6		ok	12.341	10.0	2	0	825	B/PS.BIN +0x9a000 seq 6		flac/talk_07_6.flac	psf/talk_07_6.minipsf
+talk_08_1		ok	12.090	10.0	2	0	4214	B/PS.BIN +0xac800 seq 1		flac/talk_08_1.flac	psf/talk_08_1.minipsf
+talk_08_2		ok	13.110	10.0	2	0	2444	B/PS.BIN +0xac800 seq 2		flac/talk_08_2.flac	psf/talk_08_2.minipsf
+talk_09_0		ok	39.791	10.0	2	0	5065	B/PS.BIN +0xbe000 seq 0	talk_09_3	flac/talk_09_0.flac	psf/talk_09_0.minipsf
+talk_09_1		ok	42.636	10.0	2	0	4917	B/PS.BIN +0xbe000 seq 1		flac/talk_09_1.flac	psf/talk_09_1.minipsf
+talk_09_2		ok	44.324	10.0	2	0	4327	B/PS.BIN +0xbe000 seq 2		flac/talk_09_2.flac	psf/talk_09_2.minipsf
+talk_10_0		ok	114.805	10.0	2	0	1722	B/PS.BIN +0xea000 seq 0	talk_10_1,talk_10_2,talk_10_3	flac/talk_10_0.flac	psf/talk_10_0.minipsf
+talk_11_0		ok	15.501	10.0	2	0	773	B/PS.BIN +0xfa000 seq 0	talk_11_2,talk_11_3	flac/talk_11_0.flac	psf/talk_11_0.minipsf
+talk_11_1		ok	19.831	10.0	2	0	1329	B/PS.BIN +0xfa000 seq 1		flac/talk_11_1.flac	psf/talk_11_1.minipsf
+talk_12_0		ok	97.338	10.0	2	0	2018	B/PS.BIN +0x10c000 seq 0	talk_12_1,talk_12_2,talk_12_3	flac/talk_12_0.flac	psf/talk_12_0.minipsf
+talk_13_0		ok	43.435	10.0	2	0	2327	B/PS.BIN +0x11d000 seq 0	talk_13_3	flac/talk_13_0.flac	psf/talk_13_0.minipsf
+talk_13_1		ok	43.434	10.0	2	0	2410	B/PS.BIN +0x11d000 seq 1		flac/talk_13_1.flac	psf/talk_13_1.minipsf
+talk_13_2		ok	53.094	10.0	2	0	1897	B/PS.BIN +0x11d000 seq 2		flac/talk_13_2.flac	psf/talk_13_2.minipsf
+talk_14_0		ok	79.870	10.0	2	0	2706	B/PS.BIN +0x134800 seq 0		flac/talk_14_0.flac	psf/talk_14_0.minipsf
+talk_14_1		ok	36.849	10.0	2	0	2511	B/PS.BIN +0x134800 seq 1		flac/talk_14_1.flac	psf/talk_14_1.minipsf
+talk_14_2		ok	34.341	10.0	2	0	3239	B/PS.BIN +0x134800 seq 2		flac/talk_14_2.flac	psf/talk_14_2.minipsf
+talk_14_3		ok	55.806	10.0	2	0	2335	B/PS.BIN +0x134800 seq 3		flac/talk_14_3.flac	psf/talk_14_3.minipsf
+talk_15_0		ok	19.063	10.0	2	0	1231	B/PS.BIN +0x145800 seq 0	talk_15_1,talk_15_2,talk_15_3	flac/talk_15_0.flac	psf/talk_15_0.minipsf
+talk_16_0		ok	81.993	10.0	2	0	1120	B/PS.BIN +0x151800 seq 0	talk_16_1,talk_16_2,talk_16_3	flac/talk_16_0.flac	psf/talk_16_0.minipsf
+talk_17_0		ok	64.343	10.0	2	0	1636	B/PS.BIN +0x15c000 seq 0	talk_17_1,talk_17_2,talk_17_3	flac/talk_17_0.flac	psf/talk_17_0.minipsf
+talk_18_0		ok	13.746	10.0	2	0	2391	B/PS.BIN +0x174800 seq 0	talk_18_1,talk_18_2,talk_18_3	flac/talk_18_0.flac	psf/talk_18_0.minipsf
+talk_19_0		ok	12.526	10.0	2	0	2591	B/PS.BIN +0x17d000 seq 0	talk_19_1,talk_19_2,talk_19_3	flac/talk_19_0.flac	psf/talk_19_0.minipsf
+talk_21_0		ok	15.985	10.0	2	0	1980	B/PS.BIN +0x18a000 seq 0	talk_21_1,talk_21_2,talk_21_3	flac/talk_21_0.flac	psf/talk_21_0.minipsf
+talk_22_0		ok	12.509	10.0	2	0	1687	B/PS.BIN +0x18f000 seq 0	talk_22_1,talk_22_2,talk_22_3	flac/talk_22_0.flac	psf/talk_22_0.minipsf
+ds_00_1		ok	18.810	10.0	2	0	1481	B/DS.BIN +0x800 seq 1		flac/ds_00_1.flac	psf/ds_00_1.minipsf
+ds_00_7		ok	34.876	10.0	2	0	6228	B/DS.BIN +0x800 seq 7		flac/ds_00_7.flac	psf/ds_00_7.minipsf
+ds_01_3		ok	19.863	10.0	2	0	3525	B/DS.BIN +0x15800 seq 3	ds_01_6	flac/ds_01_3.flac	psf/ds_01_3.minipsf
+ds_04_3		ok	19.796	10.0	2	0	5638	B/DS.BIN +0x4e000 seq 3		flac/ds_04_3.flac	psf/ds_04_3.minipsf
+ds_04_6		ok	20.599	10.0	2	0	5607	B/DS.BIN +0x4e000 seq 6		flac/ds_04_6.flac	psf/ds_04_6.minipsf
+ds_07_6		ok	20.231	10.0	2	0	1789	B/DS.BIN +0x7f800 seq 6		flac/ds_07_6.flac	psf/ds_07_6.minipsf
+ds_09_8		ok	30.895	10.0	2	0	3190	B/DS.BIN +0xb8000 seq 8		flac/ds_09_8.flac	psf/ds_09_8.minipsf
+ds_10_3		ok	17.256	10.0	2	0	2742	B/DS.BIN +0xcb000 seq 3		flac/ds_10_3.flac	psf/ds_10_3.minipsf
+ds_11_3		ok	16.554	10.0	2	0	2235	B/DS.BIN +0xdf800 seq 3		flac/ds_11_3.flac	psf/ds_11_3.minipsf
+ds_12_6		ok	16.436	10.0	2	0	1550	B/DS.BIN +0xef000 seq 6		flac/ds_12_6.flac	psf/ds_12_6.minipsf
+ds_12_7		ok	16.904	10.0	2	0	1474	B/DS.BIN +0xef000 seq 7		flac/ds_12_7.flac	psf/ds_12_7.minipsf
+ds_13_2		ok	16.153	10.0	2	0	4461	B/DS.BIN +0xfb800 seq 2		flac/ds_13_2.flac	psf/ds_13_2.minipsf
+ds_14_2		ok	19.246	10.0	2	0	5503	B/DS.BIN +0x10e800 seq 2		flac/ds_14_2.flac	psf/ds_14_2.minipsf
+ds_14_3		ok	17.474	10.0	2	0	4357	B/DS.BIN +0x10e800 seq 3		flac/ds_14_3.flac	psf/ds_14_3.minipsf
+ds_14_4		ok	19.246	10.0	2	0	5503	B/DS.BIN +0x10e800 seq 4		flac/ds_14_4.flac	psf/ds_14_4.minipsf
+ds_15_2		ok	19.245	10.0	2	0	3842	B/DS.BIN +0x123800 seq 2	ds_15_3	flac/ds_15_2.flac	psf/ds_15_2.minipsf
+ds_17_4		ok	16.386	10.0	2	0	4451	B/DS.BIN +0x147800 seq 4		flac/ds_17_4.flac	psf/ds_17_4.minipsf
+ds_19_4		ok	19.696	10.0	2	0	2099	B/DS.BIN +0x16e000 seq 4		flac/ds_19_4.flac	psf/ds_19_4.minipsf
+ds_20_8		ok	18.409	10.0	2	0	1247	B/DS.BIN +0x182800 seq 8		flac/ds_20_8.flac	psf/ds_20_8.minipsf
+ds_23_5		ok	18.175	10.0	2	0	2563	B/DS.BIN +0x1b4000 seq 5		flac/ds_23_5.flac	psf/ds_23_5.minipsf
+ds_26_0		ok	16.135	10.0	2	0	2139	B/DS.BIN +0x1e4000 seq 0		flac/ds_26_0.flac	psf/ds_26_0.minipsf
+ds_26_8		ok	16.135	10.0	2	0	4382	B/DS.BIN +0x1e4000 seq 8		flac/ds_26_8.flac	psf/ds_26_8.minipsf
+ds_27_3		ok	16.202	10.0	2	0	1435	B/DS.BIN +0x1f8000 seq 3		flac/ds_27_3.flac	psf/ds_27_3.minipsf
+ds_30_2		ok	16.553	10.0	2	0	4335	B/DS.BIN +0x231000 seq 2		flac/ds_30_2.flac	psf/ds_30_2.minipsf
+ds_31_3		ok	18.325	10.0	2	0	2155	B/DS.BIN +0x245000 seq 3		flac/ds_31_3.flac	psf/ds_31_3.minipsf
+ds_33_8		ok	16.202	10.0	2	0	1834	B/DS.BIN +0x26c000 seq 8		flac/ds_33_8.flac	psf/ds_33_8.minipsf
+ds_35_3		ok	18.158	10.0	2	0	4751	B/DS.BIN +0x290800 seq 3		flac/ds_35_3.flac	psf/ds_35_3.minipsf
+ds_35_4		ok	16.921	10.0	2	0	2475	B/DS.BIN +0x290800 seq 4		flac/ds_35_4.flac	psf/ds_35_4.minipsf
+ds_35_8		ok	16.537	10.0	2	0	2060	B/DS.BIN +0x290800 seq 8		flac/ds_35_8.flac	psf/ds_35_8.minipsf
+ds_36_3		ok	20.030	10.0	2	0	1396	B/DS.BIN +0x2a1800 seq 3		flac/ds_36_3.flac	psf/ds_36_3.minipsf
+ds_36_5		ok	20.666	10.0	2	0	5680	B/DS.BIN +0x2a1800 seq 5		flac/ds_36_5.flac	psf/ds_36_5.minipsf
+ds_41_0		ok	16.286	10.0	2	0	2353	B/DS.BIN +0x301000 seq 0	ds_41_7,ds_41_8,ds_41_9	flac/ds_41_0.flac	psf/ds_41_0.minipsf
+ds_41_2		ok	23.658	10.0	2	0	1925	B/DS.BIN +0x301000 seq 2		flac/ds_41_2.flac	psf/ds_41_2.minipsf
+ds_41_3		ok	16.419	10.0	2	0	1772	B/DS.BIN +0x301000 seq 3		flac/ds_41_3.flac	psf/ds_41_3.minipsf
+ds_42_2		ok	22.304	10.0	2	0	3590	B/DS.BIN +0x314000 seq 2		flac/ds_42_2.flac	psf/ds_42_2.minipsf
+ds_44_1		ok	19.060	10.0	2	0	3870	B/DS.BIN +0x33a800 seq 1		flac/ds_44_1.flac	psf/ds_44_1.minipsf
+ds_51_1		ok	18.241	10.0	2	0	1620	B/DS.BIN +0x3c3800 seq 1	ds_51_5	flac/ds_51_1.flac	psf/ds_51_1.minipsf
+ds_51_2		ok	19.378	10.0	2	0	2178	B/DS.BIN +0x3c3800 seq 2		flac/ds_51_2.flac	psf/ds_51_2.minipsf
+ds_51_3		ok	18.709	10.0	2	0	1342	B/DS.BIN +0x3c3800 seq 3		flac/ds_51_3.flac	psf/ds_51_3.minipsf
+ds_51_4		ok	18.709	10.0	2	0	1479	B/DS.BIN +0x3c3800 seq 4		flac/ds_51_4.flac	psf/ds_51_4.minipsf
+ds_55_2		ok	16.537	10.0	2	0	4051	B/DS.BIN +0x410800 seq 2		flac/ds_55_2.flac	psf/ds_55_2.minipsf
+ds_57_3		ok	21.217	10.0	2	0	4601	B/DS.BIN +0x435800 seq 3		flac/ds_57_3.flac	psf/ds_57_3.minipsf
+ds_61_2		ok	17.205	10.0	2	0	3925	B/DS.BIN +0x483800 seq 2		flac/ds_61_2.flac	psf/ds_61_2.minipsf
+ds_63_1		ok	16.169	10.0	2	0	3607	B/DS.BIN +0x4a7000 seq 1		flac/ds_63_1.flac	psf/ds_63_1.minipsf
+ds_65_1		ok	17.473	10.0	2	0	1425	B/DS.BIN +0x4ca800 seq 1		flac/ds_65_1.flac	psf/ds_65_1.minipsf
+ds_65_2		ok	17.473	10.0	2	0	1069	B/DS.BIN +0x4ca800 seq 2		flac/ds_65_2.flac	psf/ds_65_2.minipsf
+ds_65_3		ok	21.570	10.0	2	0	2266	B/DS.BIN +0x4ca800 seq 3		flac/ds_65_3.flac	psf/ds_65_3.minipsf
+ds_66_1		ok	17.473	10.0	2	0	1425	B/DS.BIN +0x4df800 seq 1		flac/ds_66_1.flac	psf/ds_66_1.minipsf
+ds_66_2		ok	17.473	10.0	2	0	1157	B/DS.BIN +0x4df800 seq 2		flac/ds_66_2.flac	psf/ds_66_2.minipsf
+ds_66_3		ok	17.339	10.0	2	0	4195	B/DS.BIN +0x4df800 seq 3		flac/ds_66_3.flac	psf/ds_66_3.minipsf
+ds_67_4		ok	18.008	10.0	2	0	2938	B/DS.BIN +0x4f4000 seq 4		flac/ds_67_4.flac	psf/ds_67_4.minipsf
+ds_68_4		ok	16.587	10.0	2	0	3514	B/DS.BIN +0x506800 seq 4		flac/ds_68_4.flac	psf/ds_68_4.minipsf
+ds_71_4		ok	24.309	10.0	2	0	2758	B/DS.BIN +0x53f800 seq 4	ds_71_6	flac/ds_71_4.flac	psf/ds_71_4.minipsf
+ds_74_4		ok	27.521	10.0	2	0	4002	B/DS.BIN +0x578800 seq 4		flac/ds_74_4.flac	psf/ds_74_4.minipsf
+ds_78_4		ok	24.143	10.0	2	0	5182	B/DS.BIN +0x5c3800 seq 4	ds_78_6	flac/ds_78_4.flac	psf/ds_78_4.minipsf
+ds_83_3		ok	21.619	10.0	2	0	3318	B/DS.BIN +0x626800 seq 3		flac/ds_83_3.flac	psf/ds_83_3.minipsf
+ds_83_6		ok	21.619	10.0	2	0	3318	B/DS.BIN +0x626800 seq 6		flac/ds_83_6.flac	psf/ds_83_6.minipsf
+ds_84_0		ok	21.721	10.0	2	0	4013	B/DS.BIN +0x63b800 seq 0	ds_84_6,ds_84_7,ds_84_8,ds_84_9	flac/ds_84_0.flac	psf/ds_84_0.minipsf
+ds_85_2		ok	21.769	10.0	2	0	4136	B/DS.BIN +0x64d000 seq 2		flac/ds_85_2.flac	psf/ds_85_2.minipsf
+ds_85_3		ok	16.971	10.0	2	0	4443	B/DS.BIN +0x64d000 seq 3		flac/ds_85_3.flac	psf/ds_85_3.minipsf
+ds_85_5		ok	16.971	10.0	2	0	4380	B/DS.BIN +0x64d000 seq 5		flac/ds_85_5.flac	psf/ds_85_5.minipsf
+ds_87_3		ok	18.309	10.0	2	0	4274	B/DS.BIN +0x66c000 seq 3		flac/ds_87_3.flac	psf/ds_87_3.minipsf
+ds_88_4		ok	19.495	10.0	2	0	3828	B/DS.BIN +0x67d800 seq 4		flac/ds_88_4.flac	psf/ds_88_4.minipsf
+ds_88_6		ok	19.495	10.0	2	0	2042	B/DS.BIN +0x67d800 seq 6		flac/ds_88_6.flac	psf/ds_88_6.minipsf
+ds_92_0		ok	21.721	10.0	2	0	4238	B/DS.BIN +0x6cc800 seq 0	ds_92_6,ds_92_7,ds_92_8,ds_92_9	flac/ds_92_0.flac	psf/ds_92_0.minipsf
+ds_93_0		ok	16.286	10.0	2	0	2239	B/DS.BIN +0x6de000 seq 0	ds_93_8,ds_93_9	flac/ds_93_0.flac	psf/ds_93_0.minipsf
+ds_93_3		ok	23.657	10.0	2	0	1976	B/DS.BIN +0x6de000 seq 3		flac/ds_93_3.flac	psf/ds_93_3.minipsf
+ds_93_4		ok	16.152	10.0	2	0	1901	B/DS.BIN +0x6de000 seq 4		flac/ds_93_4.flac	psf/ds_93_4.minipsf
+ds_102_3		ok	17.607	10.0	2	0	998	B/DS.BIN +0x78c000 seq 3		flac/ds_102_3.flac	psf/ds_102_3.minipsf
+ds_102_5		ok	17.607	10.0	2	0	2272	B/DS.BIN +0x78c000 seq 5		flac/ds_102_5.flac	psf/ds_102_5.minipsf
+ds_104_3		ok	16.955	10.0	2	0	2366	B/DS.BIN +0x7b3800 seq 3		flac/ds_104_3.flac	psf/ds_104_3.minipsf
+ds_109_3		ok	16.621	10.0	2	0	1614	B/DS.BIN +0x817000 seq 3		flac/ds_109_3.flac	psf/ds_109_3.minipsf
+ds_109_4		ok	17.741	10.0	2	0	1073	B/DS.BIN +0x817000 seq 4		flac/ds_109_4.flac	psf/ds_109_4.minipsf
+ds_109_6		ok	24.962	10.0	2	0	2636	B/DS.BIN +0x817000 seq 6		flac/ds_109_6.flac	psf/ds_109_6.minipsf
+ds_112_4		ok	16.085	10.0	2	0	2065	B/DS.BIN +0x84f800 seq 4		flac/ds_112_4.flac	psf/ds_112_4.minipsf
+ds_120_3		ok	20.147	10.0	2	0	1364	B/DS.BIN +0x8e4800 seq 3		flac/ds_120_3.flac	psf/ds_120_3.minipsf
+ds_120_4		ok	16.236	10.0	2	0	1129	B/DS.BIN +0x8e4800 seq 4		flac/ds_120_4.flac	psf/ds_120_4.minipsf
+ds_120_6		ok	19.211	10.0	2	0	1660	B/DS.BIN +0x8e4800 seq 6		flac/ds_120_6.flac	psf/ds_120_6.minipsf
+ds_121_2		ok	20.130	10.0	2	0	2435	B/DS.BIN +0x8f5800 seq 2		flac/ds_121_2.flac	psf/ds_121_2.minipsf
+ds_121_3		ok	18.727	10.0	2	0	3372	B/DS.BIN +0x8f5800 seq 3		flac/ds_121_3.flac	psf/ds_121_3.minipsf
+ds_121_4		ok	20.147	10.0	2	0	1226	B/DS.BIN +0x8f5800 seq 4		flac/ds_121_4.flac	psf/ds_121_4.minipsf
+ds_121_5		ok	16.236	10.0	2	0	1197	B/DS.BIN +0x8f5800 seq 5		flac/ds_121_5.flac	psf/ds_121_5.minipsf
+ds_121_7		ok	19.930	10.0	2	0	1353	B/DS.BIN +0x8f5800 seq 7		flac/ds_121_7.flac	psf/ds_121_7.minipsf
+ds_123_4		ok	16.486	10.0	2	0	2153	B/DS.BIN +0x91a000 seq 4		flac/ds_123_4.flac	psf/ds_123_4.minipsf
+ds_125_2		ok	16.303	10.0	2	0	2573	B/DS.BIN +0x942000 seq 2		flac/ds_125_2.flac	psf/ds_125_2.minipsf
+ds_126_2		ok	18.894	10.0	2	0	2165	B/DS.BIN +0x956800 seq 2		flac/ds_126_2.flac	psf/ds_126_2.minipsf
+ds_134_1		ok	17.724	10.0	2	0	2686	B/DS.BIN +0x9e9000 seq 1		flac/ds_134_1.flac	psf/ds_134_1.minipsf
+ds_134_2		ok	17.724	10.0	2	0	2567	B/DS.BIN +0x9e9000 seq 2		flac/ds_134_2.flac	psf/ds_134_2.minipsf
+ds_134_3		ok	17.757	10.0	2	0	3547	B/DS.BIN +0x9e9000 seq 3		flac/ds_134_3.flac	psf/ds_134_3.minipsf
+ds_137_1		ok	18.241	10.0	2	0	2933	B/DS.BIN +0xa23000 seq 1		flac/ds_137_1.flac	psf/ds_137_1.minipsf
+ds_137_2		ok	17.724	10.0	2	0	2215	B/DS.BIN +0xa23000 seq 2		flac/ds_137_2.flac	psf/ds_137_2.minipsf
+ds_137_5		ok	16.520	10.0	2	0	2162	B/DS.BIN +0xa23000 seq 5		flac/ds_137_5.flac	psf/ds_137_5.minipsf
+ds_138_3		ok	24.744	10.0	2	0	2898	B/DS.BIN +0xa37800 seq 3		flac/ds_138_3.flac	psf/ds_138_3.minipsf
+ds_140_4		ok	17.373	10.0	2	0	818	B/DS.BIN +0xa5f800 seq 4		flac/ds_140_4.flac	psf/ds_140_4.minipsf
+ds_151_0		ok	22.070	10.0	2	0	1665	B/DS.BIN +0xb2b000 seq 0	ds_151_6,ds_151_7,ds_151_8,ds_151_9	flac/ds_151_0.flac	psf/ds_151_0.minipsf
+ds_151_3		ok	16.637	10.0	2	0	2044	B/DS.BIN +0xb2b000 seq 3		flac/ds_151_3.flac	psf/ds_151_3.minipsf
+ds_151_5		ok	16.336	10.0	2	0	1233	B/DS.BIN +0xb2b000 seq 5		flac/ds_151_5.flac	psf/ds_151_5.minipsf
+ds_159_6		ok	16.303	10.0	2	0	4345	B/DS.BIN +0xc88800 seq 6		flac/ds_159_6.flac	psf/ds_159_6.minipsf
+ds_160_5		ok	16.303	10.0	2	0	4569	B/DS.BIN +0xc9c800 seq 5		flac/ds_160_5.flac	psf/ds_160_5.minipsf
+ds_163_4		ok	17.440	10.0	2	0	6351	B/DS.BIN +0xcd7800 seq 4		flac/ds_163_4.flac	psf/ds_163_4.minipsf
+ds_165_1		ok	19.144	10.0	2	0	3061	B/DS.BIN +0xd14800 seq 1		flac/ds_165_1.flac	psf/ds_165_1.minipsf
+ds_165_3		ok	17.857	10.0	2	0	1981	B/DS.BIN +0xd14800 seq 3		flac/ds_165_3.flac	psf/ds_165_3.minipsf
+ds_166_1		ok	19.829	10.0	2	0	2632	B/DS.BIN +0xd25000 seq 1		flac/ds_166_1.flac	psf/ds_166_1.minipsf
+ds_166_2		ok	17.974	10.0	2	0	3543	B/DS.BIN +0xd25000 seq 2		flac/ds_166_2.flac	psf/ds_166_2.minipsf
+ds_168_0		ok	21.885	10.0	2	0	2744	B/DS.BIN +0xd4b800 seq 0	ds_168_2,ds_168_3,ds_168_4,ds_168_5,ds_168_6,ds_168_7,ds_168_8,ds_168_9	flac/ds_168_0.flac	psf/ds_168_0.minipsf
+ds_176_0		ok	18.860	10.0	2	0	4433	B/DS.BIN +0xe18000 seq 0	ds_176_1,ds_176_2,ds_176_3,ds_176_4,ds_176_5,ds_176_6,ds_176_7,ds_176_8,ds_176_9	flac/ds_176_0.flac	psf/ds_176_0.minipsf
+ds_177_2		ok	16.236	10.0	2	0	3843	B/DS.BIN +0xe2d000 seq 2		flac/ds_177_2.flac	psf/ds_177_2.minipsf
+ds_177_3		ok	39.069	10.0	2	0	2923	B/DS.BIN +0xe2d000 seq 3		flac/ds_177_3.flac	psf/ds_177_3.minipsf
+ms_38_0		ok	17.004	10.0	2	0	4208	B/MS.BIN +0x142000 seq 0		flac/ms_38_0.flac	psf/ms_38_0.minipsf
+ms_41_0		ok	17.506	10.0	2	0	2584	B/MS.BIN +0x153000 seq 0		flac/ms_41_0.flac	psf/ms_41_0.minipsf
+ms_50_0		ok	20.264	10.0	2	0	3257	B/MS.BIN +0x19f000 seq 0		flac/ms_50_0.flac	psf/ms_50_0.minipsf
+ms_53_0		ok	26.014	10.0	2	0	4018	B/MS.BIN +0x1bd800 seq 0		flac/ms_53_0.flac	psf/ms_53_0.minipsf
+ms_55_0		ok	18.760	10.0	2	0	5934	B/MS.BIN +0x1cb800 seq 0		flac/ms_55_0.flac	psf/ms_55_0.minipsf
+ms_57_0		ok	17.255	10.0	2	0	2848	B/MS.BIN +0x1d6800 seq 0		flac/ms_57_0.flac	psf/ms_57_0.minipsf
+ms_61_0		ok	16.252	10.0	2	0	4326	B/MS.BIN +0x1f5800 seq 0		flac/ms_61_0.flac	psf/ms_61_0.minipsf
+ms_68_0		ok	18.007	10.0	2	0	3994	B/MS.BIN +0x242000 seq 0		flac/ms_68_0.flac	psf/ms_68_0.minipsf
+ms_69_0		ok	18.007	10.0	2	0	4074	B/MS.BIN +0x24c800 seq 0		flac/ms_69_0.flac	psf/ms_69_0.minipsf
+ms_70_0		ok	19.010	10.0	2	0	3866	B/MS.BIN +0x256800 seq 0		flac/ms_70_0.flac	psf/ms_70_0.minipsf
+ms_71_0		ok	18.007	10.0	2	0	4138	B/MS.BIN +0x261000 seq 0		flac/ms_71_0.flac	psf/ms_71_0.minipsf
+ms_72_0		ok	19.010	10.0	2	0	3878	B/MS.BIN +0x26b800 seq 0		flac/ms_72_0.flac	psf/ms_72_0.minipsf
+ms_73_0		ok	23.022	10.0	2	0	4897	B/MS.BIN +0x275800 seq 0		flac/ms_73_0.flac	psf/ms_73_0.minipsf
+ms_76_0		ok	21.518	10.0	2	0	4762	B/MS.BIN +0x293800 seq 0		flac/ms_76_0.flac	psf/ms_76_0.minipsf
+ms_77_0		ok	16.503	10.0	2	0	4773	B/MS.BIN +0x29e000 seq 0		flac/ms_77_0.flac	psf/ms_77_0.minipsf
+ms_78_0		ok	16.638	10.0	2	0	6271	B/MS.BIN +0x2a8800 seq 0		flac/ms_78_0.flac	psf/ms_78_0.minipsf
+ms_84_0		ok	21.016	10.0	2	0	4851	B/MS.BIN +0x2f9000 seq 0		flac/ms_84_0.flac	psf/ms_84_0.minipsf
+ms_99_0		ok	30.042	10.0	2	0	3965	B/MS.BIN +0x39e800 seq 0		flac/ms_99_0.flac	psf/ms_99_0.minipsf
+ms_100_0		ok	18.007	10.0	2	0	2477	B/MS.BIN +0x3c7800 seq 0		flac/ms_100_0.flac	psf/ms_100_0.minipsf
+ms_116_0		ok	17.004	10.0	2	0	2786	B/MS.BIN +0x446800 seq 0		flac/ms_116_0.flac	psf/ms_116_0.minipsf
+ms_119_0		ok	17.005	10.0	2	0	3798	B/MS.BIN +0x45f800 seq 0		flac/ms_119_0.flac	psf/ms_119_0.minipsf
+ms_120_0		ok	17.005	10.0	2	0	5245	B/MS.BIN +0x469800 seq 0		flac/ms_120_0.flac	psf/ms_120_0.minipsf
+ms_121_0		ok	17.005	10.0	2	0	6184	B/MS.BIN +0x473000 seq 0		flac/ms_121_0.flac	psf/ms_121_0.minipsf
+ms_141_0		ok	20.765	10.0	2	0	2571	B/MS.BIN +0x52d800 seq 0		flac/ms_141_0.flac	psf/ms_141_0.minipsf
+ms_196_0		ok	19.145	10.0	2	0	3381	B/MS.BIN +0x69d000 seq 0		flac/ms_196_0.flac	psf/ms_196_0.minipsf
+ms_210_0		ok	16.102	10.0	2	0	3880	B/MS.BIN +0x774800 seq 0		flac/ms_210_0.flac	psf/ms_210_0.minipsf

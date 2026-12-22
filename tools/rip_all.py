@@ -22,7 +22,7 @@ Options:
 
 The Persona 2 BGM sets (is/, ep/, is-demo/, sumaru-tv/ flac, psf, samples)
 need per-game analysis files and are not regenerated here; see README.md for
-those tools. Needs: gcc (+zlib), ffmpeg, python3 with numpy.
+those tools. Needs: gcc (+zlib), ffmpeg, metaflac, python3 with numpy.
 """
 from __future__ import annotations
 
@@ -46,7 +46,7 @@ def run(cmd: list[str]) -> None:
 
 
 def check_tools() -> None:
-    missing = [t for t in ("ffmpeg",) if not shutil.which(t)]
+    missing = [t for t in ("ffmpeg", "metaflac") if not shutil.which(t)]
     try:
         import numpy  # noqa: F401
     except ImportError:

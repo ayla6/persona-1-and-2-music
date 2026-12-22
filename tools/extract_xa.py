@@ -28,6 +28,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 from disc import Image  # noqa: E402
+from tag_files import tag_output  # noqa: E402
 from xa_decode import decode_sector_data  # noqa: E402
 
 # game -> (file index, [(name, channel, start, end)]); end None = to channel end
@@ -134,6 +135,7 @@ def main() -> None:
         (xa_dir / f"{name}.xa").write_bytes(raw)
         write_flac(pcm, rate, flac_dir / f"{name}.flac")
         print(f"{name}: {len(raw)} raw bytes, {len(pcm) / rate:.1f}s @ {rate} Hz", flush=True)
+    tag_output(flac_dir)
 
 
 if __name__ == "__main__":

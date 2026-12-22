@@ -75,6 +75,9 @@ per disc.
     keeping IS > EP > IS Demo > Sumaru TV; non-canonical copies become
     same-stem `.txt` pointers, intra-disc aliases merge into one
     multi-name file, demo-only sequences get a `(beta variant)` marker
+  - `tag_files.py` — metadata of every FLAC and PSF (title, composer from
+    `p1/credits.tsv`, album, year, track, source on the disc). Every ripper runs
+    it when it finishes. PSF times are seconds with one decimal
   - `p1_rip.py` + `p1_drv.cfg` — Persona 1 song finder, renderer and PSF
     builder (libsnd mode of `psxdrv`; see `p1/FORMAT.md`);
     `identify_p1.py` (OST titles), `verify_p1_psf.py` (plays every PSF)

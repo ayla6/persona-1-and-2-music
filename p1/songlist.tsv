@@ -57,10 +57,10 @@ adv_bgm_55		ok	73.838	10.0	2	0	2709	ADV/BGM.BIN #55		flac/adv_bgm_55.flac	psf/ad
 adv_bgm_56		ok	99.063	10.0	2	0	3606	ADV/BGM.BIN #56		flac/adv_bgm_56.flac	psf/adv_bgm_56.minipsf
 adv_bgm_57	Generic BGM-B	ok	182.886	10.0	2	0	5833	ADV/BGM.BIN #57		flac/Generic BGM-B (adv_bgm_57).flac	psf/Generic BGM-B (adv_bgm_57).minipsf
 adv_bgm_58	Velvet Room	ok	256.718	10.0	2	0	1728	ADV/BGM.BIN #58		flac/Velvet Room (adv_bgm_58).flac	psf/Velvet Room (adv_bgm_58).minipsf
-adv_bgm_59		ok	79.875	10.0	2	0	715	ADV/BGM.BIN #59		flac/adv_bgm_59.flac	psf/adv_bgm_59.minipsf
+adv_bgm_59	Conversation~Generic 1 (Wrong Instruments 1)	ok	79.875	10.0	2	0	715	ADV/BGM.BIN #59		flac/Conversation~Generic 1 (Wrong Instruments 1) (adv_bgm_59).flac	psf/Conversation~Generic 1 (Wrong Instruments 1) (adv_bgm_59).minipsf
 adv_bgm_60	Battle~Awakening	ok	160.456	10.0	2	0	2599	ADV/BGM.BIN #60		flac/Battle~Awakening (adv_bgm_60).flac	psf/Battle~Awakening (adv_bgm_60).minipsf
 adv_bgm_61		ok	15.034	10.0	2	0	1121	ADV/BGM.BIN #61		flac/adv_bgm_61.flac	psf/adv_bgm_61.minipsf
-adv_bgm_63		ok	79.875	10.0	2	0	2005	ADV/BGM.BIN #63		flac/adv_bgm_63.flac	psf/adv_bgm_63.minipsf
+adv_bgm_63	Conversation~Generic 1 (Wrong Instruments 2)	ok	79.875	10.0	2	0	2005	ADV/BGM.BIN #63		flac/Conversation~Generic 1 (Wrong Instruments 2) (adv_bgm_63).flac	psf/Conversation~Generic 1 (Wrong Instruments 2) (adv_bgm_63).minipsf
 dng_d00	Dungeon~School (After School)	ok	171.707	10.0	2	0	1692	D00/D00S.BIN + D00/D00A.VB		flac/Dungeon~School (After School) (dng_d00).flac	psf/Dungeon~School (After School) (dng_d00).minipsf
 dng_d01	Dungeon~City 1 Shopping District (East Exit)	ok	237.060	10.0	2	0	1543	D00/D01S.BIN + D00/D01A.VB		flac/Dungeon~City 1 Shopping District (East Exit) (dng_d01).flac	psf/Dungeon~City 1 Shopping District (East Exit) (dng_d01).minipsf
 dng_d02	Battle~Hospital (Before the Disaster)	ok	247.743	10.0	2	0	1521	D00/D02S.BIN + D00/D02A.VB		flac/Battle~Hospital (Before the Disaster) (dng_d02).flac	psf/Battle~Hospital (Before the Disaster) (dng_d02).minipsf
@@ -224,10 +224,10 @@ map04_1888	City 2	ok	144.140	10.0	2	0	2131	map04 SEQ@0x1888		flac/City 2 (map04_
 map04_3ef4		ok	60.165	10.0	2	0	1823	map04 SEQ@0x3ef4		flac/map04_3ef4.flac	psf/map04_3ef4.minipsf
 map04_49dc		silent	61.584	10.0	2	0	0	map04 SEQ@0x49dc			
 casino_b_1eadc		silent	146.079	10.0	2	0	0	casino_b SEQ@0x1eadc			
-casino_c_14e30		ok	146.080	10.0	2	0	1524	casino_c SEQ@0x14e30		flac/casino_c_14e30.flac	psf/casino_c_14e30.minipsf
+casino_c_14e30	Casino (Wrong Instruments 1)	ok	146.080	10.0	2	0	1524	casino_c SEQ@0x14e30		flac/Casino (Wrong Instruments 1) (casino_c_14e30).flac	psf/Casino (Wrong Instruments 1) (casino_c_14e30).minipsf
 casino_d_20f88		silent	146.079	10.0	2	0	0	casino_d SEQ@0x20f88			
 casino_p_200fc		silent	146.079	10.0	2	0	0	casino_p SEQ@0x200fc			
-casino_s_c0ec		ok	146.080	10.0	2	0	706	casino_s SEQ@0xc0ec		flac/casino_s_c0ec.flac	psf/casino_s_c0ec.minipsf
+casino_s_c0ec	Casino (Wrong Instruments 2)	ok	146.080	10.0	2	0	706	casino_s SEQ@0xc0ec		flac/Casino (Wrong Instruments 2) (casino_s_c0ec).flac	psf/Casino (Wrong Instruments 2) (casino_s_c0ec).minipsf
 name_entry_32fb0	Name Entry	ok	99.314	10.0	2	0	840	name_entry SEQ@0x32fb0		flac/Name Entry (name_entry_32fb0).flac	psf/Name Entry (name_entry_32fb0).minipsf
 tyn_2c		ok	89.986	10.0	2	0	1662	tyn SEQ@0x2c		flac/tyn_2c.flac	psf/tyn_2c.minipsf
 tup_c		ok	102.770	10.0	2	0	1295	tup SEQ@0xc		flac/tup_c.flac	psf/tup_c.minipsf

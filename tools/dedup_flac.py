@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from parse_container import parse  # noqa: E402
+from tag_files import tag_output  # noqa: E402
 
 PRIORITY = ["is", "ep", "is-demo", "sumaru-tv"]
 
@@ -158,6 +159,9 @@ def main() -> None:
                 w.writeheader()
                 w.writerows(rows)
     print(f"distinct={len(groups)} merged_groups={merged} noncanonical={pointers}")
+    if not dry:
+        for game in PRIORITY:
+            tag_output(root / game)
 
 
 if __name__ == "__main__":

@@ -40,6 +40,7 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 import asm_stub  # noqa: E402,F401
 import disc  # noqa: E402
+import tag_files  # noqa: E402
 
 PSXDRV = HERE / "psxdrv"
 CFG = HERE / "p1_drv.cfg"
@@ -436,7 +437,7 @@ def load_songs(im: disc.Image) -> tuple[bytes, list[Song]]:
 def psf(exe: bytes, tags: bytes = b"") -> bytes:
     comp = zlib.compress(exe, 9)
     return (b"PSF\x01" + struct.pack("<III", 0, len(comp), zlib.crc32(comp) & 0xFFFFFFFF)
-            + comp + (b"[TAG]" + tags if tags else b""))
+            + comp + tags)
 
 
 def mkexe(addr: int, data: bytes, pc: int = 0, gp: int = 0, sp: int = 0) -> bytes:
@@ -508,10 +509,6 @@ def build_stub() -> bytes:
     return asm_stub.assemble(stub_asm(read_cfg(CFG)), STUB_ADDR)
 
 
-def tag_bytes(tags: dict[str, str]) -> bytes:
-    return "".join(f"{k}={v}\n" for k, v in tags.items()).encode("utf-8")
-
-
 def lib_psf(exe: bytes) -> bytes:
     """psflib: game text + player stub at STUB_ADDR; pc0 = stub."""
     taddr, tsize = struct.unpack_from("<2I", exe, 0x18)
@@ -520,7 +517,7 @@ def lib_psf(exe: bytes) -> bytes:
     stub = build_stub()
     body += stub
     return psf(mkexe(taddr, bytes(body), pc=STUB_ADDR, gp=GAME_GP, sp=0x801FFF00),
-               tag_bytes({"game": GAME_TITLE, "psfby": "persona-2-music rip"}))
+               tag_files.psf_tag_block({"game": GAME_TITLE, "psfby": tag_files.PSF_BY}))
 
 
 def mini_psf(s: Song, tags: dict[str, str] | None = None) -> bytes:
@@ -533,7 +530,7 @@ def mini_psf(s: Song, tags: dict[str, str] | None = None) -> bytes:
     buf[SEQ_ADDR - PARAM_ADDR:SEQ_ADDR - PARAM_ADDR + len(s.seq)] = s.seq
     buf[BODY_ADDR - PARAM_ADDR:] = s.vab_body
     t = {"_lib": LIB_NAME, "game": GAME_TITLE, **(tags or {})}
-    return psf(mkexe(PARAM_ADDR, bytes(buf), pc=PARAM_ADDR, gp=GAME_GP), tag_bytes(t))
+    return psf(mkexe(PARAM_ADDR, bytes(buf), pc=PARAM_ADDR, gp=GAME_GP), tag_files.psf_tag_block(t))
 
 
 # ------------------------------------------------------------- render ----
@@ -623,8 +620,8 @@ def render(s: Song, out: Path, tmp: Path, lib: Path, redo: bool, extra: list[str
         rec["status"] = "ok"
     # playable PSF: length = rendered length without the fade
     total, fade = float(rec["length_s"]), float(rec.get("fade_s") or 0)
-    tags = {"title": names.get(s.name, s.name), "length": str(round((total - fade) * 1000)),
-            "fade": str(round(fade * 1000)), "psfby": "persona-2-music rip"}
+    tags = {"title": names.get(s.name, s.name), "length": tag_files.psf_seconds((total - fade) * 1000),
+            "fade": tag_files.psf_seconds(fade * 1000), "psfby": tag_files.PSF_BY}
     (out / "psf" / f"{st}.minipsf").write_bytes(mini_psf(s, tags))
     for old in list((out / "psf").glob(f"*({s.name}).minipsf")) + [out / "psf" / f"{s.name}.minipsf"]:
         if old.name != f"{st}.minipsf" and old.exists():
@@ -681,6 +678,7 @@ def main() -> None:
             f.write("\t".join(cols) + "\n")
             for r in recs:
                 f.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
+    tag_files.tag_game("p1", out)
 
 
 if __name__ == "__main__":

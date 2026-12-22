@@ -28,6 +28,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
+from tag_files import tag_output  # noqa: E402
 from disc import Image  # noqa: E402
 from xa_decode import decode_sector_data  # noqa: E402
 
@@ -120,6 +121,7 @@ def main() -> None:
     if not args.names:
         tsv_path = out.parent / "movies.tsv" if out.name == "flac" else out / "movies.tsv"
         tsv_path.write_text("\n".join(rows) + "\n", encoding="utf-8")
+    tag_output(out)
 
 
 if __name__ == "__main__":

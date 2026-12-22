@@ -29,6 +29,7 @@ from disc import Image  # noqa: E402
 from inventory import positions  # noqa: E402
 from parse_container import parse  # noqa: E402
 from parse_seq import parse_seq  # noqa: E402
+from tag_files import PSF_BY, psf_seconds, psf_tag_block, tag_output  # noqa: E402
 
 STUB_ADDR = 0x801BC000
 PARAMS_OFF = 0x200
@@ -38,9 +39,8 @@ CONTAINER_OFF = 0x1000
 def psf_file(exe_bytes: bytes, tags: dict[str, str]) -> bytes:
     comp = zlib.compress(exe_bytes)
     crc = zlib.crc32(comp) & 0xFFFFFFFF
-    tag_data = b"".join(f"{k}={v}\0".encode() for k, v in tags.items())
     header = b"PSF\x01" + struct.pack("<3I", 0, len(comp), crc)
-    return header + comp + b"[TAG]" + tag_data
+    return header + comp + psf_tag_block(tags)
 
 
 def psx_exe(pc0: int, gp: int, t_addr: int, body: bytes) -> bytes:
@@ -98,7 +98,7 @@ def main() -> None:
     lib_body[0 : len(game_body)] = game_body
     lib_body[stub_file_off : stub_file_off + len(stub)] = stub
     lib_exe = psx_exe(STUB_ADDR, args.gp, t_addr, bytes(lib_body))
-    lib_tags = {"game": args.game_title, "psfby": "persona-2-music rip"}
+    lib_tags = {"game": args.game_title, "psfby": PSF_BY}
     (outdir / args.lib_name).write_bytes(psf_file(lib_exe, lib_tags))
     print(f"wrote {args.lib_name} (lib exe {len(lib_exe):#x} bytes)")
 
@@ -154,9 +154,9 @@ def main() -> None:
             "_lib": args.lib_name,
             "game": args.game_title,
             "title": disp if disp else f"[{sid:#06x}] {c.name}",
-            "length": str(lengths[sid][0] if sid in lengths else round(dur_s * args.loops * 1000)),
-            "fade": str(lengths[sid][1] if sid in lengths else args.fade_ms),
-            "psfby": "persona-2-music rip",
+            "length": psf_seconds(lengths[sid][0] if sid in lengths else dur_s * args.loops * 1000),
+            "fade": psf_seconds(lengths[sid][1] if sid in lengths else args.fade_ms),
+            "psfby": PSF_BY,
         }
         if disp:
             safe = " ".join(disp.replace("/", "-").split())
@@ -168,6 +168,7 @@ def main() -> None:
         if only is not None:
             print(f"  {fname} dur={dur_s:.1f}s container={len(body)}")
     print(f"built {count} minipsf into {outdir}")
+    tag_output(outdir)
 
 
 if __name__ == "__main__":

@@ -17,6 +17,9 @@ import csv
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent))
+from tag_files import tag_output  # noqa: E402
+
 GAMES = {
     "is": "is_bgm.tsv",
     "ep": "ep_bgm.tsv",
@@ -118,6 +121,7 @@ def main() -> None:
             (gdir / "names.tsv").write_text(
                 "".join(f"0x{sid:04x}\t{ost}\n" for sid, ost in sorted(names.items())),
                 encoding="utf-8")
+            tag_output(gdir)
 
 
 

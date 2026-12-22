@@ -23,6 +23,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE))
+from tag_files import tag_output  # noqa: E402
+
 PSXDRV = HERE / "psxdrv"
 
 
@@ -140,6 +143,7 @@ def main() -> None:
                 capped.append(sid_hex)
             print(f"[{done}/{len(todo)}] {sid_hex} {msg}", flush=True)
     print(f"done failures={failures} capped={capped}", flush=True)
+    tag_output(game)
     sys.exit(1 if failures else 0)
 
 

@@ -5,7 +5,8 @@
  * with a high-level BIOS (events, critical sections, HookEntryInt, the few
  * kernel calls the sound path uses), a register-level SPU (voices, ADSR,
  * reverb; algorithms after DuckStation's GPL-3.0 SPU, commit aa955b8a and
- * psxspx) and the libetc interrupt dispatcher driven by a VBlank timer.
+ * psxspx; noise generator after Mednafen 1.32.1, Copyright (C) 2011-2023
+ * Mednafen Team, GPL-2.0-or-later) and the libetc interrupt dispatcher driven by a VBlank timer.
  * Nothing about the driver is re-implemented: voice allocation, volume laws,
  * tempo arithmetic and bend handling are whatever the game code computes.
  *
@@ -234,6 +235,10 @@ static void voice_tick_adsr(Voice *v) {
     if (v->phase != PH_SUSTAIN) {
         s16 lvl = (s16)v->adsr_vol;
         int reached = v->env.decreasing ? (lvl <= v->target) : (lvl >= v->target);
+        /* Decay looks at the sustain level only when it steps, so a note with
+         * sustain level 15 settles at 0x7FF7, not 0x7FFF (measured on SCPH-1001
+         * and SCPH-5501: pcsx-redux PR 2486). env_tick zeroes counter on a step. */
+        if (v->phase == PH_DECAY && v->env.counter != 0) reached = 0;
         if (reached) {
             if (v->phase == PH_ATTACK) v->phase = PH_DECAY;
             else if (v->phase == PH_DECAY) v->phase = PH_SUSTAIN;
@@ -267,6 +272,21 @@ static s32 voice_interp(Voice *v) {
     return out >> 15;
 }
 
+/* Noise generator: one 16-bit LFSR shared by all voices, clocked once per
+ * sample at the rate in SPUCNT bits 8-13 (after Mednafen's RunNoise). */
+static u16 noise_lfsr; static u32 noise_div, noise_cnt;
+static void noise_tick(void) {
+    u32 rf = (spu_cnt >> 8) & 0x3F;
+    noise_div += rf >= 0x3C ? 0x8000u : 2u << (rf >> 2);
+    if (!(noise_div & 0x8000)) return;
+    noise_div = 0;
+    noise_cnt += rf >= 0x3C ? 8 : 4 + (rf & 3);
+    if (!(noise_cnt & 8)) return;
+    noise_cnt &= 7;
+    noise_lfsr = (u16)((noise_lfsr << 1) |
+        (((noise_lfsr >> 15) ^ (noise_lfsr >> 12) ^ (noise_lfsr >> 11) ^ (noise_lfsr >> 10) ^ 1) & 1));
+}
+
 static void sample_voice(int vi, s32 *left, s32 *right) {
     Voice *v = &vox[vi];
     *left = *right = 0;
@@ -278,7 +298,7 @@ static void sample_voice(int vi, s32 *left, s32 *right) {
         if ((v->flags & 0x04) && !v->ignore_loop) v->repeat = (u16)v->cur_addr;
     }
     s32 volume;
-    if (v->adsr_vol != 0) volume = apply_vol(voice_interp(v), (s16)v->adsr_vol); else volume = 0;
+    if (v->adsr_vol != 0) volume = apply_vol((spu_non >> vi) & 1 ? (s16)noise_lfsr : voice_interp(v), (s16)v->adsr_vol); else volume = 0;
     v->last_volume = volume;
     if (v->phase != PH_OFF) voice_tick_adsr(v);
     u16 step = v->pitch;
@@ -312,6 +332,7 @@ static void spu_gen_one(void) {
         eon >>= 1;
     }
     if (!((spu_cnt >> 14) & 1)) { ls = rs = rl = rr = 0; }
+    noise_tick();
     s32 rol, ror;
     process_reverb(clamp16s(rl), clamp16s(rr), &rol, &ror);
     ls += rol; rs += ror;
@@ -401,7 +422,7 @@ static void spu_write(u32 off, u16 val) {
         case 0x1f801d8e: spu_koff = (spu_koff & 0x0000FFFFu) | ((u32)val << 16); return;
         case 0x1f801d90: spu_pmon = (spu_pmon & 0xFFFF0000u) | val; return;
         case 0x1f801d92: spu_pmon = (spu_pmon & 0x0000FFFFu) | ((u32)val << 16); return;
-        case 0x1f801d94: spu_non = (spu_non & 0xFFFF0000u) | val; if (val) fprintf(stderr, "warn: noise enabled\n"); return;
+        case 0x1f801d94: spu_non = (spu_non & 0xFFFF0000u) | val; return;
         case 0x1f801d96: spu_non = (spu_non & 0x0000FFFFu) | ((u32)val << 16); return;
         case 0x1f801d98: spu_eon = (spu_eon & 0xFFFF0000u) | val; return;
         case 0x1f801d9a: spu_eon = (spu_eon & 0x0000FFFFu) | ((u32)val << 16); return;

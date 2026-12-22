@@ -141,6 +141,7 @@ EP dungeon indices and first event-file hints from the disc data).
 Code in `tools/` is licensed under the GNU General Public License
 v3.0 or later (see `LICENSE`). The SPU renderer (`tools/spu_render.c`,
 `tools/gauss_table.h`) follows DuckStation's GPL-3.0 SPU algorithms
-(commit aa955b8a, dual-licensed) and psxspx hardware documentation.
+(commit aa955b8a, dual-licensed) and psxspx hardware documentation;
+`psxdrv.c`'s noise generator follows Mednafen's (GPL-2.0-or-later).
 Generated data (PSF sets, samples, FLACs) is not covered by the GPL,
 but is copyrighted game data — distribute only where lawful.

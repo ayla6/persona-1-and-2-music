@@ -1,6 +1,10 @@
 # Generated deliverables (regenerate with the scripts in tools/)
 is/flac/
 ep/flac/
+is/effects_flac/
+ep/effects_flac/
+is/.effectstmp/
+ep/.effectstmp/
 is/samples/
 ep/samples/
 is/psf/

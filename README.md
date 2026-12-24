@@ -26,6 +26,9 @@ individual tools below.
     (44.1 kHz FLAC; original XA sector streams in `xa/`)
   - Movie soundtracks: the `Fxxxx.flac` files in `flac/` (index: `movies.tsv`).
   - `songlist.tsv` — sid → dungeon/event/battle hint, OST match, duration, files
+  - `effects_flac/` + `effects.tsv` — every non-BGM entry (field_a != 0, plus
+    effe_snd sid 0x3f00) rendered once per unique SEQ+bank+group+volume;
+    see `tools/extract_effects.py`
   - `FORMAT.md` — container/SEQ/VAB/driver formats and addresses
 - `ep/` — Eternal Punishment (SLPS-02785, Japan), same structure
   (197 sids, 125 unique banks). See `ep/FORMAT.md` for EP deltas.
@@ -66,6 +69,9 @@ per disc.
   - `inventory.py`, `probe_sound.py` — disc/file inventory
   - `parse_container.py`, `parse_seq.py`, `parse_vab.py`, `adpcm.py` — formats
   - `list_bgm.py` — BGM sid list (field_a==0 rule)
+  - `extract_effects.py` — all non-BGM entries as FLACs (driver groups via
+    `psxdrv --field-a`), deduped by SEQ+bank+field_a+field_b, to
+    `<game>/effects_flac/` with index `<game>/effects.tsv`
   - `build_psf.py` + `stub_*.asm` (assemble with `asm_stub.py`) — PSF sets
   - `extract_samples.py` — sample WAVs + TSVs
   - `rename_ost.py` — renames song files to `<OST name> (<sid>_<name>)`

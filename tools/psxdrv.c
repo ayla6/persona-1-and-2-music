@@ -17,7 +17,9 @@
  *   --max-seconds S safety cap (default 900)
  *   --info FILE     write length/loop info (TSV)
  *   --cfg FILE      per-game function addresses (default: Innocent Sin)
- *   --sid 0xNNNN    BGM entry to play (default: first)
+ *   --sid 0xNNNN    entry to play (default: first BGM entry)
+ *   --field-a N     require this entry group slot (default: any, when
+ *                   --sid is given; BGM group 0 otherwise)
  *   --vbl-hz H      VBlank rate (default 53693175/(3412.5*263) = 59.8261, NTSC)
  *   --seq-vol N     SsSeqSetVol override (default: entry field_b via game code)
  *   --cpi X         CPU cycles per instruction (default 7.0)
@@ -876,6 +878,7 @@ static u32 cget(u32 a) { return rd(a, 4); }
 
 
 static u32 g_sid = 0; static int g_sid_set = 0;
+static u32 g_field_a = 0; static int g_field_a_set = 0;
 static u64 g_song_start_sample = 0;
 /* run-length control */
 static int opt_loops = 2; static double opt_tail = 10.0, opt_max = 900.0, opt_fixed = 0.0;
@@ -906,21 +909,27 @@ static int play_song(u32 gp, double vbl_hz, int seq_vol_override) {
      * the container's seq-size table becomes absolute seq pointers. */
     u32 nseq = cget(cont + 8), nbanks = rd(cont + 5, 1), nent = rd(cont + 6, 2);
     u32 ent_tbl = cont + 0x14 + (nseq + nbanks) * 4;
-    u32 sid = 0, seq_idx = 0; int found = 0;
+    u32 sid = 0, seq_idx = 0, fa = 0; int found = 0;
     for (u32 i = 0; i < nent; i++) {
         u32 e = ent_tbl + i * 6;
-        u32 esid = rd(e, 2), eseq = rd(e + 2, 1), fa = rd(e + 4, 1);
-        if (fa == 0 && (!g_sid_set || esid == g_sid)) { sid = esid; seq_idx = eseq; found = 1; break; }
+        u32 esid = rd(e, 2), eseq = rd(e + 2, 1), efa = rd(e + 4, 1);
+        /* With --sid, match that entry in any group (SE groups pass
+         * --field-a to disambiguate); without one, keep the BGM rule. */
+        int want = g_sid_set ? (esid == g_sid && (!g_field_a_set || efa == g_field_a))
+                             : (efa == (g_field_a_set ? g_field_a : 0));
+        if (want) { sid = esid; seq_idx = eseq; fa = efa; found = 1; break; }
     }
-    if (!found) { fprintf(stderr, "no BGM entry in container\n"); return 4; }
+    if (!found) { fprintf(stderr, "no matching entry in container\n"); return 4; }
     wr(cont + 0x14 + seq_idx * 4, cont + seq_off, 4);
     for (u32 i = 0; i < cfg.nslots; i++) wr(cfg.slot_state + i, 0xFF, 1);
     wr(cfg.slot_state + 1, 1, 1);
     wr(cfg.slot_tbl + 1 * 24 + 0xc, cont, 4);
-    if (verbose) fprintf(stderr, "sid=%04x seq_idx=%u nent=%u\n", sid, seq_idx, nent);
+    if (verbose) fprintf(stderr, "sid=%04x seq_idx=%u fa=%u nent=%u\n", sid, seq_idx, fa, nent);
     /* game passes sid sign-extended (lh); matters for sids >= 0x8000 */
     run_func(cfg.play, (u32)(s32)(s16)sid, 0, 0, 0, sp, 0);
-    int seq_id = (s8)rd(cfg.group_tbl, 1);
+    /* The game's play-by-sid stores the new seq id in the entry's own
+     * group slot (20 bytes each), not always group 0. */
+    int seq_id = (s8)rd(cfg.group_tbl + fa * 20, 1);
     if (seq_vol_override >= 0)
         run_func(cfg.seq_setvol, seq_id, (u32)seq_vol_override, (u32)seq_vol_override, 0, sp, 0);
     double cyc_per_frame = 33868800.0 / vbl_hz;
@@ -1058,6 +1067,7 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "--info")) info_path = argv[++i];
         else if (!strcmp(argv[i], "--cfg")) load_cfg(argv[++i]);
         else if (!strcmp(argv[i], "--sid")) { g_sid = (u32)strtoul(argv[++i], 0, 0); g_sid_set = 1; }
+        else if (!strcmp(argv[i], "--field-a")) { g_field_a = (u32)strtoul(argv[++i], 0, 0); g_field_a_set = 1; }
         else if (!strcmp(argv[i], "--vbl-hz")) vbl_hz = atof(argv[++i]);
         else if (!strcmp(argv[i], "--seq-vol")) seq_vol_override = atoi(argv[++i]);
         else if (!strcmp(argv[i], "--cpi")) cpi_x16 = (u32)(atof(argv[++i]) * 16.0 + 0.5);
